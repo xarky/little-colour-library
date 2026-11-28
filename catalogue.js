@@ -2,6 +2,125 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "sunset-yurt-village",
+    "title": "Sunset Yurt Village",
+    "category": "Places",
+    "description": "A sunset lights up yurts, hills and an ornate gateway.",
+    "tags": [
+      "sunset",
+      "yurt",
+      "village",
+      "hills",
+      "gateway",
+      "clouds"
+    ],
+    "preview": "assets/previews/sunset-yurt-village.png",
+    "pdf": "assets/pdfs/sunset-yurt-village.pdf",
+    "alt": "Yurts and an ornate gateway beneath a setting sun"
+  },
+  {
+    "id": "lakeside-boardwalk",
+    "title": "Lakeside Boardwalk",
+    "category": "Places",
+    "description": "A lakeside boardwalk winds past cabins and rolling hills.",
+    "tags": [
+      "lake",
+      "boardwalk",
+      "cabins",
+      "hills",
+      "water",
+      "lamps"
+    ],
+    "preview": "assets/previews/lakeside-boardwalk.png",
+    "pdf": "assets/pdfs/lakeside-boardwalk.pdf",
+    "alt": "Lakeside cabins and a boardwalk with lamps and railings"
+  },
+  {
+    "id": "mounted-eagle-hunter",
+    "title": "Mounted Eagle Hunter",
+    "category": "People",
+    "description": "A horse rider holds an eagle with outstretched wings.",
+    "tags": [
+      "horse",
+      "eagle",
+      "rider",
+      "hunting",
+      "steppe",
+      "hat"
+    ],
+    "preview": "assets/previews/mounted-eagle-hunter.png",
+    "pdf": "assets/pdfs/mounted-eagle-hunter.pdf",
+    "alt": "Front-facing horse rider holding an eagle above his head"
+  },
+  {
+    "id": "traditional-hunter",
+    "title": "Traditional Hunter",
+    "category": "People",
+    "description": "A man wears decorated traditional clothing and holds a fur pelt.",
+    "tags": [
+      "hunter",
+      "clothing",
+      "boots",
+      "hat",
+      "pelt",
+      "tradition"
+    ],
+    "preview": "assets/previews/traditional-hunter.png",
+    "pdf": "assets/pdfs/traditional-hunter.pdf",
+    "alt": "Man in decorated clothing and boots holding a fur pelt"
+  },
+  {
+    "id": "eagle-and-lure",
+    "title": "Eagle and Lure",
+    "category": "Animals",
+    "description": "An eagle stands on a furry lure among tufts of grass.",
+    "tags": [
+      "eagle",
+      "bird",
+      "lure",
+      "grass",
+      "falconry",
+      "wildlife"
+    ],
+    "preview": "assets/previews/eagle-and-lure.png",
+    "pdf": "assets/pdfs/eagle-and-lure.pdf",
+    "alt": "Eagle with folded wings standing on a furry lure"
+  },
+  {
+    "id": "horseback-falconry",
+    "title": "Horseback Falconry",
+    "category": "People",
+    "description": "A rider in a fur hat holds an eagle while sitting on a horse.",
+    "tags": [
+      "horse",
+      "eagle",
+      "falconry",
+      "rider",
+      "fur",
+      "hat"
+    ],
+    "preview": "assets/previews/horseback-falconry.png",
+    "pdf": "assets/pdfs/horseback-falconry.pdf",
+    "alt": "Horse rider in a fur hat holding an eagle with spread wings"
+  },
+  {
+    "id": "traditional-yurt",
+    "title": "Traditional Yurt",
+    "category": "Places",
+    "description": "A round yurt has roof straps and a lattice doorway.",
+    "tags": [
+      "yurt",
+      "tent",
+      "home",
+      "lattice",
+      "roof",
+      "tradition"
+    ],
+    "preview": "assets/previews/traditional-yurt.png",
+    "pdf": "assets/pdfs/traditional-yurt.pdf",
+    "alt": "Round yurt with crossing roof straps and a lattice doorway"
+  },
+  {
     "id": "lakeside-badlands",
     "title": "Lakeside Badlands",
     "category": "Nature",
