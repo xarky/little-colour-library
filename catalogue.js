@@ -1,6 +1,87 @@
 // Add a new object inside the array to publish another colouring page.
 // Use relative paths so GitHub Pages also works under a repository subpath.
-window.COLOUR_CATALOGUE = [
+window.COLOUR_CATALOGUE = [ng: layered rock towers rise above low bushes"
+  },
+  {
+    "id": "rocky-mountain-landscape",
+    "title": "Rocky Mountain Landscape",
+    "category": "Nature",
+    "description": "Rocky cliffs overlook rolling hills and distant mountains.",
+    "tags": [
+      "cliffs",
+      "hills",
+      "mountains",
+      "trees",
+      "landscape"
+    ],
+    "preview": "assets/previews/rocky-mountain-landscape.png",
+    "pdf": "assets/pdfs/rocky-mountain-landscape.pdf",
+    "alt": "Outline drawing: rocky cliffs overlook rolling hills and distant mountains"
+  },
+  {
+    "id": "explorer-at-the-cliffs",
+    "title": "Explorer At The Cliffs",
+    "category": "Nature",
+    "description": "An explorer stands in front of tall rocky cliffs.",
+    "tags": [
+      "explorer",
+      "cliffs",
+      "sunglasses",
+      "mountains",
+      "outdoors"
+    ],
+    "preview": "assets/previews/explorer-at-the-cliffs.png",
+    "pdf": "assets/pdfs/explorer-at-the-cliffs.pdf",
+    "alt": "Outline drawing: an explorer stands in front of tall rocky cliffs"
+  },
+  {
+    "id": "explorer-overlooking-the-valley",
+    "title": "Explorer Overlooking The Valley",
+    "category": "Nature",
+    "description": "An explorer folds his arms above a village and river.",
+    "tags": [
+      "explorer",
+      "village",
+      "river",
+      "mountains",
+      "sunglasses"
+    ],
+    "preview": "assets/previews/explorer-overlooking-the-valley.png",
+    "pdf": "assets/pdfs/explorer-overlooking-the-valley.pdf",
+    "alt": "Outline drawing: an explorer folds his arms above a village and river"
+  },
+  {
+    "id": "apple-harvest",
+    "title": "Apple Harvest",
+    "category": "Food",
+    "description": "A heap of apples rests on a cloth outdoors.",
+    "tags": [
+      "apples",
+      "fruit",
+      "harvest",
+      "cloth",
+      "food"
+    ],
+    "preview": "assets/previews/apple-harvest.png",
+    "pdf": "assets/pdfs/apple-harvest.pdf",
+    "alt": "Outline drawing: a heap of apples rests on a cloth outdoors"
+  },
+  {
+    "id": "alpine-mountain-valley",
+    "title": "Alpine Mountain Valley",
+    "category": "Nature",
+    "description": "A road winds between pine trees towards distant mountain peaks.",
+    "tags": [
+      "road",
+      "pine",
+      "mountains",
+      "cars",
+      "valley"
+    ],
+    "preview": "assets/previews/alpine-mountain-valley.png",
+    "pdf": "assets/pdfs/alpine-mountain-valley.pdf",
+    "alt": "Outline drawing: a road winds between pine trees towards distant mountain peaks"
+  },
   {
     id: "forest-waterfall",
     title: "Forest Waterfall",
