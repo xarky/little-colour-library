@@ -2,6 +2,86 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "expedition-truck",
+    "title": "Expedition Truck",
+    "category": "Vehicles",
+    "description": "A rugged expedition truck has large tyres and a ladder.",
+    "tags": [
+      "truck",
+      "camper",
+      "ladder",
+      "tyres",
+      "vehicle"
+    ],
+    "preview": "assets/previews/expedition-truck.png",
+    "pdf": "assets/pdfs/expedition-truck.pdf",
+    "alt": "Outline drawing of an expedition truck with windows and a ladder"
+  },
+  {
+    "id": "forest-river-rapids-1",
+    "title": "Forest River Rapids",
+    "category": "Nature",
+    "description": "A rushing river flows between evergreen trees and rounded rocks.",
+    "tags": [
+      "river",
+      "rapids",
+      "forest",
+      "rocks",
+      "trees"
+    ],
+    "preview": "assets/previews/forest-river-rapids-1.png",
+    "pdf": "assets/pdfs/forest-river-rapids-1.pdf",
+    "alt": "Outline drawing of river rapids between evergreen trees"
+  },
+  {
+    "id": "rocky-river-bend",
+    "title": "Rocky River Bend",
+    "category": "Nature",
+    "description": "A winding river passes trees and large rocks along its banks.",
+    "tags": [
+      "river",
+      "rocks",
+      "forest",
+      "water",
+      "valley"
+    ],
+    "preview": "assets/previews/rocky-river-bend.png",
+    "pdf": "assets/pdfs/rocky-river-bend.pdf",
+    "alt": "Outline drawing of a river with large rocks on the right bank"
+  },
+  {
+    "id": "woodland-river-boulders",
+    "title": "Woodland River Boulders",
+    "category": "Nature",
+    "description": "Large boulders sit beside a river beneath a wooded hillside.",
+    "tags": [
+      "boulders",
+      "river",
+      "woodland",
+      "hillside",
+      "trees"
+    ],
+    "preview": "assets/previews/woodland-river-boulders.png",
+    "pdf": "assets/pdfs/woodland-river-boulders.pdf",
+    "alt": "Outline drawing of a river with foreground boulders and evergreen trees"
+  },
+  {
+    "id": "mountain-valley-adventure",
+    "title": "Mountain Valley Adventure",
+    "category": "Nature",
+    "description": "A smiling visitor stretches out his arms above a mountain valley.",
+    "tags": [
+      "mountains",
+      "valley",
+      "river",
+      "trees",
+      "adventure"
+    ],
+    "preview": "assets/previews/mountain-valley-adventure.png",
+    "pdf": "assets/pdfs/mountain-valley-adventure.pdf",
+    "alt": "Outline drawing of a smiling person with outstretched arms in a mountain valley"
+  },
+  {
     "id": "mountain-valley-trail",
     "title": "Mountain Valley Trail",
     "category": "Nature",
