@@ -1,6 +1,68 @@
 // Add a new object inside the array to publish another colouring page.
 // Use relative paths so GitHub Pages also works under a repository subpath.
-window.COLOUR_CATALOGUE = [ng: layered rock towers rise above low bushes"
+window.COLOUR_CATALOGUE = [  {
+    "id": "mountain-valley-road",
+    "title": "Mountain Valley Road",
+    "category": "Nature",
+    "description": "A road leads past a car and houses into a mountain valley.",
+    "tags": [
+      "road",
+      "car",
+      "mountains",
+      "valley",
+      "houses"
+    ],
+    "preview": "assets/previews/mountain-valley-road.png",
+    "pdf": "assets/pdfs/mountain-valley-road.pdf",
+    "alt": "Outline drawing: a road leads past a car and houses into a mountain valley"
+  },
+  {
+    "id": "twin-rock-peaks",
+    "title": "Twin Rock Peaks",
+    "category": "Nature",
+    "description": "Two rocky peaks rise above trees and bushes.",
+    "tags": [
+      "rocks",
+      "peaks",
+      "trees",
+      "bushes",
+      "nature"
+    ],
+    "preview": "assets/previews/twin-rock-peaks.png",
+    "pdf": "assets/pdfs/twin-rock-peaks.pdf",
+    "alt": "Outline drawing: two rocky peaks rise above trees and bushes"
+  },
+  {
+    "id": "seven-bulls-valley",
+    "title": "Seven Bulls Valley",
+    "category": "Nature",
+    "description": "A village and river sit beneath a ridge of towering rocks.",
+    "tags": [
+      "village",
+      "river",
+      "cliffs",
+      "mountains",
+      "valley"
+    ],
+    "preview": "assets/previews/seven-bulls-valley.png",
+    "pdf": "assets/pdfs/seven-bulls-valley.pdf",
+    "alt": "Outline drawing: a village and river sit beneath a ridge of towering rocks"
+  },
+  {
+    "id": "towering-rock-formations",
+    "title": "Towering Rock Formations",
+    "category": "Nature",
+    "description": "Layered rock towers rise above low bushes.",
+    "tags": [
+      "cliffs",
+      "rocks",
+      "layers",
+      "bushes",
+      "geology"
+    ],
+    "preview": "assets/previews/towering-rock-formations.png",
+    "pdf": "assets/pdfs/towering-rock-formations.pdf",
+    "alt": "Outline drawing: layered rock towers rise above low bushes"
   },
   {
     "id": "rocky-mountain-landscape",
