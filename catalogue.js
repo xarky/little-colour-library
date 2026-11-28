@@ -1,6 +1,77 @@
 // Add a new object inside the array to publish another colouring page.
 // Use relative paths so GitHub Pages also works under a repository subpath.
-window.COLOUR_CATALOGUE = [  {
+window.COLOUR_CATALOGUE = [
+  {
+    id: "forest-yurt-camp",
+    title: "Forest Yurt Camp",
+    category: "Places",
+    description: "Yurts and a cabin sit among tall evergreen trees.",
+    tags: ["yurts", "camp", "forest", "trees", "cabin", "flag"],
+    preview: "assets/previews/forest-yurt-camp.png",
+    pdf: "assets/pdfs/forest-yurt-camp.pdf",
+    alt: "Yurts, a cabin, a flag and a fence in a forest clearing"
+  },
+  {
+    id: "mountain-valley-hiker",
+    title: "Mountain Valley Hiker",
+    category: "Nature",
+    description: "A backpacker looks across a valley towards mountain peaks.",
+    tags: ["hiker", "mountains", "valley", "backpack", "trees", "yurts"],
+    preview: "assets/previews/mountain-valley-hiker.png",
+    pdf: "assets/pdfs/mountain-valley-hiker.pdf",
+    alt: "A backpacker facing mountains and distant yurts"
+  },
+  {
+    id: "grazing-mountain-horse",
+    title: "Grazing Mountain Horse",
+    category: "Animals",
+    description: "A horse grazes in a meadow surrounded by mountains.",
+    tags: ["horse", "meadow", "mountains", "grazing", "trees", "rocks"],
+    preview: "assets/previews/grazing-mountain-horse.png",
+    pdf: "assets/pdfs/grazing-mountain-horse.pdf",
+    alt: "A horse with its head lowered in a mountain meadow"
+  },
+  {
+    id: "forest-mountain-river",
+    title: "Forest Mountain River",
+    category: "Nature",
+    description: "A river winds between evergreen trees and rocks.",
+    tags: ["river", "forest", "water", "rocks", "trees", "mountains"],
+    preview: "assets/previews/forest-mountain-river.png",
+    pdf: "assets/pdfs/forest-mountain-river.pdf",
+    alt: "A winding river framed by evergreen trees and mountains"
+  },
+  {
+    id: "hillside-cattle-herd",
+    title: "Hillside Cattle Herd",
+    category: "Animals",
+    description: "A rider on horseback watches cattle on a rocky hillside.",
+    tags: ["cattle", "cows", "horse", "rider", "hillside", "rocks"],
+    preview: "assets/previews/hillside-cattle-herd.png",
+    pdf: "assets/pdfs/hillside-cattle-herd.pdf",
+    alt: "Cattle and a mounted rider on a hillside"
+  },
+  {
+    id: "noodle-bowl-chopsticks",
+    title: "Noodle Bowl with Chopsticks",
+    category: "Food",
+    description: "A bowl of noodles with toppings sits beside a pair of chopsticks.",
+    tags: ["noodles", "bowl", "chopsticks", "food", "garnish", "meal"],
+    preview: "assets/previews/noodle-bowl-chopsticks.png",
+    pdf: "assets/pdfs/noodle-bowl-chopsticks.pdf",
+    alt: "A bowl of noodles with toppings and chopsticks"
+  },
+  {
+    id: "vegetable-noodle-plate",
+    title: "Vegetable Noodle Plate",
+    category: "Food",
+    description: "A plate of noodles and vegetables is served with a fork and a small bowl.",
+    tags: ["noodles", "vegetables", "mushrooms", "fork", "plate", "food"],
+    preview: "assets/previews/vegetable-noodle-plate.png",
+    pdf: "assets/pdfs/vegetable-noodle-plate.pdf",
+    alt: "A plate of vegetable noodles with a fork and small bowl"
+  },
+  {
     "id": "mountain-valley-road",
     "title": "Mountain Valley Road",
     "category": "Nature",
