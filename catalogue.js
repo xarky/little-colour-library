@@ -2,6 +2,96 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    id: "forest-waterfall",
+    title: "Forest Waterfall",
+    category: "Nature",
+    description: "A two-tier waterfall tumbles between rocky cliffs and fir trees.",
+    tags: ["waterfall", "forest", "trees", "rocks", "stream"],
+    preview: "assets/previews/forest-waterfall.png",
+    pdf: "assets/pdfs/forest-waterfall.pdf",
+    alt: "Two-tier waterfall with fir trees and rocks in a stream"
+  },
+  {
+    id: "waterfall-hiker",
+    title: "Waterfall Hiker",
+    category: "Nature",
+    description: "A hiker points towards a waterfall in a wooded gorge.",
+    tags: ["waterfall", "hiker", "forest", "rocks", "walking"],
+    preview: "assets/previews/waterfall-hiker.png",
+    pdf: "assets/pdfs/waterfall-hiker.pdf",
+    alt: "Hiker pointing towards a two-tier waterfall surrounded by trees and rocks"
+  },
+  {
+    id: "waterfall-close-up",
+    title: "Waterfall Close-up",
+    category: "Nature",
+    description: "A smiling hiker stands beside a cascading waterfall.",
+    tags: ["waterfall", "hiker", "cascade", "rocks", "water"],
+    preview: "assets/previews/waterfall-close-up.png",
+    pdf: "assets/pdfs/waterfall-close-up.pdf",
+    alt: "Hiker standing on a rock and pointing towards a waterfall"
+  },
+  {
+    id: "canyon-lake-view",
+    title: "Canyon Lake View",
+    category: "Nature",
+    description: "A winding canyon opens towards distant water beside a leafy tree.",
+    tags: ["canyon", "lake", "tree", "hills", "valley"],
+    preview: "assets/previews/canyon-lake-view.png",
+    pdf: "assets/pdfs/canyon-lake-view.pdf",
+    alt: "Tree and winding valley between hills with distant water"
+  },
+  {
+    id: "eroded-canyon-cliffs",
+    title: "Eroded Canyon Cliffs",
+    category: "Nature",
+    description: "Steep ridged cliffs rise behind rounded hills and bushes.",
+    tags: ["canyon", "cliffs", "hills", "erosion", "bushes"],
+    preview: "assets/previews/eroded-canyon-cliffs.png",
+    pdf: "assets/pdfs/eroded-canyon-cliffs.pdf",
+    alt: "Ridged cliffs behind rounded hills and bushes"
+  },
+  {
+    id: "rocky-ridge-peaks",
+    title: "Rocky Ridge Peaks",
+    category: "Nature",
+    description: "Two tiny figures appear on a ridge near jagged rock peaks.",
+    tags: ["ridge", "rocks", "peaks", "hills", "hikers"],
+    preview: "assets/previews/rocky-ridge-peaks.png",
+    pdf: "assets/pdfs/rocky-ridge-peaks.pdf",
+    alt: "Rounded rocky hills with jagged peaks and two small figures on a ridge"
+  },
+  {
+    id: "canyon-group-view",
+    title: "Canyon Group View",
+    category: "Nature",
+    description: "Four people stand together overlooking a wide canyon landscape.",
+    tags: ["canyon", "hikers", "hills", "valley", "group"],
+    preview: "assets/previews/canyon-group-view.png",
+    pdf: "assets/pdfs/canyon-group-view.pdf",
+    alt: "Four people on a ridge overlooking layered hills"
+  },
+  {
+    id: "layered-canyon-ridges",
+    title: "Layered Canyon Ridges",
+    category: "Nature",
+    description: "A rugged central ridge rises among layers of rolling hills.",
+    tags: ["canyon", "ridges", "hills", "rocks", "erosion"],
+    preview: "assets/previews/layered-canyon-ridges.png",
+    pdf: "assets/pdfs/layered-canyon-ridges.pdf",
+    alt: "Steep central rock ridge surrounded by rolling hills"
+  },
+  {
+    id: "canyon-rock-spire-1",
+    title: "Canyon Rock Spire",
+    category: "Nature",
+    description: "A tall rock spire rises above a sweeping canyon beneath clouds.",
+    tags: ["canyon", "spire", "rocks", "hills", "clouds"],
+    preview: "assets/previews/canyon-rock-spire-1.png",
+    pdf: "assets/pdfs/canyon-rock-spire-1.pdf",
+    alt: "Tall narrow rock spire among layered hills beneath two clouds"
+  },
+  {
     "id": "sunset-yurt-village",
     "title": "Sunset Yurt Village",
     "category": "Places",
