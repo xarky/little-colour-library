@@ -2,6 +2,150 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "lakeside-badlands",
+    "title": "Lakeside Badlands",
+    "category": "Nature",
+    "description": "Layered canyon ridges stretch towards a distant lake.",
+    "tags": [
+      "canyon",
+      "badlands",
+      "lake",
+      "ridges",
+      "landscape"
+    ],
+    "preview": "assets/previews/lakeside-badlands.png",
+    "pdf": "assets/pdfs/lakeside-badlands.pdf",
+    "alt": "Layered canyon ridges with a lake on the right"
+  },
+  {
+    "id": "mountain-lake-canyon",
+    "title": "Mountain Lake Canyon",
+    "category": "Nature",
+    "description": "A steep canyon overlooks a lake and distant mountains.",
+    "tags": [
+      "canyon",
+      "lake",
+      "mountains",
+      "hills",
+      "landscape"
+    ],
+    "preview": "assets/previews/mountain-lake-canyon.png",
+    "pdf": "assets/pdfs/mountain-lake-canyon.pdf",
+    "alt": "Canyon slopes with a lake on the left and mountains beyond"
+  },
+  {
+    "id": "canyon-ridge-walk",
+    "title": "Canyon Ridge Walk",
+    "category": "Nature",
+    "description": "Two hikers explore a winding ridge above a canyon.",
+    "tags": [
+      "hiking",
+      "canyon",
+      "ridge",
+      "mountains",
+      "walking"
+    ],
+    "preview": "assets/previews/canyon-ridge-walk.png",
+    "pdf": "assets/pdfs/canyon-ridge-walk.pdf",
+    "alt": "Two small hikers on a path above steep canyon slopes"
+  },
+  {
+    "id": "canyon-explorer",
+    "title": "Canyon Explorer",
+    "category": "People",
+    "description": "A smiling hiker stands above a canyon with a backpack and sun hat.",
+    "tags": [
+      "hiker",
+      "backpack",
+      "hat",
+      "canyon",
+      "adventure"
+    ],
+    "preview": "assets/previews/canyon-explorer.png",
+    "pdf": "assets/pdfs/canyon-explorer.pdf",
+    "alt": "Hiker holding backpack straps beside a canyon"
+  },
+  {
+    "id": "steppe-trees",
+    "title": "Steppe Trees",
+    "category": "Nature",
+    "description": "Tall trees and small shrubs dot a plain beneath mountains.",
+    "tags": [
+      "steppe",
+      "trees",
+      "shrubs",
+      "mountains",
+      "plain"
+    ],
+    "preview": "assets/previews/steppe-trees.png",
+    "pdf": "assets/pdfs/steppe-trees.pdf",
+    "alt": "Trees and shrubs scattered across a mountain plain"
+  },
+  {
+    "id": "kyrgyzstan-flag",
+    "title": "Kyrgyzstan Flag",
+    "category": "Places",
+    "description": "A flag with a sun emblem flies above a monument and buildings.",
+    "tags": [
+      "flag",
+      "kyrgyzstan",
+      "monument",
+      "sun",
+      "flagpole"
+    ],
+    "preview": "assets/previews/kyrgyzstan-flag.png",
+    "pdf": "assets/pdfs/kyrgyzstan-flag.pdf",
+    "alt": "Sun-emblem flag on a tall pole beside buildings and lamps"
+  },
+  {
+    "id": "rolling-valley",
+    "title": "Rolling Valley",
+    "category": "Nature",
+    "description": "Rolling hills and gullies lead towards distant mountains.",
+    "tags": [
+      "hills",
+      "valley",
+      "gullies",
+      "mountains",
+      "landscape"
+    ],
+    "preview": "assets/previews/rolling-valley.png",
+    "pdf": "assets/pdfs/rolling-valley.pdf",
+    "alt": "Layered hills surrounding a valley with distant mountains"
+  },
+  {
+    "id": "mountain-river-meadow",
+    "title": "Mountain River Meadow",
+    "category": "Nature",
+    "description": "A winding waterway passes shrubs beneath mountain peaks.",
+    "tags": [
+      "meadow",
+      "river",
+      "mountains",
+      "shrubs",
+      "grass"
+    ],
+    "preview": "assets/previews/mountain-river-meadow.png",
+    "pdf": "assets/pdfs/mountain-river-meadow.pdf",
+    "alt": "Waterway and shrubs in a meadow below mountain peaks"
+  },
+  {
+    "id": "horses-by-the-stream-1",
+    "title": "Horses by the Stream",
+    "category": "Animals",
+    "description": "Horses graze beside a rocky stream in a mountain pasture.",
+    "tags": [
+      "horses",
+      "stream",
+      "pasture",
+      "mountains",
+      "grazing"
+    ],
+    "preview": "assets/previews/horses-by-the-stream-1.png",
+    "pdf": "assets/pdfs/horses-by-the-stream-1.pdf",
+    "alt": "Grazing horses beside a rocky stream with distant livestock"
+  },
+  {
     "id": "sunset-yurt-camp-1",
     "title": "Sunset Yurt Camp",
     "category": "Places",
