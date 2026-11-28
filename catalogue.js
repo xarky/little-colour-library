@@ -2,6 +2,66 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    id: "wooden-mosque",
+    title: "Wooden Mosque",
+    category: "Buildings",
+    description: "A mosque with a sweeping roof, columns and a crescent-topped tower.",
+    tags: ["mosque", "wooden building", "tower", "crescent", "columns", "architecture"],
+    preview: "assets/previews/wooden-mosque.png",
+    pdf: "assets/pdfs/wooden-mosque.pdf",
+    alt: "Outline drawing of a mosque with a sweeping roof, columns and a crescent-topped tower"
+  },
+  {
+    id: "church-garden",
+    title: "Church in a Garden",
+    category: "Buildings",
+    description: "A wooden church with domes stands among trees and flowers.",
+    tags: ["church", "garden", "domes", "flowers", "trees", "architecture"],
+    preview: "assets/previews/church-garden.png",
+    pdf: "assets/pdfs/church-garden.pdf",
+    alt: "Outline drawing of a wooden church with domes stands among trees and flowers"
+  },
+  {
+    id: "church-entrance",
+    title: "Church Entrance",
+    category: "Buildings",
+    description: "Steps lead to the open doors beneath a tall church tower.",
+    tags: ["church", "entrance", "steps", "tower", "doors", "architecture"],
+    preview: "assets/previews/church-entrance.png",
+    pdf: "assets/pdfs/church-entrance.pdf",
+    alt: "Outline drawing of steps lead to the open doors beneath a tall church tower"
+  },
+  {
+    id: "church-and-fir-tree",
+    title: "Church and Fir Tree",
+    category: "Buildings",
+    description: "A tall fir tree stands beside a wooden church with arched windows.",
+    tags: ["church", "fir tree", "domes", "windows", "wooden building", "architecture"],
+    preview: "assets/previews/church-and-fir-tree.png",
+    pdf: "assets/pdfs/church-and-fir-tree.pdf",
+    alt: "Outline drawing of a tall fir tree stands beside a wooden church with arched windows"
+  },
+  {
+    id: "shared-feast",
+    title: "Shared Feast",
+    category: "Food",
+    description: "Friends gather around a table filled with dishes and flowers.",
+    tags: ["meal", "friends", "table", "flowers", "food", "tableware"],
+    preview: "assets/previews/shared-feast.png",
+    pdf: "assets/pdfs/shared-feast.pdf",
+    alt: "Outline drawing of friends gather around a table filled with dishes and flowers"
+  },
+  {
+    id: "grilled-food-platter",
+    title: "Grilled Food Platter",
+    category: "Food",
+    description: "A serving board holds fish, grilled food, lemon slices and flatbread.",
+    tags: ["fish", "flatbread", "lemon", "grilled food", "platter", "meal"],
+    preview: "assets/previews/grilled-food-platter.png",
+    pdf: "assets/pdfs/grilled-food-platter.pdf",
+    alt: "Outline drawing of a serving board holds fish, grilled food, lemon slices and flatbread"
+  },
+  {
     "id": "expedition-truck",
     "title": "Expedition Truck",
     "category": "Vehicles",
