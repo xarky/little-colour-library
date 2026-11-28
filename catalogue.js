@@ -2,6 +2,125 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "mountain-valley-trail",
+    "title": "Mountain Valley Trail",
+    "category": "Nature",
+    "description": "A winding trail leads towards cabins between mountain slopes and pine trees.",
+    "tags": [
+      "mountains",
+      "valley",
+      "trail",
+      "cabins",
+      "pine trees",
+      "nature"
+    ],
+    "preview": "assets/previews/mountain-valley-trail.png",
+    "pdf": "assets/pdfs/mountain-valley-trail.pdf",
+    "alt": "Mountain valley with a winding trail, cabins and pine trees"
+  },
+  {
+    "id": "hiker-by-mountain-river",
+    "title": "Hiker by a Mountain River",
+    "category": "Nature",
+    "description": "A smiling hiker rests on a rock above a winding mountain river.",
+    "tags": [
+      "hiker",
+      "river",
+      "mountains",
+      "rocks",
+      "forest",
+      "outdoors"
+    ],
+    "preview": "assets/previews/hiker-by-mountain-river.png",
+    "pdf": "assets/pdfs/hiker-by-mountain-river.pdf",
+    "alt": "Seated hiker overlooking a river and pine forest"
+  },
+  {
+    "id": "hiker-on-mountain-overlook",
+    "title": "Hiker on a Mountain Overlook",
+    "category": "Nature",
+    "description": "A seated hiker enjoys a view of mountains and evergreen trees.",
+    "tags": [
+      "hiker",
+      "mountains",
+      "overlook",
+      "rocks",
+      "trees",
+      "outdoors"
+    ],
+    "preview": "assets/previews/hiker-on-mountain-overlook.png",
+    "pdf": "assets/pdfs/hiker-on-mountain-overlook.pdf",
+    "alt": "Smiling hiker sitting on a rock beside evergreen trees"
+  },
+  {
+    "id": "riverside-yurt",
+    "title": "Riverside Yurt",
+    "category": "Nature",
+    "description": "A round yurt stands on a platform beside a mountain river.",
+    "tags": [
+      "yurt",
+      "river",
+      "mountains",
+      "camping",
+      "platform",
+      "forest"
+    ],
+    "preview": "assets/previews/riverside-yurt.png",
+    "pdf": "assets/pdfs/riverside-yurt.pdf",
+    "alt": "Round yurt on a raised platform beside a river"
+  },
+  {
+    "id": "mountain-village-bridge",
+    "title": "Mountain Village Bridge",
+    "category": "Nature",
+    "description": "A small bridge crosses a river between mountain village homes.",
+    "tags": [
+      "bridge",
+      "river",
+      "village",
+      "mountains",
+      "fence",
+      "cabins"
+    ],
+    "preview": "assets/previews/mountain-village-bridge.png",
+    "pdf": "assets/pdfs/mountain-village-bridge.pdf",
+    "alt": "Bridge over a river with fences and mountain village buildings"
+  },
+  {
+    "id": "evergreen-mountain-meadow",
+    "title": "Evergreen Mountain Meadow",
+    "category": "Nature",
+    "description": "Evergreen trees dot an open meadow beneath mountain peaks.",
+    "tags": [
+      "meadow",
+      "evergreen",
+      "trees",
+      "mountains",
+      "forest",
+      "nature"
+    ],
+    "preview": "assets/previews/evergreen-mountain-meadow.png",
+    "pdf": "assets/pdfs/evergreen-mountain-meadow.pdf",
+    "alt": "Open meadow with evergreen trees and mountain peaks"
+  },
+  {
+    "id": "mountain-camp-panorama",
+    "title": "Mountain Camp Panorama",
+    "category": "Nature",
+    "description": "Yurts and cabins sit in a broad valley surrounded by mountains.",
+    "tags": [
+      "yurts",
+      "cabins",
+      "camp",
+      "valley",
+      "mountains",
+      "trees"
+    ],
+    "preview": "assets/previews/mountain-camp-panorama.png",
+    "pdf": "assets/pdfs/mountain-camp-panorama.pdf",
+    "alt": "Wide mountain valley with yurts, cabins and trees"
+  },
+  {
     id: "forest-yurt-camp",
     title: "Forest Yurt Camp",
     category: "Places",
