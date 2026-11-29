@@ -1,6 +1,69 @@
 // Add a new object inside the array to publish another colouring page.
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
+    "id": "desert-yurt-camp",
+    "title": "Desert Yurt Camp",
+    "category": "Culture",
+    "description": "Round yurts and activity areas sit beneath distant mountains.",
+    "tags": [
+      "yurts",
+      "desert",
+      "camp",
+      "mountains",
+      "archery"
+    ],
+    "preview": "assets/previews/desert-yurt-camp.png",
+    "pdf": "assets/pdfs/desert-yurt-camp.pdf",
+    "alt": "Outline drawing of yurts, targets and a pavilion in a desert landscape"
+  },
+  {
+    "id": "rocky-canyon",
+    "title": "Rocky Canyon",
+    "category": "Nature",
+    "description": "Layered cliffs rise above a valley dotted with shrubs and stones.",
+    "tags": [
+      "canyon",
+      "cliffs",
+      "rocks",
+      "valley",
+      "shrubs"
+    ],
+    "preview": "assets/previews/rocky-canyon.png",
+    "pdf": "assets/pdfs/rocky-canyon.pdf",
+    "alt": "Outline drawing of layered canyon cliffs and scattered plants"
+  },
+  {
+    "id": "canyon-explorer-1",
+    "title": "Canyon Explorer",
+    "category": "Nature",
+    "description": "An explorer with a camera stands between towering rocks.",
+    "tags": [
+      "explorer",
+      "hiking",
+      "camera",
+      "rocks",
+      "canyon"
+    ],
+    "preview": "assets/previews/canyon-explorer-1.png",
+    "pdf": "assets/pdfs/canyon-explorer-1.pdf",
+    "alt": "Outline drawing of a hiker with a camera beneath a rock passage"
+  },
+  {
+    "id": "riverside-retreat",
+    "title": "Riverside Retreat",
+    "category": "Nature",
+    "description": "A visitor rests beside a river surrounded by cliffs and trees.",
+    "tags": [
+      "river",
+      "rocks",
+      "trees",
+      "canyon",
+      "nature"
+    ],
+    "preview": "assets/previews/riverside-retreat.png",
+    "pdf": "assets/pdfs/riverside-retreat.pdf",
+    "alt": "Outline drawing of a seated visitor beside a rocky river and cliffs"
+  },
   {
     "id": "river-rock-adventure",
     "title": "River Rock Adventure",
