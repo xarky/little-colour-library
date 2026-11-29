@@ -2,6 +2,135 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "river-rock-adventure",
+    "title": "River Rock Adventure",
+    "category": "Nature",
+    "description": "Two visitors explore a rocky river beneath steep cliffs.",
+    "tags": [
+      "river",
+      "rocks",
+      "canyon",
+      "hikers",
+      "outdoors"
+    ],
+    "preview": "assets/previews/river-rock-adventure.png",
+    "pdf": "assets/pdfs/river-rock-adventure.pdf",
+    "alt": "Two people among river rocks with cliffs and bushes behind them"
+  },
+  {
+    "id": "mountain-adventure-van",
+    "title": "Mountain Adventure Van",
+    "category": "Vehicles",
+    "description": "A vintage van with open doors waits beside travellers in the mountains.",
+    "tags": [
+      "van",
+      "mountains",
+      "travel",
+      "vehicle",
+      "adventure"
+    ],
+    "preview": "assets/previews/mountain-adventure-van.png",
+    "pdf": "assets/pdfs/mountain-adventure-van.pdf",
+    "alt": "Front view of a van with open doors and people beside it"
+  },
+  {
+    "id": "winding-canyon-river-1",
+    "title": "Winding Canyon River",
+    "category": "Nature",
+    "description": "A winding river flows between steep canyon walls.",
+    "tags": [
+      "river",
+      "canyon",
+      "cliffs",
+      "hills",
+      "landscape"
+    ],
+    "preview": "assets/previews/winding-canyon-river-1.png",
+    "pdf": "assets/pdfs/winding-canyon-river-1.pdf",
+    "alt": "River winding between rocky cliffs and bushes"
+  },
+  {
+    "id": "canyon-lookout",
+    "title": "Canyon Lookout",
+    "category": "Nature",
+    "description": "A lookout overlooks a deep rocky canyon and river.",
+    "tags": [
+      "canyon",
+      "lookout",
+      "rocks",
+      "river",
+      "cliffs"
+    ],
+    "preview": "assets/previews/canyon-lookout.png",
+    "pdf": "assets/pdfs/canyon-lookout.pdf",
+    "alt": "Rocky canyon with a river and railing above the cliffs"
+  },
+  {
+    "id": "chicken-and-vegetables",
+    "title": "Chicken and Vegetables",
+    "category": "Food",
+    "description": "A plate of chicken and vegetables sits beside cutlery and a drink.",
+    "tags": [
+      "chicken",
+      "vegetables",
+      "meal",
+      "fork",
+      "spoon",
+      "drink"
+    ],
+    "preview": "assets/previews/chicken-and-vegetables.png",
+    "pdf": "assets/pdfs/chicken-and-vegetables.pdf",
+    "alt": "Plate of food with a fork, spoon and glass"
+  },
+  {
+    "id": "sunken-forest-lake-1",
+    "title": "Sunken Forest Lake",
+    "category": "Nature",
+    "description": "Bare tree trunks rise from a lake surrounded by mountain forests.",
+    "tags": [
+      "lake",
+      "trees",
+      "forest",
+      "mountains",
+      "water"
+    ],
+    "preview": "assets/previews/sunken-forest-lake-1.png",
+    "pdf": "assets/pdfs/sunken-forest-lake-1.pdf",
+    "alt": "Mountain lake with bare trunks rising from the water"
+  },
+  {
+    "id": "eagle-by-the-lake",
+    "title": "Eagle by the Lake",
+    "category": "Animals",
+    "description": "An eagle perches on a wooden railing overlooking a mountain lake.",
+    "tags": [
+      "eagle",
+      "bird",
+      "lake",
+      "railing",
+      "forest"
+    ],
+    "preview": "assets/previews/eagle-by-the-lake.png",
+    "pdf": "assets/pdfs/eagle-by-the-lake.pdf",
+    "alt": "Eagle perched on a railing beside a lake and trees"
+  },
+  {
+    "id": "hiking-to-the-lake",
+    "title": "Hiking to the Lake",
+    "category": "Nature",
+    "description": "Three walkers follow a rocky path towards a forest lake.",
+    "tags": [
+      "hiking",
+      "walkers",
+      "lake",
+      "forest",
+      "backpacks"
+    ],
+    "preview": "assets/previews/hiking-to-the-lake.png",
+    "pdf": "assets/pdfs/hiking-to-the-lake.pdf",
+    "alt": "Three walkers approaching water between rocky forest slopes"
+  },
+  {
     "id": "rocky-forest-gorge",
     "title": "Rocky Forest Gorge",
     "category": "Nature",
