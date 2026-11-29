@@ -2,6 +2,102 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "rocky-forest-gorge",
+    "title": "Rocky Forest Gorge",
+    "category": "Nature",
+    "description": "A stream winds between rocky cliffs and evergreen trees.",
+    "tags": [
+      "gorge",
+      "stream",
+      "cliffs",
+      "forest",
+      "water"
+    ],
+    "preview": "assets/previews/rocky-forest-gorge.png",
+    "pdf": "assets/pdfs/rocky-forest-gorge.pdf",
+    "alt": "Outline drawing: a stream winds between rocky cliffs and evergreen trees"
+  },
+  {
+    "id": "sunken-forest-lake",
+    "title": "Sunken Forest Lake",
+    "category": "Nature",
+    "description": "Bare tree trunks rise from a lake beside a rocky forest shore.",
+    "tags": [
+      "lake",
+      "forest",
+      "tree trunks",
+      "rocks",
+      "water"
+    ],
+    "preview": "assets/previews/sunken-forest-lake.png",
+    "pdf": "assets/pdfs/sunken-forest-lake.pdf",
+    "alt": "Outline drawing: bare tree trunks rise from a lake beside a rocky forest shore"
+  },
+  {
+    "id": "paddling-in-the-lake",
+    "title": "Paddling in the Lake",
+    "category": "People",
+    "description": "A smiling visitor in a sun hat stands in a forest lake.",
+    "tags": [
+      "lake",
+      "visitor",
+      "hat",
+      "paddling",
+      "forest"
+    ],
+    "preview": "assets/previews/paddling-in-the-lake.png",
+    "pdf": "assets/pdfs/paddling-in-the-lake.pdf",
+    "alt": "Outline drawing: a smiling visitor in a sun hat stands in a forest lake"
+  },
+  {
+    "id": "sunken-forest-view",
+    "title": "Sunken Forest View",
+    "category": "Nature",
+    "description": "Evergreen trees frame a view of a lake filled with bare trunks.",
+    "tags": [
+      "lake",
+      "evergreen",
+      "forest",
+      "mountains",
+      "tree trunks"
+    ],
+    "preview": "assets/previews/sunken-forest-view.png",
+    "pdf": "assets/pdfs/sunken-forest-view.pdf",
+    "alt": "Outline drawing: evergreen trees frame a view of a lake filled with bare trunks"
+  },
+  {
+    "id": "mountain-lake-walk",
+    "title": "Mountain Lake Walk",
+    "category": "Nature",
+    "description": "Walkers follow a winding path past cabins towards a mountain lake.",
+    "tags": [
+      "walking",
+      "cabins",
+      "mountains",
+      "lake",
+      "trail"
+    ],
+    "preview": "assets/previews/mountain-lake-walk.png",
+    "pdf": "assets/pdfs/mountain-lake-walk.pdf",
+    "alt": "Outline drawing: walkers follow a winding path past cabins towards a mountain lake"
+  },
+  {
+    "id": "mountain-lake-panorama",
+    "title": "Mountain Lake Panorama",
+    "category": "Nature",
+    "description": "A winding lake lies between wooded mountain slopes.",
+    "tags": [
+      "lake",
+      "mountains",
+      "panorama",
+      "forest",
+      "hills"
+    ],
+    "preview": "assets/previews/mountain-lake-panorama.png",
+    "pdf": "assets/pdfs/mountain-lake-panorama.pdf",
+    "alt": "Outline drawing: a winding lake lies between wooded mountain slopes"
+  },
+  {
     id: "mountain-meadow-tree",
     title: "Mountain Meadow Tree",
     category: "Nature",
