@@ -1,6 +1,199 @@
 // Add a new object inside the array to publish another colouring page.
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
+  {
+    "id": "war-memorial",
+    "title": "War Memorial",
+    "category": "History",
+    "description": "A memorial sculpture shows soldiers gathered around a figure with outstretched arms.",
+    "tags": [
+      "soldiers",
+      "memorial",
+      "sculpture",
+      "history",
+      "helmets"
+    ],
+    "preview": "assets/previews/war-memorial.png",
+    "pdf": "assets/pdfs/war-memorial.pdf",
+    "alt": "Outline drawing: a memorial sculpture shows soldiers gathered around a figure with outstretched arms"
+  },
+  {
+    "id": "domed-cathedral",
+    "title": "Domed Cathedral",
+    "category": "Landmarks",
+    "description": "An ornate cathedral stands beside a garden path.",
+    "tags": [
+      "cathedral",
+      "domes",
+      "architecture",
+      "garden",
+      "lamps"
+    ],
+    "preview": "assets/previews/domed-cathedral.png",
+    "pdf": "assets/pdfs/domed-cathedral.pdf",
+    "alt": "Outline drawing: an ornate cathedral stands beside a garden path"
+  },
+  {
+    "id": "historic-artillery-park",
+    "title": "Historic Artillery Park",
+    "category": "History",
+    "description": "Historic cannons and a statue stand among park trees.",
+    "tags": [
+      "cannons",
+      "park",
+      "statue",
+      "history",
+      "trees"
+    ],
+    "preview": "assets/previews/historic-artillery-park.png",
+    "pdf": "assets/pdfs/historic-artillery-park.pdf",
+    "alt": "Outline drawing: historic cannons and a statue stand among park trees"
+  },
+  {
+    "id": "dried-fruit-market",
+    "title": "Dried Fruit Market",
+    "category": "Food",
+    "description": "A market trader stands behind rows of dried fruit and nuts.",
+    "tags": [
+      "market",
+      "fruit",
+      "nuts",
+      "trader",
+      "food"
+    ],
+    "preview": "assets/previews/dried-fruit-market.png",
+    "pdf": "assets/pdfs/dried-fruit-market.pdf",
+    "alt": "Outline drawing: a market trader stands behind rows of dried fruit and nuts"
+  },
+  {
+    "id": "market-shopping",
+    "title": "Market Shopping",
+    "category": "Food",
+    "description": "A shopper visits a stall filled with dried goods and jars.",
+    "tags": [
+      "shopping",
+      "market",
+      "jars",
+      "fruit",
+      "trader"
+    ],
+    "preview": "assets/previews/market-shopping.png",
+    "pdf": "assets/pdfs/market-shopping.pdf",
+    "alt": "Outline drawing: a shopper visits a stall filled with dried goods and jars"
+  },
+  {
+    "id": "boy-on-horse-statue",
+    "title": "Boy on a Horse Statue",
+    "category": "Landmarks",
+    "description": "A statue of a boy riding a horse stands on a pedestal.",
+    "tags": [
+      "horse",
+      "boy",
+      "statue",
+      "pedestal",
+      "city"
+    ],
+    "preview": "assets/previews/boy-on-horse-statue.png",
+    "pdf": "assets/pdfs/boy-on-horse-statue.pdf",
+    "alt": "Outline drawing: a statue of a boy riding a horse stands on a pedestal"
+  },
+  {
+    "id": "thoughtful-statue",
+    "title": "Thoughtful Statue",
+    "category": "Landmarks",
+    "description": "A seated figure in a wide hat rests his chin on his hand.",
+    "tags": [
+      "statue",
+      "hat",
+      "sculpture",
+      "city",
+      "pedestal"
+    ],
+    "preview": "assets/previews/thoughtful-statue.png",
+    "pdf": "assets/pdfs/thoughtful-statue.pdf",
+    "alt": "Outline drawing: a seated figure in a wide hat rests his chin on his hand"
+  },
+  {
+    "id": "cathedral-group-visit",
+    "title": "Cathedral Group Visit",
+    "category": "Travel",
+    "description": "A group of visitors poses in front of a domed cathedral.",
+    "tags": [
+      "visitors",
+      "cathedral",
+      "travel",
+      "group",
+      "architecture"
+    ],
+    "preview": "assets/previews/cathedral-group-visit.png",
+    "pdf": "assets/pdfs/cathedral-group-visit.pdf",
+    "alt": "Outline drawing: a group of visitors poses in front of a domed cathedral"
+  },
+  {
+    "id": "city-cable-car",
+    "title": "City Cable Car",
+    "category": "Vehicles",
+    "description": "A cable car carries a passenger above city buildings and roads.",
+    "tags": [
+      "cable car",
+      "city",
+      "transport",
+      "buildings",
+      "travel"
+    ],
+    "preview": "assets/previews/city-cable-car.png",
+    "pdf": "assets/pdfs/city-cable-car.pdf",
+    "alt": "Outline drawing: a cable car carries a passenger above city buildings and roads"
+  },
+  {
+    "id": "park-music-group",
+    "title": "Park Music Group",
+    "category": "Travel",
+    "description": "A group gathers around a seated guitarist beneath trees.",
+    "tags": [
+      "guitar",
+      "group",
+      "park",
+      "music",
+      "trees"
+    ],
+    "preview": "assets/previews/park-music-group.png",
+    "pdf": "assets/pdfs/park-music-group.pdf",
+    "alt": "Outline drawing: a group gathers around a seated guitarist beneath trees"
+  },
+  {
+    "id": "decorative-hanging-lanterns",
+    "title": "Decorative Hanging Lanterns",
+    "category": "Culture",
+    "description": "Hanging lanterns decorate a room with patterned walls and leafy plants.",
+    "tags": [
+      "lanterns",
+      "patterns",
+      "interior",
+      "plants",
+      "decorations"
+    ],
+    "preview": "assets/previews/decorative-hanging-lanterns.png",
+    "pdf": "assets/pdfs/decorative-hanging-lanterns.pdf",
+    "alt": "Outline drawing of hanging lanterns above patterned walls and plants"
+  },
+  {
+    "id": "sharing-a-traditional-meal",
+    "title": "Sharing a Traditional Meal",
+    "category": "Food",
+    "description": "Diners share bread and other dishes around a table.",
+    "tags": [
+      "meal",
+      "bread",
+      "food",
+      "dining",
+      "table"
+    ],
+    "preview": "assets/previews/sharing-a-traditional-meal.png",
+    "pdf": "assets/pdfs/sharing-a-traditional-meal.pdf",
+    "alt": "Outline drawing of diners cutting bread beside bowls and plates"
+  },
+  {
     "id": "desert-yurt-camp",
     "title": "Desert Yurt Camp",
     "category": "Culture",
