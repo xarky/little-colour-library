@@ -2,6 +2,66 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    id: "mountain-meadow-tree",
+    title: "Mountain Meadow Tree",
+    category: "Nature",
+    description: "A lone tree stands in a grassy meadow beneath rolling mountains.",
+    tags: ["tree", "meadow", "mountains", "grass", "countryside"],
+    preview: "assets/previews/mountain-meadow-tree.png",
+    pdf: "assets/pdfs/mountain-meadow-tree.pdf",
+    alt: "Outline drawing of a central tree in a meadow with mountains and shrubs"
+  },
+  {
+    id: "wide-mountain-fields",
+    title: "Wide Mountain Fields",
+    category: "Nature",
+    description: "Scattered trees dot an open field beneath layered mountains.",
+    tags: ["fields", "trees", "mountains", "grassland", "landscape"],
+    preview: "assets/previews/wide-mountain-fields.png",
+    pdf: "assets/pdfs/wide-mountain-fields.pdf",
+    alt: "Outline drawing of scattered trees across a wide field below mountains"
+  },
+  {
+    id: "winding-river-valley",
+    title: "Winding River Valley",
+    category: "Nature",
+    description: "A winding river flows between trees and hills beside a steep bank.",
+    tags: ["river", "valley", "trees", "hills", "countryside"],
+    preview: "assets/previews/winding-river-valley.png",
+    pdf: "assets/pdfs/winding-river-valley.pdf",
+    alt: "Outline drawing of a winding river with trees, a steep bank and distant mountains"
+  },
+  {
+    id: "horses-by-the-stables",
+    title: "Horses by the Stables",
+    category: "Animals",
+    description: "One horse looks towards us while another walks beside the stables.",
+    tags: ["horses", "stables", "paddock", "farm", "animals"],
+    preview: "assets/previews/horses-by-the-stables.png",
+    pdf: "assets/pdfs/horses-by-the-stables.pdf",
+    alt: "Outline drawing of a close-up horse and a second horse beside stable buildings and fencing"
+  },
+  {
+    id: "galloping-horses",
+    title: "Galloping Horses",
+    category: "Animals",
+    description: "Two horses run across a paddock in front of a stable building.",
+    tags: ["horses", "galloping", "paddock", "stables", "farm"],
+    preview: "assets/previews/galloping-horses.png",
+    pdf: "assets/pdfs/galloping-horses.pdf",
+    alt: "Outline drawing of two horses running towards the viewer beside a fence"
+  },
+  {
+    id: "horse-and-hay-bales",
+    title: "Horse and Hay Bales",
+    category: "Animals",
+    description: "A horse stands beside a fence with hay bales and hills behind it.",
+    tags: ["horse", "hay", "paddock", "farm", "hills"],
+    preview: "assets/previews/horse-and-hay-bales.png",
+    pdf: "assets/pdfs/horse-and-hay-bales.pdf",
+    alt: "Outline drawing of a horse in side profile beside fencing and stacked hay bales"
+  },
+  {
     id: "wooden-mosque",
     title: "Wooden Mosque",
     category: "Buildings",
