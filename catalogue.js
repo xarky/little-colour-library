@@ -2,6 +2,150 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "roller-coaster-tracks",
+    "title": "Roller Coaster Tracks",
+    "category": "Attractions",
+    "description": "Sweeping roller coaster tracks rise above a park fence.",
+    "tags": [
+      "roller coaster",
+      "tracks",
+      "theme park",
+      "rides",
+      "loops"
+    ],
+    "preview": "assets/previews/roller-coaster-tracks.png",
+    "pdf": "assets/pdfs/roller-coaster-tracks.pdf",
+    "alt": "Curving roller coaster tracks and support columns"
+  },
+  {
+    "id": "castle-gateway",
+    "title": "Castle Gateway",
+    "category": "Attractions",
+    "description": "Visitors approach a castle gateway with towers and flags.",
+    "tags": [
+      "castle",
+      "gateway",
+      "towers",
+      "flags",
+      "visitors"
+    ],
+    "preview": "assets/previews/castle-gateway.png",
+    "pdf": "assets/pdfs/castle-gateway.pdf",
+    "alt": "Castle entrance with visitors and flags"
+  },
+  {
+    "id": "stunt-car-parade",
+    "title": "Stunt Car Parade",
+    "category": "Vehicles",
+    "description": "A line of stunt cars passes an arena audience.",
+    "tags": [
+      "cars",
+      "stunts",
+      "arena",
+      "audience",
+      "track"
+    ],
+    "preview": "assets/previews/stunt-car-parade.png",
+    "pdf": "assets/pdfs/stunt-car-parade.pdf",
+    "alt": "A row of stunt cars beside spectators"
+  },
+  {
+    "id": "two-wheel-stunt-cars",
+    "title": "Two-Wheel Stunt Cars",
+    "category": "Vehicles",
+    "description": "Two tilted cars perform a stunt on an arena track.",
+    "tags": [
+      "cars",
+      "stunts",
+      "wheels",
+      "arena",
+      "driving"
+    ],
+    "preview": "assets/previews/two-wheel-stunt-cars.png",
+    "pdf": "assets/pdfs/two-wheel-stunt-cars.pdf",
+    "alt": "Two tilted cars with their undersides visible"
+  },
+  {
+    "id": "stunt-arena-ramps",
+    "title": "Stunt Arena Ramps",
+    "category": "Vehicles",
+    "description": "Three stunt cars pass ramps in front of spectators.",
+    "tags": [
+      "cars",
+      "ramps",
+      "stunts",
+      "arena",
+      "spectators"
+    ],
+    "preview": "assets/previews/stunt-arena-ramps.png",
+    "pdf": "assets/pdfs/stunt-arena-ramps.pdf",
+    "alt": "Three cars near ramps and an audience"
+  },
+  {
+    "id": "theme-park-entrance",
+    "title": "Theme Park Entrance",
+    "category": "Attractions",
+    "description": "A rabbit and duck mascot welcome visitors above the park gates.",
+    "tags": [
+      "rabbit",
+      "duck",
+      "mascots",
+      "gates",
+      "theme park"
+    ],
+    "preview": "assets/previews/theme-park-entrance.png",
+    "pdf": "assets/pdfs/theme-park-entrance.pdf",
+    "alt": "Rabbit and duck mascots above entrance gates"
+  },
+  {
+    "id": "peaceful-canal",
+    "title": "Peaceful Canal",
+    "category": "Nature",
+    "description": "Trees and a bridge are reflected in a quiet canal.",
+    "tags": [
+      "canal",
+      "trees",
+      "bridge",
+      "water",
+      "reflections"
+    ],
+    "preview": "assets/previews/peaceful-canal.png",
+    "pdf": "assets/pdfs/peaceful-canal.pdf",
+    "alt": "Tree-lined canal with a distant bridge"
+  },
+  {
+    "id": "traditional-sailing-boats",
+    "title": "Traditional Sailing Boats",
+    "category": "Vehicles",
+    "description": "Traditional boats with patterned sails rest on calm water.",
+    "tags": [
+      "boats",
+      "sails",
+      "harbour",
+      "water",
+      "horse"
+    ],
+    "preview": "assets/previews/traditional-sailing-boats.png",
+    "pdf": "assets/pdfs/traditional-sailing-boats.pdf",
+    "alt": "Sailing boats with a horse motif and water reflections"
+  },
+  {
+    "id": "canal-side-harbour",
+    "title": "Canal-side Harbour",
+    "category": "Places",
+    "description": "Moored boats and waterfront buildings line a peaceful harbour.",
+    "tags": [
+      "harbour",
+      "boats",
+      "canal",
+      "buildings",
+      "reflections"
+    ],
+    "preview": "assets/previews/canal-side-harbour.png",
+    "pdf": "assets/pdfs/canal-side-harbour.pdf",
+    "alt": "Boats moored beside rows of canal-side buildings"
+  },
+  {
     "id": "big-fish-catch",
     "title": "Big Fish Catch",
     "category": "Activities",
