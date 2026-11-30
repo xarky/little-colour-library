@@ -2,6 +2,142 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "grand-mosque-gardens",
+    "title": "Grand Mosque Gardens",
+    "category": "Architecture",
+    "description": "A mosque with pointed arches, tall minarets and flower-lined paths.",
+    "tags": [
+      "mosque",
+      "minaret",
+      "garden",
+      "arches",
+      "oman",
+      "flowers"
+    ],
+    "preview": "assets/previews/grand-mosque-gardens.png",
+    "pdf": "assets/pdfs/grand-mosque-gardens.pdf",
+    "alt": "Outline drawing: a mosque with pointed arches, tall minarets and flower-lined paths"
+  },
+  {
+    "id": "mosque-minaret-walk",
+    "title": "Mosque Minaret Walk",
+    "category": "Architecture",
+    "description": "A visitor walks beside a mosque with a tall minaret and dome.",
+    "tags": [
+      "mosque",
+      "minaret",
+      "walking",
+      "dome",
+      "oman",
+      "garden"
+    ],
+    "preview": "assets/previews/mosque-minaret-walk.png",
+    "pdf": "assets/pdfs/mosque-minaret-walk.pdf",
+    "alt": "Outline drawing: a visitor walks beside a mosque with a tall minaret and dome"
+  },
+  {
+    "id": "spice-market-stall",
+    "title": "Spice Market Stall",
+    "category": "Food",
+    "description": "Baskets and jars of spices sit on patterned market shelves.",
+    "tags": [
+      "spices",
+      "market",
+      "baskets",
+      "jars",
+      "patterns",
+      "oman"
+    ],
+    "preview": "assets/previews/spice-market-stall.png",
+    "pdf": "assets/pdfs/spice-market-stall.pdf",
+    "alt": "Outline drawing: baskets and jars of spices sit on patterned market shelves"
+  },
+  {
+    "id": "mosque-archway-patterns",
+    "title": "Mosque Archway Patterns",
+    "category": "Architecture",
+    "description": "Pointed arches frame a geometric tiled floor.",
+    "tags": [
+      "arches",
+      "mosque",
+      "tiles",
+      "geometry",
+      "patterns",
+      "oman"
+    ],
+    "preview": "assets/previews/mosque-archway-patterns.png",
+    "pdf": "assets/pdfs/mosque-archway-patterns.pdf",
+    "alt": "Outline drawing: pointed arches frame a geometric tiled floor"
+  },
+  {
+    "id": "mountain-valley-sunset",
+    "title": "Mountain Valley Sunset",
+    "category": "Nature",
+    "description": "The sun sets behind rolling mountains and a rocky valley.",
+    "tags": [
+      "mountains",
+      "sunset",
+      "valley",
+      "rocks",
+      "clouds",
+      "nature"
+    ],
+    "preview": "assets/previews/mountain-valley-sunset.png",
+    "pdf": "assets/pdfs/mountain-valley-sunset.pdf",
+    "alt": "Outline drawing: the sun sets behind rolling mountains and a rocky valley"
+  },
+  {
+    "id": "friends-at-the-beach",
+    "title": "Friends at the Beach",
+    "category": "People",
+    "description": "A group of friends poses on a beach between rocky cliffs.",
+    "tags": [
+      "friends",
+      "beach",
+      "sea",
+      "cliffs",
+      "group",
+      "travel"
+    ],
+    "preview": "assets/previews/friends-at-the-beach.png",
+    "pdf": "assets/pdfs/friends-at-the-beach.pdf",
+    "alt": "Outline drawing: a group of friends poses on a beach between rocky cliffs"
+  },
+  {
+    "id": "friends-at-the-mosque",
+    "title": "Friends at the Mosque",
+    "category": "People",
+    "description": "A group of visitors poses in front of a mosque and its minarets.",
+    "tags": [
+      "friends",
+      "mosque",
+      "minaret",
+      "group",
+      "travel",
+      "oman"
+    ],
+    "preview": "assets/previews/friends-at-the-mosque.png",
+    "pdf": "assets/pdfs/friends-at-the-mosque.pdf",
+    "alt": "Outline drawing: a group of visitors poses in front of a mosque and its minarets"
+  },
+  {
+    "id": "rocky-wadi-stream",
+    "title": "Rocky Wadi Stream",
+    "category": "Nature",
+    "description": "A winding stream flows between steep rocky canyon walls.",
+    "tags": [
+      "wadi",
+      "stream",
+      "canyon",
+      "rocks",
+      "mountains",
+      "oman"
+    ],
+    "preview": "assets/previews/rocky-wadi-stream.png",
+    "pdf": "assets/pdfs/rocky-wadi-stream.pdf",
+    "alt": "Outline drawing: a winding stream flows between steep rocky canyon walls"
+  },
+  {
     id: "tree-lined-street",
     title: "Tree-lined Street",
     category: "Places",
