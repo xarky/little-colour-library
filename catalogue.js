@@ -2,6 +2,74 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "ornate-church",
+    "title": "Ornate Church",
+    "category": "Architecture",
+    "description": "An ornate church stands behind a fence and broad steps.",
+    "tags": [
+      "church",
+      "architecture",
+      "columns",
+      "statues",
+      "steps",
+      "fence"
+    ],
+    "preview": "assets/previews/ornate-church.png",
+    "pdf": "assets/pdfs/ornate-church.pdf",
+    "alt": "Outline drawing of a church with columns, statues, arched doors and a fence"
+  },
+  {
+    "id": "church-and-bell-tower",
+    "title": "Church and Bell Tower",
+    "category": "Architecture",
+    "description": "A tree-lined avenue leads to a church and its tall bell tower.",
+    "tags": [
+      "church",
+      "bell tower",
+      "trees",
+      "avenue",
+      "architecture",
+      "lamps"
+    ],
+    "preview": "assets/previews/church-and-bell-tower.png",
+    "pdf": "assets/pdfs/church-and-bell-tower.pdf",
+    "alt": "Outline drawing of a church and bell tower at the end of a tree-lined avenue"
+  },
+  {
+    "id": "saint-festival",
+    "title": "Saint Festival",
+    "category": "Culture",
+    "description": "A crowd gathers before a flower-decorated statue of a saint.",
+    "tags": [
+      "saint",
+      "festival",
+      "flowers",
+      "crowd",
+      "statue",
+      "tradition"
+    ],
+    "preview": "assets/previews/saint-festival.png",
+    "pdf": "assets/pdfs/saint-festival.pdf",
+    "alt": "Outline drawing of a haloed statue above flowers and a gathered crowd"
+  },
+  {
+    "id": "desert-camping",
+    "title": "Desert Camp",
+    "category": "Nature",
+    "description": "Raised cabins and a tent sit among rolling desert dunes.",
+    "tags": [
+      "desert",
+      "dunes",
+      "camp",
+      "cabins",
+      "tent",
+      "vehicle"
+    ],
+    "preview": "assets/previews/desert-camping.png",
+    "pdf": "assets/pdfs/desert-camping.pdf",
+    "alt": "Outline drawing of desert dunes with raised cabins, a tent, a vehicle and winding tracks"
+  },
+  {
     "id": "war-memorial",
     "title": "War Memorial",
     "category": "History",
