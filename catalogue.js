@@ -2,6 +2,150 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "sea-cave-kayaking",
+    "title": "Sea Cave Kayaking",
+    "category": "Activities",
+    "description": "Kayakers paddle beneath a rocky sea cave.",
+    "tags": [
+      "kayak",
+      "cave",
+      "sea",
+      "paddling",
+      "rocks"
+    ],
+    "preview": "assets/previews/sea-cave-kayaking.png",
+    "pdf": "assets/pdfs/sea-cave-kayaking.pdf",
+    "alt": "Kayakers beneath a rocky cave arch"
+  },
+  {
+    "id": "mountain-coast",
+    "title": "Mountain Coast",
+    "category": "Nature",
+    "description": "Mountains rise above a sweeping coastal bay.",
+    "tags": [
+      "mountains",
+      "coast",
+      "bay",
+      "cliffs",
+      "clouds"
+    ],
+    "preview": "assets/previews/mountain-coast.png",
+    "pdf": "assets/pdfs/mountain-coast.pdf",
+    "alt": "Mountain range and cliffs overlooking the sea"
+  },
+  {
+    "id": "seaside-swimming-pool",
+    "title": "Seaside Swimming Pool",
+    "category": "Places",
+    "description": "A swimming pool sits among loungers, trees and a fountain.",
+    "tags": [
+      "pool",
+      "holiday",
+      "garden",
+      "umbrella",
+      "fountain"
+    ],
+    "preview": "assets/previews/seaside-swimming-pool.png",
+    "pdf": "assets/pdfs/seaside-swimming-pool.pdf",
+    "alt": "Swimming pool with loungers and a garden fountain"
+  },
+  {
+    "id": "pebble-beach",
+    "title": "Pebble Beach",
+    "category": "Nature",
+    "description": "Gentle waves reach a pebble beach between cliffs.",
+    "tags": [
+      "beach",
+      "pebbles",
+      "waves",
+      "cliffs",
+      "sea"
+    ],
+    "preview": "assets/previews/pebble-beach.png",
+    "pdf": "assets/pdfs/pebble-beach.pdf",
+    "alt": "Pebble beach framed by two rocky headlands"
+  },
+  {
+    "id": "mountain-valley-kefalonia",
+    "title": "Mountain Valley",
+    "category": "Nature",
+    "description": "Trees and bushes fill a valley overlooking the sea.",
+    "tags": [
+      "valley",
+      "trees",
+      "hills",
+      "bushes",
+      "clouds"
+    ],
+    "preview": "assets/previews/mountain-valley-kefalonia.png",
+    "pdf": "assets/pdfs/mountain-valley-kefalonia.pdf",
+    "alt": "Leafy valley with distant hills and water"
+  },
+  {
+    "id": "harbour-village",
+    "title": "Harbour Village",
+    "category": "Places",
+    "description": "Small boats are moored beside a waterfront village.",
+    "tags": [
+      "harbour",
+      "boats",
+      "village",
+      "quay",
+      "waterfront"
+    ],
+    "preview": "assets/previews/harbour-village.png",
+    "pdf": "assets/pdfs/harbour-village.pdf",
+    "alt": "Moored boats beside a village and two walkers"
+  },
+  {
+    "id": "bay-photographer",
+    "title": "Bay Photographer",
+    "category": "Activities",
+    "description": "A visitor photographs a bay from the quay.",
+    "tags": [
+      "camera",
+      "photography",
+      "bay",
+      "sailing",
+      "holiday"
+    ],
+    "preview": "assets/previews/bay-photographer.png",
+    "pdf": "assets/pdfs/bay-photographer.pdf",
+    "alt": "Person taking a photograph beside a bay with a sailboat"
+  },
+  {
+    "id": "lobster-fisherman",
+    "title": "Lobster Fisherman",
+    "category": "People",
+    "description": "A smiling fisherman holds a crate of lobsters aboard a boat.",
+    "tags": [
+      "fisherman",
+      "lobster",
+      "boat",
+      "sea",
+      "crate"
+    ],
+    "preview": "assets/previews/lobster-fisherman.png",
+    "pdf": "assets/pdfs/lobster-fisherman.pdf",
+    "alt": "Smiling fisherman holding a crate of lobsters with a passenger behind him"
+  },
+  {
+    "id": "lobster-pans",
+    "title": "Lobster Pans",
+    "category": "Food",
+    "description": "Two pans are filled with seafood.",
+    "tags": [
+      "lobster",
+      "seafood",
+      "cooking",
+      "pans",
+      "food"
+    ],
+    "preview": "assets/previews/lobster-pans.png",
+    "pdf": "assets/pdfs/lobster-pans.pdf",
+    "alt": "Two overlapping pans containing crustaceans"
+  },
+  {
     "id": "ornate-church",
     "title": "Ornate Church",
     "category": "Architecture",
