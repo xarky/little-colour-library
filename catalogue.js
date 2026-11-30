@@ -2,6 +2,103 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "big-fish-catch",
+    "title": "Big Fish Catch",
+    "category": "Activities",
+    "description": "A smiling fisherman holds a large fish on a boat.",
+    "tags": [
+      "fishing",
+      "fish",
+      "boat",
+      "sea",
+      "fisherman"
+    ],
+    "preview": "assets/previews/big-fish-catch.png",
+    "pdf": "assets/pdfs/big-fish-catch.pdf",
+    "alt": "A man holding a fish on a boat with more fish on the deck"
+  },
+  {
+    "id": "fishing-friends",
+    "title": "Fishing Friends",
+    "category": "Activities",
+    "description": "Two fishermen show their catch aboard a boat.",
+    "tags": [
+      "fishing",
+      "fish",
+      "friends",
+      "boat",
+      "sea"
+    ],
+    "preview": "assets/previews/fishing-friends.png",
+    "pdf": "assets/pdfs/fishing-friends.pdf",
+    "alt": "Two smiling men holding fish on a boat"
+  },
+  {
+    "id": "fish-on-the-barbecue",
+    "title": "Fish on the Barbecue",
+    "category": "Food",
+    "description": "Two whole fish sit on a barbecue grill.",
+    "tags": [
+      "fish",
+      "barbecue",
+      "grill",
+      "cooking",
+      "food"
+    ],
+    "preview": "assets/previews/fish-on-the-barbecue.png",
+    "pdf": "assets/pdfs/fish-on-the-barbecue.pdf",
+    "alt": "Two fish on a rectangular barbecue grill"
+  },
+  {
+    "id": "seaside-village",
+    "title": "Seaside Village",
+    "category": "Places",
+    "description": "Sailboats float beside a hillside village and rocky waterfront.",
+    "tags": [
+      "village",
+      "sea",
+      "sailboats",
+      "coast",
+      "houses"
+    ],
+    "preview": "assets/previews/seaside-village.png",
+    "pdf": "assets/pdfs/seaside-village.pdf",
+    "alt": "Coastal houses, sailboats and rocks beside a waterfront railing"
+  },
+  {
+    "id": "harbour-sightseeing",
+    "title": "Harbour Sightseeing",
+    "category": "Places",
+    "description": "Visitors admire sailboats from a harbour promenade.",
+    "tags": [
+      "harbour",
+      "sailboats",
+      "holiday",
+      "photography",
+      "sea"
+    ],
+    "preview": "assets/previews/harbour-sightseeing.png",
+    "pdf": "assets/pdfs/harbour-sightseeing.pdf",
+    "alt": "Two visitors beside a lamp post looking towards boats in a harbour"
+  },
+  {
+    "id": "sunset-bay",
+    "title": "Sunset Bay",
+    "category": "Nature",
+    "description": "The sun sets over a curved bay framed by cliffs and bushes.",
+    "tags": [
+      "sunset",
+      "bay",
+      "cliffs",
+      "beach",
+      "sea",
+      "nature"
+    ],
+    "preview": "assets/previews/sunset-bay.png",
+    "pdf": "assets/pdfs/sunset-bay.pdf",
+    "alt": "A setting sun over a bay with cliffs and foreground bushes"
+  },
+  {
     "id": "sea-cave-kayaking",
     "title": "Sea Cave Kayaking",
     "category": "Activities",
@@ -148,7 +245,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "ornate-church",
     "title": "Ornate Church",
-    "category": "Architecture",
+    "category": "Buildings",
     "description": "An ornate church stands behind a fence and broad steps.",
     "tags": [
       "church",
@@ -165,7 +262,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "church-and-bell-tower",
     "title": "Church and Bell Tower",
-    "category": "Architecture",
+    "category": "Buildings",
     "description": "A tree-lined avenue leads to a church and its tall bell tower.",
     "tags": [
       "church",
