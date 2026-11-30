@@ -2,6 +2,56 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    id: "tree-lined-street",
+    title: "Tree-lined Street",
+    category: "Places",
+    description: "A quiet street is lined with leafy trees and a parked car.",
+    tags: ["street", "trees", "car", "houses", "lamppost"],
+    preview: "assets/previews/tree-lined-street.png",
+    pdf: "assets/pdfs/tree-lined-street.pdf",
+    alt: "Outline drawing of a tree-lined residential street with a car"
+  },
+  {
+    id: "ferris-wheel-promenade",
+    title: "Ferris Wheel Promenade",
+    category: "Places",
+    description: "A giant Ferris wheel stands beyond a palm-lined walkway.",
+    tags: ["ferris wheel", "palms", "promenade", "lamps", "fairground"],
+    preview: "assets/previews/ferris-wheel-promenade.png",
+    pdf: "assets/pdfs/ferris-wheel-promenade.pdf",
+    alt: "Outline drawing of a Ferris wheel at the end of a paved walkway"
+  },
+  {
+    id: "friends-at-the-ferris-wheel",
+    title: "Friends at the Ferris Wheel",
+    category: "People",
+    description: "A group of friends poses together in front of a Ferris wheel.",
+    tags: ["friends", "ferris wheel", "group", "outing", "fairground"],
+    preview: "assets/previews/friends-at-the-ferris-wheel.png",
+    pdf: "assets/pdfs/friends-at-the-ferris-wheel.pdf",
+    alt: "Outline drawing of friends standing and kneeling in front of a Ferris wheel"
+  },
+  {
+    id: "friends-by-the-sea",
+    title: "Friends by the Sea",
+    category: "People",
+    description: "A group gathers at a wooden railing overlooking the sea.",
+    tags: ["friends", "sea", "beach", "railing", "seaside"],
+    preview: "assets/previews/friends-by-the-sea.png",
+    pdf: "assets/pdfs/friends-by-the-sea.pdf",
+    alt: "Outline drawing of a group on a wooden boardwalk beside the sea"
+  },
+  {
+    id: "zip-line-fun",
+    title: "Zip Line Fun",
+    category: "Activities",
+    description: "Children run through a park beside a rider on a zip line.",
+    tags: ["zip line", "park", "running", "playground", "outdoors"],
+    preview: "assets/previews/zip-line-fun.png",
+    pdf: "assets/pdfs/zip-line-fun.pdf",
+    alt: "Outline drawing of children running beside a zip line rider in a park"
+  },
+  {
     "id": "roller-coaster-tracks",
     "title": "Roller Coaster Tracks",
     "category": "Attractions",
