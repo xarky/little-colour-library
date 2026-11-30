@@ -99,6 +99,150 @@ window.COLOUR_CATALOGUE = [
     "alt": "A setting sun over a bay with cliffs and foreground bushes"
   },
   {
+    "id": "world-cup-portrait",
+    "title": "World Cup Portrait",
+    "category": "Sport",
+    "description": "A smiling football fan holds a globe-shaped trophy.",
+    "tags": [
+      "football",
+      "trophy",
+      "world cup",
+      "fan",
+      "sport"
+    ],
+    "preview": "assets/previews/world-cup-portrait.png",
+    "pdf": "assets/pdfs/world-cup-portrait.pdf",
+    "alt": "A standing man with sunglasses and a globe-shaped trophy"
+  },
+  {
+    "id": "european-cup-portrait",
+    "title": "European Cup Portrait",
+    "category": "Sport",
+    "description": "A football fan proudly holds a large two-handled cup.",
+    "tags": [
+      "football",
+      "cup",
+      "trophy",
+      "fan",
+      "sport"
+    ],
+    "preview": "assets/previews/european-cup-portrait.png",
+    "pdf": "assets/pdfs/european-cup-portrait.pdf",
+    "alt": "A standing man holding a large two-handled trophy"
+  },
+  {
+    "id": "leaning-tower-of-pisa",
+    "title": "Leaning Tower of Pisa",
+    "category": "Landmarks",
+    "description": "The famous leaning tower stands beside a cathedral.",
+    "tags": [
+      "pisa",
+      "italy",
+      "tower",
+      "cathedral",
+      "architecture"
+    ],
+    "preview": "assets/previews/leaning-tower-of-pisa.png",
+    "pdf": "assets/pdfs/leaning-tower-of-pisa.pdf",
+    "alt": "Leaning tower with arched galleries beside a cathedral and path"
+  },
+  {
+    "id": "pisa-baptistery",
+    "title": "Pisa Baptistery",
+    "category": "Landmarks",
+    "description": "A domed baptistery stands in an open square.",
+    "tags": [
+      "pisa",
+      "italy",
+      "baptistery",
+      "dome",
+      "architecture"
+    ],
+    "preview": "assets/previews/pisa-baptistery.png",
+    "pdf": "assets/pdfs/pisa-baptistery.pdf",
+    "alt": "Round baptistery with a dome and rows of arches"
+  },
+  {
+    "id": "pisa-cathedral",
+    "title": "Pisa Cathedral",
+    "category": "Landmarks",
+    "description": "Visitors explore a square in front of an ornate cathedral.",
+    "tags": [
+      "pisa",
+      "italy",
+      "cathedral",
+      "arches",
+      "architecture"
+    ],
+    "preview": "assets/previews/pisa-cathedral.png",
+    "pdf": "assets/pdfs/pisa-cathedral.pdf",
+    "alt": "Cathedral facade with arched doors and visitors in a square"
+  },
+  {
+    "id": "football-trophy-trio",
+    "title": "Football Trophy Trio",
+    "category": "Sport",
+    "description": "Two boys and a man pose with football trophies.",
+    "tags": [
+      "football",
+      "trophies",
+      "boys",
+      "team",
+      "sport"
+    ],
+    "preview": "assets/previews/football-trophy-trio.png",
+    "pdf": "assets/pdfs/football-trophy-trio.pdf",
+    "alt": "Two boys and a man standing together with two trophies"
+  },
+  {
+    "id": "ornate-tournament-trophy",
+    "title": "Ornate Tournament Trophy",
+    "category": "Sport",
+    "description": "A tall trophy has decorative curved handles and a pedestal.",
+    "tags": [
+      "trophy",
+      "cup",
+      "award",
+      "competition",
+      "sport"
+    ],
+    "preview": "assets/previews/ornate-tournament-trophy.png",
+    "pdf": "assets/pdfs/ornate-tournament-trophy.pdf",
+    "alt": "Large cup with curled handles and a rectangular base"
+  },
+  {
+    "id": "trophy-at-the-airport",
+    "title": "Trophy at the Airport",
+    "category": "Travel",
+    "description": "A boy carries a trophy beside an aeroplane and boarding stairs.",
+    "tags": [
+      "airport",
+      "aeroplane",
+      "trophy",
+      "travel",
+      "backpack"
+    ],
+    "preview": "assets/previews/trophy-at-the-airport.png",
+    "pdf": "assets/pdfs/trophy-at-the-airport.pdf",
+    "alt": "Boy holding a trophy and wearing a backpack beside boarding stairs"
+  },
+  {
+    "id": "friends-by-a-forklift",
+    "title": "Friends by a Forklift",
+    "category": "People",
+    "description": "A group of friends poses beside a forklift outside a building.",
+    "tags": [
+      "friends",
+      "group",
+      "forklift",
+      "building",
+      "people"
+    ],
+    "preview": "assets/previews/friends-by-a-forklift.png",
+    "pdf": "assets/pdfs/friends-by-a-forklift.pdf",
+    "alt": "Group of people standing beside a forklift and doorway"
+  },
+  {
     "id": "sea-cave-kayaking",
     "title": "Sea Cave Kayaking",
     "category": "Activities",
