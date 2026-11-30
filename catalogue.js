@@ -4,7 +4,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "grand-mosque-gardens",
     "title": "Grand Mosque Gardens",
-    "category": "Architecture",
+    "category": "Buildings",
     "description": "A mosque with pointed arches, tall minarets and flower-lined paths.",
     "tags": [
       "mosque",
@@ -21,7 +21,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "mosque-minaret-walk",
     "title": "Mosque Minaret Walk",
-    "category": "Architecture",
+    "category": "Buildings",
     "description": "A visitor walks beside a mosque with a tall minaret and dome.",
     "tags": [
       "mosque",
@@ -55,7 +55,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "mosque-archway-patterns",
     "title": "Mosque Archway Patterns",
-    "category": "Architecture",
+    "category": "Buildings",
     "description": "Pointed arches frame a geometric tiled floor.",
     "tags": [
       "arches",
@@ -190,7 +190,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "roller-coaster-tracks",
     "title": "Roller Coaster Tracks",
-    "category": "Attractions",
+    "category": "Outdoors",
     "description": "Sweeping roller coaster tracks rise above a park fence.",
     "tags": [
       "roller coaster",
@@ -206,7 +206,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "castle-gateway",
     "title": "Castle Gateway",
-    "category": "Attractions",
+    "category": "Buildings",
     "description": "Visitors approach a castle gateway with towers and flags.",
     "tags": [
       "castle",
@@ -270,7 +270,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "theme-park-entrance",
     "title": "Theme Park Entrance",
-    "category": "Attractions",
+    "category": "Buildings",
     "description": "A rabbit and duck mascot welcome visitors above the park gates.",
     "tags": [
       "rabbit",
@@ -3093,7 +3093,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "bishkek-unity-monument",
     "title": "Unity Monument",
-    "category": "Monuments",
+    "category": "Landmarks",
     "description": "Two sculpted figures push against a large stone wall.",
     "tags": [
       "statue",
@@ -3109,7 +3109,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "bishkek-horseback-monument",
     "title": "Horseback Monument",
-    "category": "Monuments",
+    "category": "Landmarks",
     "description": "A flag-bearing rider sits on a leaping horse above a stone pedestal.",
     "tags": [
       "horse",
@@ -3125,7 +3125,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "bishkek-circular-monument",
     "title": "Circular Monument",
-    "category": "Monuments",
+    "category": "Landmarks",
     "description": "A standing figure is framed by a circular monument and garden shrubs.",
     "tags": [
       "statue",
@@ -3157,7 +3157,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "bishkek-document-statue",
     "title": "Statue with a Document",
-    "category": "Monuments",
+    "category": "Landmarks",
     "description": "A uniformed statue holds a document beside a draped coat.",
     "tags": [
       "statue",
@@ -5793,7 +5793,7 @@ window.COLOUR_CATALOGUE = [
   {
     id: "mermaid-on-rocks",
     title: "Mermaid on the Rocks",
-    category: "Monuments",
+    category: "Landmarks",
     description: "Colour a beautiful mermaid resting on seaside rocks, surrounded by rolling ocean waves in this magical underwater-inspired scene.",
     tags: ["mermaid", "sea", "ocean", "rocks", "waves", "monument", "seaside", "mythical creatures"],
     preview: "assets/previews/mermaid-on-rocks.png",
