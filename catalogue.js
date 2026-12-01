@@ -2,6 +2,134 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "balloons-on-the-ground",
+    "title": "Balloons on the Ground",
+    "category": "Vehicles",
+    "description": "A balloon rests on its side in the desert.",
+    "tags": [
+      "balloon",
+      "desert",
+      "crew",
+      "basket",
+      "inflation"
+    ],
+    "preview": "assets/previews/balloons-on-the-ground.png",
+    "pdf": "assets/pdfs/balloons-on-the-ground.pdf",
+    "alt": "A partly inflated balloon beside a basket and three people"
+  },
+  {
+    "id": "balloon-burner",
+    "title": "Balloon Burner",
+    "category": "Vehicles",
+    "description": "People watch as two balloons are inflated in the desert.",
+    "tags": [
+      "balloon",
+      "burner",
+      "flame",
+      "desert",
+      "crew"
+    ],
+    "preview": "assets/previews/balloon-burner.png",
+    "pdf": "assets/pdfs/balloon-burner.pdf",
+    "alt": "Two balloons on their sides with a burner and people"
+  },
+  {
+    "id": "balloon-inflation-fan",
+    "title": "Balloon Inflation Fan",
+    "category": "Vehicles",
+    "description": "A crew prepares an upright balloon beside an inflation fan.",
+    "tags": [
+      "balloon",
+      "fan",
+      "basket",
+      "crew",
+      "desert"
+    ],
+    "preview": "assets/previews/balloon-inflation-fan.png",
+    "pdf": "assets/pdfs/balloon-inflation-fan.pdf",
+    "alt": "An upright balloon with a flame, basket, fan and two people"
+  },
+  {
+    "id": "balloon-ready-for-flight",
+    "title": "Balloon Ready for Flight",
+    "category": "Vehicles",
+    "description": "A crew gathers around a balloon basket beside a pickup truck.",
+    "tags": [
+      "balloon",
+      "truck",
+      "basket",
+      "crew",
+      "desert"
+    ],
+    "preview": "assets/previews/balloon-ready-for-flight.png",
+    "pdf": "assets/pdfs/balloon-ready-for-flight.pdf",
+    "alt": "An upright balloon with a pickup truck and four people"
+  },
+  {
+    "id": "balloon-take-off",
+    "title": "Balloon Take-off",
+    "category": "Vehicles",
+    "description": "A person waves as a balloon floats above the desert.",
+    "tags": [
+      "balloon",
+      "flight",
+      "waving",
+      "desert",
+      "truck"
+    ],
+    "preview": "assets/previews/balloon-take-off.png",
+    "pdf": "assets/pdfs/balloon-take-off.pdf",
+    "alt": "A flying balloon above a waving person and part of a truck"
+  },
+  {
+    "id": "desert-sunrise",
+    "title": "Desert Sunrise",
+    "category": "Nature",
+    "description": "The sun rises above rolling desert dunes.",
+    "tags": [
+      "sunrise",
+      "sun",
+      "desert",
+      "dunes",
+      "sky"
+    ],
+    "preview": "assets/previews/desert-sunrise.png",
+    "pdf": "assets/pdfs/desert-sunrise.pdf",
+    "alt": "A rising sun with rays above layered dunes"
+  },
+  {
+    "id": "balloon-over-dunes",
+    "title": "Balloon over Dunes",
+    "category": "Vehicles",
+    "description": "A balloon floats above sweeping desert dunes.",
+    "tags": [
+      "balloon",
+      "flight",
+      "desert",
+      "dunes",
+      "rocks"
+    ],
+    "preview": "assets/previews/balloon-over-dunes.png",
+    "pdf": "assets/pdfs/balloon-over-dunes.pdf",
+    "alt": "A small balloon above curved desert ridges and rocks"
+  },
+  {
+    "id": "desert-dune-ridges",
+    "title": "Desert Dune Ridges",
+    "category": "Nature",
+    "description": "Curving sand dunes stretch towards distant hills.",
+    "tags": [
+      "desert",
+      "dunes",
+      "sand",
+      "hills",
+      "landscape"
+    ],
+    "preview": "assets/previews/desert-dune-ridges.png",
+    "pdf": "assets/pdfs/desert-dune-ridges.pdf",
+    "alt": "Sweeping dune ridges leading towards distant hills"
+  },
+  {
     "id": "palm-lined-oasis",
     "title": "Palm-lined Oasis",
     "category": "Nature",
