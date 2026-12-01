@@ -2,6 +2,150 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "friends-in-the-old-town",
+    "title": "Friends in the Old Town",
+    "category": "Travel",
+    "description": "A smiling group gathers in an alley near a mosque.",
+    "tags": [
+      "friends",
+      "alley",
+      "mosque",
+      "travel",
+      "people"
+    ],
+    "preview": "assets/previews/friends-in-the-old-town.png",
+    "pdf": "assets/pdfs/friends-in-the-old-town.pdf",
+    "alt": "Smiling people in a narrow alley with a mosque behind them"
+  },
+  {
+    "id": "desert-quad-bikes",
+    "title": "Desert Quad Bikes",
+    "category": "Vehicles",
+    "description": "Four helmeted adventurers explore the desert on quad bikes.",
+    "tags": [
+      "quad bikes",
+      "desert",
+      "helmets",
+      "dunes",
+      "adventure"
+    ],
+    "preview": "assets/previews/desert-quad-bikes.png",
+    "pdf": "assets/pdfs/desert-quad-bikes.pdf",
+    "alt": "Four helmeted riders with quad bikes and dunes"
+  },
+  {
+    "id": "boats-by-the-bridge",
+    "title": "Boats by the Bridge",
+    "category": "Vehicles",
+    "description": "Boats rest beside a harbour with a bridge in the distance.",
+    "tags": [
+      "boats",
+      "harbour",
+      "bridge",
+      "shore",
+      "water"
+    ],
+    "preview": "assets/previews/boats-by-the-bridge.png",
+    "pdf": "assets/pdfs/boats-by-the-bridge.pdf",
+    "alt": "Boats beside a harbour and suspension bridge"
+  },
+  {
+    "id": "traditional-wooden-boat",
+    "title": "Traditional Wooden Boat",
+    "category": "Vehicles",
+    "description": "A traditional boat rests on supports with a ladder beside it.",
+    "tags": [
+      "boat",
+      "dhow",
+      "ladder",
+      "boatyard",
+      "wooden boat"
+    ],
+    "preview": "assets/previews/traditional-wooden-boat.png",
+    "pdf": "assets/pdfs/traditional-wooden-boat.pdf",
+    "alt": "Traditional boat with a canopy and ladder"
+  },
+  {
+    "id": "coastal-lighthouse",
+    "title": "Coastal Lighthouse",
+    "category": "Travel",
+    "description": "A tall round lighthouse features arched windows and decorative bands.",
+    "tags": [
+      "lighthouse",
+      "tower",
+      "windows",
+      "architecture",
+      "coast"
+    ],
+    "preview": "assets/previews/coastal-lighthouse.png",
+    "pdf": "assets/pdfs/coastal-lighthouse.pdf",
+    "alt": "Round lighthouse with arched windows and a stepped base"
+  },
+  {
+    "id": "view-across-the-bay",
+    "title": "View Across the Bay",
+    "category": "Travel",
+    "description": "A small boat floats in a bay framed by hills and a decorative wall.",
+    "tags": [
+      "bay",
+      "boat",
+      "bridge",
+      "hills",
+      "waterfront"
+    ],
+    "preview": "assets/previews/view-across-the-bay.png",
+    "pdf": "assets/pdfs/view-across-the-bay.pdf",
+    "alt": "Bay with a boat, distant bridge and pointed wall"
+  },
+  {
+    "id": "waterfront-at-dusk",
+    "title": "Waterfront at Dusk",
+    "category": "Travel",
+    "description": "A lighthouse and coastal buildings reflect in the water.",
+    "tags": [
+      "lighthouse",
+      "waterfront",
+      "reflections",
+      "coast",
+      "rocks"
+    ],
+    "preview": "assets/previews/waterfront-at-dusk.png",
+    "pdf": "assets/pdfs/waterfront-at-dusk.pdf",
+    "alt": "Coastal buildings and lighthouse across water with rocks in front"
+  },
+  {
+    "id": "stars-over-the-desert",
+    "title": "Stars over the Desert",
+    "category": "Nature",
+    "description": "Stars shine above rolling dunes and tufts of desert grass.",
+    "tags": [
+      "stars",
+      "desert",
+      "dunes",
+      "grass",
+      "night"
+    ],
+    "preview": "assets/previews/stars-over-the-desert.png",
+    "pdf": "assets/pdfs/stars-over-the-desert.pdf",
+    "alt": "Starry sky over dunes with grass on both sides"
+  },
+  {
+    "id": "starry-sand-dunes",
+    "title": "Starry Sand Dunes",
+    "category": "Nature",
+    "description": "Curving sand ripples lead towards grassy dunes beneath the stars.",
+    "tags": [
+      "stars",
+      "sand",
+      "dunes",
+      "ripples",
+      "desert"
+    ],
+    "preview": "assets/previews/starry-sand-dunes.png",
+    "pdf": "assets/pdfs/starry-sand-dunes.pdf",
+    "alt": "Rippling sand and grassy dunes beneath outlined stars"
+  },
+  {
     "id": "canyon-abseiling",
     "title": "Canyon Abseiling",
     "category": "Activities",
