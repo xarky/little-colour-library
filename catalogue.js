@@ -4,7 +4,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "canyon-abseiling",
     "title": "Canyon Abseiling",
-    "category": "Adventure",
+    "category": "Activities",
     "description": "A smiling climber holds a rope above a rocky pool.",
     "tags": [
       "abseiling",
@@ -21,7 +21,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "rocky-canyon-adventure",
     "title": "Rocky Canyon Adventure",
-    "category": "Adventure",
+    "category": "Activities",
     "description": "Two adventurers explore a rocky canyon pool.",
     "tags": [
       "canyon",
@@ -86,7 +86,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "canyon-hiking",
     "title": "Canyon Hiking",
-    "category": "Adventure",
+    "category": "Activities",
     "description": "A group of hikers follows a trail between cliffs and palm trees.",
     "tags": [
       "hiking",
