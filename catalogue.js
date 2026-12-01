@@ -2,6 +2,122 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "canyon-abseiling",
+    "title": "Canyon Abseiling",
+    "category": "Adventure",
+    "description": "A smiling climber holds a rope above a rocky pool.",
+    "tags": [
+      "abseiling",
+      "climber",
+      "rope",
+      "helmet",
+      "rocks",
+      "pool"
+    ],
+    "preview": "assets/previews/canyon-abseiling.png",
+    "pdf": "assets/pdfs/canyon-abseiling.pdf",
+    "alt": "A helmeted climber holding ropes on a rocky ledge"
+  },
+  {
+    "id": "rocky-canyon-adventure",
+    "title": "Rocky Canyon Adventure",
+    "category": "Adventure",
+    "description": "Two adventurers explore a rocky canyon pool.",
+    "tags": [
+      "canyon",
+      "abseiling",
+      "swimming",
+      "rocks",
+      "rope",
+      "adventure"
+    ],
+    "preview": "assets/previews/rocky-canyon-adventure.png",
+    "pdf": "assets/pdfs/rocky-canyon-adventure.pdf",
+    "alt": "A climber on ropes and a swimmer among canyon rocks"
+  },
+  {
+    "id": "boat-under-bridge",
+    "title": "Boat Under the Bridge",
+    "category": "Vehicles",
+    "description": "A cabin boat floats beneath a suspension bridge.",
+    "tags": [
+      "boat",
+      "bridge",
+      "water",
+      "cabin",
+      "mountains"
+    ],
+    "preview": "assets/previews/boat-under-bridge.png",
+    "pdf": "assets/pdfs/boat-under-bridge.pdf",
+    "alt": "A cabin boat beneath a suspension bridge with hills behind"
+  },
+  {
+    "id": "sunset-over-sea",
+    "title": "Sunset over the Sea",
+    "category": "Nature",
+    "description": "The sun sets over calm water beneath drifting clouds.",
+    "tags": [
+      "sunset",
+      "sea",
+      "clouds",
+      "coast",
+      "waves"
+    ],
+    "preview": "assets/previews/sunset-over-sea.png",
+    "pdf": "assets/pdfs/sunset-over-sea.pdf",
+    "alt": "Sun setting behind a distant coastline above rippling water"
+  },
+  {
+    "id": "desert-quad-bike",
+    "title": "Desert Quad Bike",
+    "category": "Vehicles",
+    "description": "A helmeted rider explores sandy dunes on a quad bike.",
+    "tags": [
+      "quad bike",
+      "desert",
+      "dunes",
+      "helmet",
+      "rider"
+    ],
+    "preview": "assets/previews/desert-quad-bike.png",
+    "pdf": "assets/pdfs/desert-quad-bike.pdf",
+    "alt": "A helmeted rider on a quad bike with dunes behind"
+  },
+  {
+    "id": "canyon-hiking",
+    "title": "Canyon Hiking",
+    "category": "Adventure",
+    "description": "A group of hikers follows a trail between cliffs and palm trees.",
+    "tags": [
+      "hiking",
+      "canyon",
+      "palms",
+      "trail",
+      "mountains",
+      "walkers"
+    ],
+    "preview": "assets/previews/canyon-hiking.png",
+    "pdf": "assets/pdfs/canyon-hiking.pdf",
+    "alt": "Walkers with bags following a path through a palm-lined canyon"
+  },
+  {
+    "id": "rocky-oasis-1",
+    "title": "Rocky Oasis",
+    "category": "Nature",
+    "description": "Palm trees and rocky cliffs surround a peaceful pool.",
+    "tags": [
+      "oasis",
+      "palms",
+      "pool",
+      "cliffs",
+      "rocks",
+      "water"
+    ],
+    "preview": "assets/previews/rocky-oasis-1.png",
+    "pdf": "assets/pdfs/rocky-oasis-1.pdf",
+    "alt": "A pool beside rocky cliffs and palm trees"
+  },
+  {
     id: "rocky-oasis",
     title: "Rocky Oasis",
     category: "Nature",
