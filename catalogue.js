@@ -2,6 +2,66 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    id: "rocky-oasis",
+    title: "Rocky Oasis",
+    category: "Nature",
+    description: "Hikers walk beside a peaceful pool beneath rocky cliffs and a palm tree.",
+    tags: ["hikers", "pool", "palm tree", "cliffs", "rocks", "oasis"],
+    preview: "assets/previews/rocky-oasis.png",
+    pdf: "assets/pdfs/rocky-oasis.pdf",
+    alt: "Outline drawing of hikers walk beside a peaceful pool beneath rocky cliffs and a palm tree"
+  },
+  {
+    id: "winding-canyon-stream",
+    title: "Winding Canyon Stream",
+    category: "Nature",
+    description: "A stream winds between large boulders and layered canyon walls.",
+    tags: ["stream", "canyon", "boulders", "rocks", "hikers", "water"],
+    preview: "assets/previews/winding-canyon-stream.png",
+    pdf: "assets/pdfs/winding-canyon-stream.pdf",
+    alt: "Outline drawing of a stream winds between large boulders and layered canyon walls"
+  },
+  {
+    id: "canyon-swimming-pool",
+    title: "Canyon Swimming Pool",
+    category: "Nature",
+    description: "Visitors swim and rest among the rocks beneath towering canyon walls.",
+    tags: ["canyon", "swimming", "pool", "cliffs", "rocks", "visitors"],
+    preview: "assets/previews/canyon-swimming-pool.png",
+    pdf: "assets/pdfs/canyon-swimming-pool.pdf",
+    alt: "Outline drawing of visitors swim and rest among the rocks beneath towering canyon walls"
+  },
+  {
+    id: "canyon-swimming-adventure",
+    title: "Canyon Swimming Adventure",
+    category: "Nature",
+    description: "A swimmer steps towards a rocky pool where other visitors are enjoying the water.",
+    tags: ["swimming", "canyon", "pool", "water", "rocks", "adventure"],
+    preview: "assets/previews/canyon-swimming-adventure.png",
+    pdf: "assets/pdfs/canyon-swimming-adventure.pdf",
+    alt: "Outline drawing of a swimmer steps towards a rocky pool where other visitors are enjoying the water"
+  },
+  {
+    id: "hidden-rock-pool",
+    title: "Hidden Rock Pool",
+    category: "Nature",
+    description: "Steps lead down to a quiet pool surrounded by layers of rock.",
+    tags: ["pool", "sinkhole", "steps", "rocks", "water", "visitors"],
+    preview: "assets/previews/hidden-rock-pool.png",
+    pdf: "assets/pdfs/hidden-rock-pool.pdf",
+    alt: "Outline drawing of steps lead down to a quiet pool surrounded by layers of rock"
+  },
+  {
+    id: "sinkhole-swimming-adventure",
+    title: "Sinkhole Swimming Adventure",
+    category: "Nature",
+    description: "Visitors explore a rocky sinkhole and swim in its large natural pool.",
+    tags: ["sinkhole", "swimming", "pool", "steps", "rocks", "visitors"],
+    preview: "assets/previews/sinkhole-swimming-adventure.png",
+    pdf: "assets/pdfs/sinkhole-swimming-adventure.pdf",
+    alt: "Outline drawing of visitors explore a rocky sinkhole and swim in its large natural pool"
+  },
+  {
     "id": "grand-mosque-gardens",
     "title": "Grand Mosque Gardens",
     "category": "Buildings",
