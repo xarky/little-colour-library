@@ -2,6 +2,86 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "palm-lined-oasis",
+    "title": "Palm-lined Oasis",
+    "category": "Nature",
+    "description": "A peaceful oasis lies among palm trees, hills and a little bridge.",
+    "tags": [
+      "oasis",
+      "palms",
+      "water",
+      "hills",
+      "bridge"
+    ],
+    "preview": "assets/previews/palm-lined-oasis.png",
+    "pdf": "assets/pdfs/palm-lined-oasis.pdf",
+    "alt": "Outline of an oasis with palms, a pavilion and a bridge"
+  },
+  {
+    "id": "resting-by-the-oasis",
+    "title": "Resting by the Oasis",
+    "category": "Nature",
+    "description": "Visitors sit beneath a tree beside a peaceful oasis.",
+    "tags": [
+      "oasis",
+      "tree",
+      "visitors",
+      "water",
+      "cliffs"
+    ],
+    "preview": "assets/previews/resting-by-the-oasis.png",
+    "pdf": "assets/pdfs/resting-by-the-oasis.pdf",
+    "alt": "Two seated visitors beneath a tree beside water"
+  },
+  {
+    "id": "rock-pool-swimmer",
+    "title": "Rock Pool Swimmer",
+    "category": "Nature",
+    "description": "A swimmer explores a pool surrounded by smooth rocks.",
+    "tags": [
+      "swimming",
+      "pool",
+      "rocks",
+      "water",
+      "outdoors"
+    ],
+    "preview": "assets/previews/rock-pool-swimmer.png",
+    "pdf": "assets/pdfs/rock-pool-swimmer.pdf",
+    "alt": "Swimmer in a pool surrounded by layered rocks"
+  },
+  {
+    "id": "rocky-waterway",
+    "title": "Rocky Waterway",
+    "category": "Nature",
+    "description": "A winding waterway passes between rocks towards a little bridge.",
+    "tags": [
+      "waterway",
+      "rocks",
+      "bridge",
+      "palms",
+      "gorge"
+    ],
+    "preview": "assets/previews/rocky-waterway.png",
+    "pdf": "assets/pdfs/rocky-waterway.pdf",
+    "alt": "Rocky waterway leading towards a bridge and palm trees"
+  },
+  {
+    "id": "desert-sand-toss",
+    "title": "Desert Sand Toss",
+    "category": "Travel",
+    "description": "A smiling visitor sits on a dune and tosses sand into the air.",
+    "tags": [
+      "desert",
+      "sand",
+      "dunes",
+      "sunglasses",
+      "travel"
+    ],
+    "preview": "assets/previews/desert-sand-toss.png",
+    "pdf": "assets/pdfs/desert-sand-toss.pdf",
+    "alt": "Seated man wearing sunglasses and tossing sand above dunes"
+  },
+  {
     "id": "friends-in-the-old-town",
     "title": "Friends in the Old Town",
     "category": "Travel",
