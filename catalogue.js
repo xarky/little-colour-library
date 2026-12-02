@@ -38,7 +38,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "mountain-telescope",
     "title": "Mountain Telescope",
-    "category": "Science",
+    "category": "Outdoors",
     "description": "A hooded observer adjusts a large telescope on a tripod.",
     "tags": [
       "telescope",
