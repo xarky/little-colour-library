@@ -2,6 +2,108 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "rocky-mountain-canyon",
+    "title": "Rocky Mountain Canyon",
+    "category": "Nature",
+    "description": "Layered cliffs rise above a rocky landscape dotted with shrubs.",
+    "tags": [
+      "canyon",
+      "mountains",
+      "cliffs",
+      "rocks",
+      "shrubs",
+      "clouds"
+    ],
+    "preview": "assets/previews/rocky-mountain-canyon.png",
+    "pdf": "assets/pdfs/rocky-mountain-canyon.pdf",
+    "alt": "Layered canyon cliffs with rocks, shrubs and clouds"
+  },
+  {
+    "id": "cliffside-tower",
+    "title": "Cliffside Tower",
+    "category": "Buildings",
+    "description": "A tall building with arched windows overlooks a rugged mountain landscape.",
+    "tags": [
+      "tower",
+      "architecture",
+      "mountains",
+      "cliffs",
+      "rocks",
+      "clouds"
+    ],
+    "preview": "assets/previews/cliffside-tower.png",
+    "pdf": "assets/pdfs/cliffside-tower.pdf",
+    "alt": "Tall cliffside building with arched windows and distant mountains"
+  },
+  {
+    "id": "mountain-telescope",
+    "title": "Mountain Telescope",
+    "category": "Science",
+    "description": "A hooded observer adjusts a large telescope on a tripod.",
+    "tags": [
+      "telescope",
+      "astronomy",
+      "tripod",
+      "observer",
+      "science",
+      "mountains"
+    ],
+    "preview": "assets/previews/mountain-telescope.png",
+    "pdf": "assets/pdfs/mountain-telescope.pdf",
+    "alt": "Hooded person adjusting a telescope mounted on a tripod"
+  },
+  {
+    "id": "mountain-hiking-friends",
+    "title": "Mountain Hiking Friends",
+    "category": "Activities",
+    "description": "A group of hikers gathers for a picture beside a mountain viewpoint.",
+    "tags": [
+      "hiking",
+      "friends",
+      "mountains",
+      "backpacks",
+      "viewpoint",
+      "walking"
+    ],
+    "preview": "assets/previews/mountain-hiking-friends.png",
+    "pdf": "assets/pdfs/mountain-hiking-friends.pdf",
+    "alt": "Group of hikers beside a railing with mountains and a distant building"
+  },
+  {
+    "id": "terraced-mountain-trail",
+    "title": "Terraced Mountain Trail",
+    "category": "Activities",
+    "description": "Hikers follow a rocky trail below sweeping hillside terraces.",
+    "tags": [
+      "hiking",
+      "trail",
+      "terraces",
+      "mountains",
+      "backpacks",
+      "rocks"
+    ],
+    "preview": "assets/previews/terraced-mountain-trail.png",
+    "pdf": "assets/pdfs/terraced-mountain-trail.pdf",
+    "alt": "Hikers with backpacks on a rocky path beneath hillside terraces"
+  },
+  {
+    "id": "village-mountain-view",
+    "title": "Village Mountain View",
+    "category": "Activities",
+    "description": "A hiker wearing a sun hat sits on a rock above a mountain village.",
+    "tags": [
+      "hiker",
+      "village",
+      "mountains",
+      "sun hat",
+      "rocks",
+      "valley"
+    ],
+    "preview": "assets/previews/village-mountain-view.png",
+    "pdf": "assets/pdfs/village-mountain-view.pdf",
+    "alt": "Seated hiker in a sun hat overlooking a village and mountain valley"
+  },
+  {
     "id": "mountain-village",
     "title": "Mountain Village",
     "category": "Places",
