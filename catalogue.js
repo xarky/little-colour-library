@@ -2,6 +2,125 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "fort-town-and-mountains",
+    "title": "Fort Town and Mountains",
+    "category": "Places",
+    "description": "A mountain town stretches beyond the rounded walls of a fort.",
+    "tags": [
+      "fort",
+      "town",
+      "mountains",
+      "minaret",
+      "palm trees",
+      "oman"
+    ],
+    "preview": "assets/previews/fort-town-and-mountains.png",
+    "pdf": "assets/pdfs/fort-town-and-mountains.pdf",
+    "alt": "Fort walls overlooking a town with a minaret, palm trees and mountains"
+  },
+  {
+    "id": "historic-fort-cannon",
+    "title": "Historic Fort Cannon",
+    "category": "History",
+    "description": "An old cannon rests on a wheeled carriage inside a fort.",
+    "tags": [
+      "cannon",
+      "fort",
+      "history",
+      "carriage",
+      "window",
+      "museum"
+    ],
+    "preview": "assets/previews/historic-fort-cannon.png",
+    "pdf": "assets/pdfs/historic-fort-cannon.pdf",
+    "alt": "Historic cannon on a wheeled carriage beside a cage of cannonballs"
+  },
+  {
+    "id": "mosque-behind-fort-walls",
+    "title": "Mosque Behind Fort Walls",
+    "category": "Places",
+    "description": "A patterned mosque dome and tall minaret rise behind rounded fort walls.",
+    "tags": [
+      "mosque",
+      "dome",
+      "minaret",
+      "fort",
+      "mountains",
+      "oman"
+    ],
+    "preview": "assets/previews/mosque-behind-fort-walls.png",
+    "pdf": "assets/pdfs/mosque-behind-fort-walls.pdf",
+    "alt": "Mosque dome and minaret behind rounded fort walls with mountains in the distance"
+  },
+  {
+    "id": "round-fort-tower",
+    "title": "Round Fort Tower",
+    "category": "Places",
+    "description": "A round fortress tower stands beside a smaller tower and mosque.",
+    "tags": [
+      "fort",
+      "tower",
+      "castle",
+      "flag",
+      "mosque",
+      "oman"
+    ],
+    "preview": "assets/previews/round-fort-tower.png",
+    "pdf": "assets/pdfs/round-fort-tower.pdf",
+    "alt": "Round crenellated fort tower with a flag, smaller tower and mosque"
+  },
+  {
+    "id": "resting-desert-camels-oman",
+    "title": "Resting Desert Camels",
+    "category": "Animals",
+    "description": "Saddled camels rest together among rolling desert dunes.",
+    "tags": [
+      "camels",
+      "desert",
+      "dunes",
+      "saddles",
+      "animals",
+      "oman"
+    ],
+    "preview": "assets/previews/resting-desert-camels-oman.png",
+    "pdf": "assets/pdfs/resting-desert-camels-oman.pdf",
+    "alt": "A row of resting saddled camels with sand dunes behind them"
+  },
+  {
+    "id": "desert-drive-at-sunset",
+    "title": "Desert Drive at Sunset",
+    "category": "Vehicles",
+    "description": "Off-road vehicles follow sandy tracks as the sun sets.",
+    "tags": [
+      "desert",
+      "sunset",
+      "cars",
+      "dunes",
+      "off-road",
+      "tracks"
+    ],
+    "preview": "assets/previews/desert-drive-at-sunset.png",
+    "pdf": "assets/pdfs/desert-drive-at-sunset.pdf",
+    "alt": "Two off-road vehicles on desert tracks with a setting sun and a foreground car mirror"
+  },
+  {
+    "id": "desert-safari-convoy",
+    "title": "Desert Safari Convoy",
+    "category": "Vehicles",
+    "description": "A group of off-road vehicles and visitors gather among sand dunes.",
+    "tags": [
+      "desert",
+      "safari",
+      "cars",
+      "convoy",
+      "dunes",
+      "travellers"
+    ],
+    "preview": "assets/previews/desert-safari-convoy.png",
+    "pdf": "assets/pdfs/desert-safari-convoy.pdf",
+    "alt": "Five off-road vehicles and simplified people gathered in a desert landscape"
+  },
+  {
     "id": "balloons-on-the-ground",
     "title": "Balloons on the Ground",
     "category": "Vehicles",
