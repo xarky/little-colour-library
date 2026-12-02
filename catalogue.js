@@ -2,6 +2,198 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "mountain-village",
+    "title": "Mountain Village",
+    "category": "Places",
+    "description": "A hillside village overlooks a grove of palms and rocky mountains.",
+    "tags": [
+      "village",
+      "palms",
+      "mountains",
+      "oman",
+      "landscape"
+    ],
+    "preview": "assets/previews/mountain-village.png",
+    "pdf": "assets/pdfs/mountain-village.pdf",
+    "alt": "Hillside houses and a minaret above palms and rocks"
+  },
+  {
+    "id": "date-palm-grove",
+    "title": "Date Palm Grove",
+    "category": "Nature",
+    "description": "Tall date palms grow beneath a rocky mountain ridge.",
+    "tags": [
+      "palms",
+      "trees",
+      "grove",
+      "mountains",
+      "oasis"
+    ],
+    "preview": "assets/previews/date-palm-grove.png",
+    "pdf": "assets/pdfs/date-palm-grove.pdf",
+    "alt": "Four palm trees with mountain ridges behind"
+  },
+  {
+    "id": "palm-water-channel",
+    "title": "Palm Water Channel",
+    "category": "Nature",
+    "description": "A water channel winds past palms and rocks.",
+    "tags": [
+      "palms",
+      "water",
+      "channel",
+      "rocks",
+      "oasis"
+    ],
+    "preview": "assets/previews/palm-water-channel.png",
+    "pdf": "assets/pdfs/palm-water-channel.pdf",
+    "alt": "Palm trees beside a sloping channel and rocks"
+  },
+  {
+    "id": "oasis-walk",
+    "title": "Oasis Walk",
+    "category": "Nature",
+    "description": "Visitors explore a path through a palm-filled valley.",
+    "tags": [
+      "walking",
+      "palms",
+      "valley",
+      "path",
+      "visitors"
+    ],
+    "preview": "assets/previews/oasis-walk.png",
+    "pdf": "assets/pdfs/oasis-walk.pdf",
+    "alt": "Four visitors on a path among palms and mountains"
+  },
+  {
+    "id": "mountain-valley-oman",
+    "title": "Mountain Valley",
+    "category": "Nature",
+    "description": "Palm trees frame a sweeping mountain valley.",
+    "tags": [
+      "mountains",
+      "valley",
+      "palms",
+      "landscape",
+      "oasis"
+    ],
+    "preview": "assets/previews/mountain-valley-oman.png",
+    "pdf": "assets/pdfs/mountain-valley-oman.pdf",
+    "alt": "Layered mountain ridges framed by palms and bushes"
+  },
+  {
+    "id": "stone-arch-oasis",
+    "title": "Stone Arch Oasis",
+    "category": "Places",
+    "description": "A stone arch stands among palms and rounded rocks.",
+    "tags": [
+      "arch",
+      "stone",
+      "palms",
+      "rocks",
+      "oasis"
+    ],
+    "preview": "assets/previews/stone-arch-oasis.png",
+    "pdf": "assets/pdfs/stone-arch-oasis.pdf",
+    "alt": "Stone arch between palm trees above a rocky bed"
+  },
+  {
+    "id": "hanging-market-lamps",
+    "title": "Hanging Market Lamps",
+    "category": "Places",
+    "description": "Shoppers browse beneath hanging lamps in a market passage.",
+    "tags": [
+      "market",
+      "lamps",
+      "shoppers",
+      "souk",
+      "oman"
+    ],
+    "preview": "assets/previews/hanging-market-lamps.png",
+    "pdf": "assets/pdfs/hanging-market-lamps.pdf",
+    "alt": "Shoppers beneath round and bell-shaped hanging lamps"
+  },
+  {
+    "id": "oman-market-square",
+    "title": "Oman Market Square",
+    "category": "Places",
+    "description": "People and cars fill a square surrounded by arched buildings.",
+    "tags": [
+      "market",
+      "cars",
+      "arches",
+      "minaret",
+      "oman"
+    ],
+    "preview": "assets/previews/oman-market-square.png",
+    "pdf": "assets/pdfs/oman-market-square.pdf",
+    "alt": "People and cars in a square with arches and a minaret"
+  },
+  {
+    "id": "lantern-shop",
+    "title": "Lantern Shop",
+    "category": "Places",
+    "description": "A shop displays hanging lanterns in many different shapes.",
+    "tags": [
+      "lanterns",
+      "shop",
+      "lamps",
+      "shapes",
+      "souk"
+    ],
+    "preview": "assets/previews/lantern-shop.png",
+    "pdf": "assets/pdfs/lantern-shop.pdf",
+    "alt": "Hanging geometric lanterns above shop displays"
+  },
+  {
+    "id": "fortress-passage",
+    "title": "Fortress Passage",
+    "category": "Places",
+    "description": "Visitors walk through an arched passage beside a round fort tower.",
+    "tags": [
+      "fort",
+      "arch",
+      "tower",
+      "visitors",
+      "oman"
+    ],
+    "preview": "assets/previews/fortress-passage.png",
+    "pdf": "assets/pdfs/fortress-passage.pdf",
+    "alt": "Three visitors in an arched passage beside a round tower"
+  },
+  {
+    "id": "rooster-mascot",
+    "title": "Rooster Mascot",
+    "category": "People",
+    "description": "A smiling man poses beside a cheerful rooster mascot.",
+    "tags": [
+      "rooster",
+      "mascot",
+      "costume",
+      "man",
+      "portrait"
+    ],
+    "preview": "assets/previews/rooster-mascot.png",
+    "pdf": "assets/pdfs/rooster-mascot.pdf",
+    "alt": "Full-length drawing of a rooster mascot beside a smiling man"
+  },
+  {
+    "id": "fort-and-mosque",
+    "title": "Fort and Mosque",
+    "category": "Places",
+    "description": "A round fort tower stands beside a mosque dome and minaret.",
+    "tags": [
+      "fort",
+      "mosque",
+      "minaret",
+      "dome",
+      "oman"
+    ],
+    "preview": "assets/previews/fort-and-mosque.png",
+    "pdf": "assets/pdfs/fort-and-mosque.pdf",
+    "alt": "Round fort tower with flag beside a mosque dome and minaret"
+  },
+  {
     "id": "fort-town-and-mountains",
     "title": "Fort Town and Mountains",
     "category": "Places",
