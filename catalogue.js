@@ -82,13 +82,13 @@ window.COLOUR_CATALOGUE = [
     alt: "Outline drawing: a helmeted climber balances on a cable beside a rocky cliff"
   },
   {
-    id: "climbing-friend-oman",
+    id: "climbing-friends-oman",
     title: "Climbing Friends",
     category: "Activities",
     description: "Three smiling climbers pose together with helmets and climbing gear.",
     tags: ["friends", "climbing", "helmets", "carabiner", "rocks"],
-    preview: "assets/previews/climbing-friend-oman.png",
-    pdf: "assets/pdfs/climbing-friend-oman.pdf",
+    preview: "assets/previews/climbing-friends-oman.png",
+    pdf: "assets/pdfs/climbing-friends-oman.pdf",
     alt: "Outline drawing: three smiling climbers pose together with helmets and climbing gear"
   },
   {
