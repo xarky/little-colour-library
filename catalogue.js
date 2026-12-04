@@ -2,6 +2,125 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "cliffside-climbing-team",
+    "title": "Cliffside Climbing Team",
+    "category": "Activities",
+    "description": "Five climbers follow a safety cable along a rocky cliff.",
+    "tags": [
+      "climbing",
+      "cliff",
+      "helmet",
+      "harness",
+      "mountains",
+      "teamwork"
+    ],
+    "preview": "assets/previews/cliffside-climbing-team.png",
+    "pdf": "assets/pdfs/cliffside-climbing-team.pdf",
+    "alt": "Five helmeted climbers on a rocky ledge beside a blank signpost"
+  },
+  {
+    "id": "canyon-cable-climber",
+    "title": "Canyon Cable Climber",
+    "category": "Activities",
+    "description": "A climber holds a safety cable above a winding mountain road.",
+    "tags": [
+      "climbing",
+      "canyon",
+      "cable",
+      "helmet",
+      "road",
+      "mountains"
+    ],
+    "preview": "assets/previews/canyon-cable-climber.png",
+    "pdf": "assets/pdfs/canyon-cable-climber.pdf",
+    "alt": "Climber gripping a cable with a winding road in the canyon behind"
+  },
+  {
+    "id": "mountain-viewpoint",
+    "title": "Mountain Viewpoint",
+    "category": "Activities",
+    "description": "A hiker rests on a rock overlooking a mountain valley.",
+    "tags": [
+      "hiking",
+      "mountains",
+      "valley",
+      "hat",
+      "rocks",
+      "village"
+    ],
+    "preview": "assets/previews/mountain-viewpoint.png",
+    "pdf": "assets/pdfs/mountain-viewpoint.pdf",
+    "alt": "Seated hiker wearing a sun hat beside a valley and village"
+  },
+  {
+    "id": "climbing-friends",
+    "title": "Climbing Friends",
+    "category": "Activities",
+    "description": "A group of friends pose together in their climbing gear.",
+    "tags": [
+      "friends",
+      "climbing",
+      "helmets",
+      "harnesses",
+      "teamwork",
+      "outdoors"
+    ],
+    "preview": "assets/previews/climbing-friends.png",
+    "pdf": "assets/pdfs/climbing-friends.pdf",
+    "alt": "Group of smiling climbers standing beside a fence"
+  },
+  {
+    "id": "rock-face-climbers",
+    "title": "Rock Face Climbers",
+    "category": "Activities",
+    "description": "Four climbers make their way up a rocky wall.",
+    "tags": [
+      "climbing",
+      "rocks",
+      "helmets",
+      "harnesses",
+      "rope",
+      "adventure"
+    ],
+    "preview": "assets/previews/rock-face-climbers.png",
+    "pdf": "assets/pdfs/rock-face-climbers.pdf",
+    "alt": "Four helmeted climbers ascending a large rock face"
+  },
+  {
+    "id": "mountain-bridge-crossing",
+    "title": "Mountain Bridge Crossing",
+    "category": "Activities",
+    "description": "Four climbers cross a narrow bridge between rocky cliffs.",
+    "tags": [
+      "bridge",
+      "climbing",
+      "cliffs",
+      "helmets",
+      "harnesses",
+      "adventure"
+    ],
+    "preview": "assets/previews/mountain-bridge-crossing.png",
+    "pdf": "assets/pdfs/mountain-bridge-crossing.pdf",
+    "alt": "Four climbers standing on a bridge between cliffs"
+  },
+  {
+    "id": "climbing-along-the-cable",
+    "title": "Climbing Along the Cable",
+    "category": "Activities",
+    "description": "A group of climbers traverse a rocky slope using a safety cable.",
+    "tags": [
+      "climbing",
+      "cable",
+      "rocks",
+      "helmets",
+      "harnesses",
+      "teamwork"
+    ],
+    "preview": "assets/previews/climbing-along-the-cable.png",
+    "pdf": "assets/pdfs/climbing-along-the-cable.pdf",
+    "alt": "Foreground climber holding a cable with four climbers behind"
+  },
+  {
     "id": "rocky-mountain-canyon",
     "title": "Rocky Mountain Canyon",
     "category": "Nature",
