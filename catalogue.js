@@ -89,7 +89,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "rope-bridge-walk",
     "title": "Rope Bridge Walk",
-    "category": "Adventure",
+    "category": "Activities",
     "description": "A backpacked hiker walks towards us across a wooden rope bridge.",
     "tags": [
       "hiker",
@@ -106,7 +106,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "mountain-rope-bridge",
     "title": "Mountain Rope Bridge",
-    "category": "Adventure",
+    "category": "Activities",
     "description": "A backpacked hiker crosses a rope bridge between rocky slopes.",
     "tags": [
       "hiker",
@@ -366,7 +366,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "mountain-telescope",
     "title": "Mountain Telescope",
-    "category": "Outdoors",
+    "category": "Activities",
     "description": "A hooded observer adjusts a large telescope on a tripod.",
     "tags": [
       "telescope",
@@ -1459,7 +1459,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "roller-coaster-tracks",
     "title": "Roller Coaster Tracks",
-    "category": "Outdoors",
+    "category": "Activities",
     "description": "Sweeping roller coaster tracks rise above a park fence.",
     "tags": [
       "roller coaster",
@@ -3743,7 +3743,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "walking-across-the-valley",
     "title": "Walking Across the Valley",
-    "category": "Outdoors",
+    "category": "Activities",
     "description": "Walkers cross open grassland with mountains in the distance.",
     "tags": [
       "walking",
@@ -3759,7 +3759,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "hiking-downhill",
     "title": "Hiking Downhill",
-    "category": "Outdoors",
+    "category": "Activities",
     "description": "Backpackers look across a river valley from a hillside.",
     "tags": [
       "hiking",
@@ -3775,7 +3775,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "smiling-mountain-hiker",
     "title": "Smiling Mountain Hiker",
-    "category": "Outdoors",
+    "category": "Activities",
     "description": "A smiling hiker holds backpack straps against a mountain backdrop.",
     "tags": [
       "hiker",
@@ -3791,7 +3791,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "friends-on-the-hillside",
     "title": "Friends on the Hillside",
-    "category": "Outdoors",
+    "category": "Activities",
     "description": "A group of walkers explores a hillside above a broad valley.",
     "tags": [
       "friends",
@@ -3839,7 +3839,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "campfire-marshmallows",
     "title": "Campfire Marshmallows",
-    "category": "Outdoors",
+    "category": "Activities",
     "description": "Friends gather around a campfire with marshmallows on sticks.",
     "tags": [
       "campfire",
