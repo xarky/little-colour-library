@@ -2,6 +2,96 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    id: "mountain-canyon",
+    title: "Mountain Canyon",
+    category: "Nature",
+    description: "Layered mountain cliffs frame a deep canyon with plants in the foreground.",
+    tags: ["canyon", "mountains", "cliffs", "plants", "landscape"],
+    preview: "assets/previews/mountain-canyon.png",
+    pdf: "assets/pdfs/mountain-canyon.pdf",
+    alt: "Outline drawing: layered mountain cliffs frame a deep canyon with plants in the foreground"
+  },
+  {
+    id: "rocky-mountain-ridges",
+    title: "Rocky Mountain Ridges",
+    category: "Nature",
+    description: "Rocky ridges rise above a small mountain village.",
+    tags: ["ridges", "mountains", "village", "rocks", "canyon"],
+    preview: "assets/previews/rocky-mountain-ridges.png",
+    pdf: "assets/pdfs/rocky-mountain-ridges.pdf",
+    alt: "Outline drawing: rocky ridges rise above a small mountain village"
+  },
+  {
+    id: "clifftop-village",
+    title: "Clifftop Village",
+    category: "Nature",
+    description: "A little village sits above steep cliffs and stepped terraces.",
+    tags: ["village", "cliffs", "terraces", "mountains", "houses"],
+    preview: "assets/previews/clifftop-village.png",
+    pdf: "assets/pdfs/clifftop-village.pdf",
+    alt: "Outline drawing: a little village sits above steep cliffs and stepped terraces"
+  },
+  {
+    id: "canyon-gardens",
+    title: "Canyon Gardens",
+    category: "Nature",
+    description: "Bushes and terraces overlook a broad mountain canyon.",
+    tags: ["gardens", "terraces", "bushes", "canyon", "mountains"],
+    preview: "assets/previews/canyon-gardens.png",
+    pdf: "assets/pdfs/canyon-gardens.pdf",
+    alt: "Outline drawing: bushes and terraces overlook a broad mountain canyon"
+  },
+  {
+    id: "valley-village-road",
+    title: "Valley Village Road",
+    category: "Nature",
+    description: "A winding road leads to a village between mountain slopes.",
+    tags: ["road", "village", "valley", "mountains", "houses"],
+    preview: "assets/previews/valley-village-road.png",
+    pdf: "assets/pdfs/valley-village-road.pdf",
+    alt: "Outline drawing: a winding road leads to a village between mountain slopes"
+  },
+  {
+    id: "mountain-terrace-farms",
+    title: "Mountain Terrace Farms",
+    category: "Nature",
+    description: "Curving terraces climb towards a hillside village.",
+    tags: ["terraces", "farming", "village", "hills", "mountains"],
+    preview: "assets/previews/mountain-terrace-farms.png",
+    pdf: "assets/pdfs/mountain-terrace-farms.pdf",
+    alt: "Outline drawing: curving terraces climb towards a hillside village"
+  },
+  {
+    id: "happy-mountain-climber",
+    title: "Happy Mountain Climber",
+    category: "Activities",
+    description: "A smiling climber stretches out his arms on mountain steps.",
+    tags: ["climber", "helmet", "harness", "steps", "mountains"],
+    preview: "assets/previews/happy-mountain-climber.png",
+    pdf: "assets/pdfs/happy-mountain-climber.pdf",
+    alt: "Outline drawing: a smiling climber stretches out his arms on mountain steps"
+  },
+  {
+    id: "cable-bridge-climber",
+    title: "Cable Bridge Climber",
+    category: "Activities",
+    description: "A helmeted climber balances on a cable beside a rocky cliff.",
+    tags: ["climbing", "cable", "helmet", "harness", "cliff"],
+    preview: "assets/previews/cable-bridge-climber.png",
+    pdf: "assets/pdfs/cable-bridge-climber.pdf",
+    alt: "Outline drawing: a helmeted climber balances on a cable beside a rocky cliff"
+  },
+  {
+    id: "climbing-friend-oman",
+    title: "Climbing Friends",
+    category: "Activities",
+    description: "Three smiling climbers pose together with helmets and climbing gear.",
+    tags: ["friends", "climbing", "helmets", "carabiner", "rocks"],
+    preview: "assets/previews/climbing-friend-oman.png",
+    pdf: "assets/pdfs/climbing-friend-oman.pdf",
+    alt: "Outline drawing: three smiling climbers pose together with helmets and climbing gear"
+  },
+  {
     "id": "cliffside-climbing-team",
     "title": "Cliffside Climbing Team",
     "category": "Activities",
