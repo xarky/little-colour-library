@@ -2,6 +2,150 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "pelican-pond",
+    "title": "Pelican Pond",
+    "category": "Animals",
+    "description": "A pelican swims in a pond surrounded by trees and reeds.",
+    "tags": [
+      "pelican",
+      "pond",
+      "reeds",
+      "trees",
+      "bird"
+    ],
+    "preview": "assets/previews/pelican-pond.png",
+    "pdf": "assets/pdfs/pelican-pond.pdf",
+    "alt": "Outline drawing of a pelican with its bill pointing down in a pond"
+  },
+  {
+    "id": "pelican-looking-up",
+    "title": "Pelican Looking Up",
+    "category": "Animals",
+    "description": "A pelican lifts its bill above a reedy pond.",
+    "tags": [
+      "pelican",
+      "bird",
+      "pond",
+      "water",
+      "reeds"
+    ],
+    "preview": "assets/previews/pelican-looking-up.png",
+    "pdf": "assets/pdfs/pelican-looking-up.pdf",
+    "alt": "Outline drawing of a pelican with its bill raised beside reeds"
+  },
+  {
+    "id": "packrafts-on-shore",
+    "title": "Packrafts on Shore",
+    "category": "Vehicles",
+    "description": "Inflatable boats and paddles wait on the shore.",
+    "tags": [
+      "packraft",
+      "boats",
+      "paddles",
+      "shore",
+      "water"
+    ],
+    "preview": "assets/previews/packrafts-on-shore.png",
+    "pdf": "assets/pdfs/packrafts-on-shore.pdf",
+    "alt": "Outline drawing of a row of inflatable boats with paddles on the shore"
+  },
+  {
+    "id": "paddling-together",
+    "title": "Paddling Together",
+    "category": "Activities",
+    "description": "A group of paddlers explores the water in inflatable boats.",
+    "tags": [
+      "paddling",
+      "packraft",
+      "boats",
+      "water",
+      "adventure"
+    ],
+    "preview": "assets/previews/paddling-together.png",
+    "pdf": "assets/pdfs/paddling-together.pdf",
+    "alt": "Outline drawing of three paddlers in inflatable boats"
+  },
+  {
+    "id": "paddle-celebration",
+    "title": "Paddle Celebration",
+    "category": "Activities",
+    "description": "A smiling paddler raises a paddle overhead.",
+    "tags": [
+      "paddle",
+      "packraft",
+      "celebration",
+      "water",
+      "adventure"
+    ],
+    "preview": "assets/previews/paddle-celebration.png",
+    "pdf": "assets/pdfs/paddle-celebration.pdf",
+    "alt": "Outline drawing of a smiling paddler holding a paddle above their head"
+  },
+  {
+    "id": "cloudy-paddling",
+    "title": "Cloudy Paddling",
+    "category": "Activities",
+    "description": "Paddlers travel across the water beneath large clouds.",
+    "tags": [
+      "clouds",
+      "paddling",
+      "packraft",
+      "water",
+      "boats"
+    ],
+    "preview": "assets/previews/cloudy-paddling.png",
+    "pdf": "assets/pdfs/cloudy-paddling.pdf",
+    "alt": "Outline drawing of paddlers viewed from behind beneath clouds"
+  },
+  {
+    "id": "beach-cabanas",
+    "title": "Beach Cabanas",
+    "category": "Nature",
+    "description": "Thatched cabanas and beanbags line a beach beneath a headland.",
+    "tags": [
+      "beach",
+      "cabanas",
+      "beanbags",
+      "sea",
+      "headland"
+    ],
+    "preview": "assets/previews/beach-cabanas.png",
+    "pdf": "assets/pdfs/beach-cabanas.pdf",
+    "alt": "Outline drawing of beach cabanas and beanbags beside the sea"
+  },
+  {
+    "id": "beach-volleyball",
+    "title": "Beach Volleyball",
+    "category": "Activities",
+    "description": "A volleyball net stands beside beach cabanas and beanbags.",
+    "tags": [
+      "volleyball",
+      "beach",
+      "cabanas",
+      "beanbags",
+      "sea"
+    ],
+    "preview": "assets/previews/beach-volleyball.png",
+    "pdf": "assets/pdfs/beach-volleyball.pdf",
+    "alt": "Outline drawing of a volleyball net and cabanas on a beach"
+  },
+  {
+    "id": "boats-in-the-harbour",
+    "title": "Boats in the Harbour",
+    "category": "Vehicles",
+    "description": "Sailing boats and motorboats float in a bay surrounded by hills.",
+    "tags": [
+      "harbour",
+      "boats",
+      "sailing",
+      "motorboats",
+      "hills"
+    ],
+    "preview": "assets/previews/boats-in-the-harbour.png",
+    "pdf": "assets/pdfs/boats-in-the-harbour.pdf",
+    "alt": "Outline drawing of boats and a pier in a bay with hills"
+  },
+  {
     "id": "date-palm-grove-oman",
     "title": "Date Palm Grove",
     "category": "Nature",
