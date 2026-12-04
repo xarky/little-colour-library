@@ -2,6 +2,125 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "date-palm-grove-oman",
+    "title": "Date Palm Grove",
+    "category": "Nature",
+    "description": "Tall date palms grow together in a leafy grove.",
+    "tags": [
+      "palms",
+      "date palms",
+      "trees",
+      "grove",
+      "oasis",
+      "nature"
+    ],
+    "preview": "assets/previews/date-palm-grove-oman.png",
+    "pdf": "assets/pdfs/date-palm-grove-oman.pdf",
+    "alt": "Tall palm trees with patterned trunks and low plants"
+  },
+  {
+    "id": "mountain-oasis-village",
+    "title": "Mountain Oasis Village",
+    "category": "Nature",
+    "description": "Flat-roofed village buildings nestle among palms beneath mountains.",
+    "tags": [
+      "oasis",
+      "village",
+      "palms",
+      "mountains",
+      "buildings",
+      "landscape"
+    ],
+    "preview": "assets/previews/mountain-oasis-village.png",
+    "pdf": "assets/pdfs/mountain-oasis-village.pdf",
+    "alt": "Village buildings and ruined walls among palm trees below mountain ridges"
+  },
+  {
+    "id": "palm-tree-ruins",
+    "title": "Palm Tree Ruins",
+    "category": "Nature",
+    "description": "A tall palm stands beside a ruined doorway and leafy bushes.",
+    "tags": [
+      "palms",
+      "ruins",
+      "doorway",
+      "bushes",
+      "mountains",
+      "rocks"
+    ],
+    "preview": "assets/previews/palm-tree-ruins.png",
+    "pdf": "assets/pdfs/palm-tree-ruins.pdf",
+    "alt": "Palm tree beside a broken wall with a doorway and bushes"
+  },
+  {
+    "id": "palm-lined-road",
+    "title": "Palm-Lined Road",
+    "category": "Vehicles",
+    "description": "Cars travel along a road beside a grove of palms and a wall.",
+    "tags": [
+      "cars",
+      "road",
+      "palms",
+      "grove",
+      "wall",
+      "travel"
+    ],
+    "preview": "assets/previews/palm-lined-road.png",
+    "pdf": "assets/pdfs/palm-lined-road.pdf",
+    "alt": "Cars on a straight road between palm trees and a stone wall"
+  },
+  {
+    "id": "winding-mountain-drive",
+    "title": "Winding Mountain Drive",
+    "category": "Vehicles",
+    "description": "Two cars travel along a winding road through rocky mountains.",
+    "tags": [
+      "cars",
+      "mountains",
+      "road",
+      "driving",
+      "rocks",
+      "travel"
+    ],
+    "preview": "assets/previews/winding-mountain-drive.png",
+    "pdf": "assets/pdfs/winding-mountain-drive.pdf",
+    "alt": "Two cars on a curving road beside mountain slopes"
+  },
+  {
+    "id": "rope-bridge-walk",
+    "title": "Rope Bridge Walk",
+    "category": "Adventure",
+    "description": "A backpacked hiker walks towards us across a wooden rope bridge.",
+    "tags": [
+      "hiker",
+      "bridge",
+      "ropes",
+      "walking",
+      "backpack",
+      "mountains"
+    ],
+    "preview": "assets/previews/rope-bridge-walk.png",
+    "pdf": "assets/pdfs/rope-bridge-walk.pdf",
+    "alt": "Front view of a hiker on a rope bridge with wooden planks"
+  },
+  {
+    "id": "mountain-rope-bridge",
+    "title": "Mountain Rope Bridge",
+    "category": "Adventure",
+    "description": "A backpacked hiker crosses a rope bridge between rocky slopes.",
+    "tags": [
+      "hiker",
+      "bridge",
+      "ropes",
+      "rocks",
+      "backpack",
+      "mountains"
+    ],
+    "preview": "assets/previews/mountain-rope-bridge.png",
+    "pdf": "assets/pdfs/mountain-rope-bridge.pdf",
+    "alt": "Side view of a hiker crossing a rope bridge above rocks"
+  },
+  {
     id: "mountain-canyon",
     title: "Mountain Canyon",
     category: "Nature",
