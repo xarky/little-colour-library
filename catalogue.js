@@ -2,6 +2,134 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "vineyard-landscape",
+    "title": "Vineyard Landscape",
+    "category": "Nature",
+    "description": "Rows of grapevines stretch towards distant hills.",
+    "tags": [
+      "vineyard",
+      "grapes",
+      "vines",
+      "hills",
+      "countryside"
+    ],
+    "preview": "assets/previews/vineyard-landscape.png",
+    "pdf": "assets/pdfs/vineyard-landscape.pdf",
+    "alt": "Grapevines in front of fields and distant hills"
+  },
+  {
+    "id": "cheese-ageing-room",
+    "title": "Cheese Ageing Room",
+    "category": "Food",
+    "description": "Round cheeses rest on shelves in an ageing room.",
+    "tags": [
+      "cheese",
+      "dairy",
+      "shelves",
+      "food",
+      "farm"
+    ],
+    "preview": "assets/previews/cheese-ageing-room.png",
+    "pdf": "assets/pdfs/cheese-ageing-room.pdf",
+    "alt": "Rows of round cheeses on shelves around a tiled aisle"
+  },
+  {
+    "id": "meat-curing-racks",
+    "title": "Meat Curing Racks",
+    "category": "Food",
+    "description": "Pieces of cured meat hang from racks.",
+    "tags": [
+      "meat",
+      "curing",
+      "racks",
+      "food",
+      "farm"
+    ],
+    "preview": "assets/previews/meat-curing-racks.png",
+    "pdf": "assets/pdfs/meat-curing-racks.pdf",
+    "alt": "Pieces of meat hanging from horizontal racks"
+  },
+  {
+    "id": "wine-cellar-tour",
+    "title": "Wine Cellar Tour",
+    "category": "Places",
+    "description": "Visitors walk beside rows of large barrels.",
+    "tags": [
+      "cellar",
+      "barrels",
+      "visitors",
+      "winery",
+      "tour"
+    ],
+    "preview": "assets/previews/wine-cellar-tour.png",
+    "pdf": "assets/pdfs/wine-cellar-tour.pdf",
+    "alt": "Visitors walking beside stacked barrels beneath arches"
+  },
+  {
+    "id": "wooden-wine-barrels",
+    "title": "Wooden Wine Barrels",
+    "category": "Places",
+    "description": "Large barrels sit in rows on sturdy supports.",
+    "tags": [
+      "barrels",
+      "wood",
+      "cellar",
+      "winery",
+      "storage"
+    ],
+    "preview": "assets/previews/wooden-wine-barrels.png",
+    "pdf": "assets/pdfs/wooden-wine-barrels.pdf",
+    "alt": "Close view of large barrels on two levels of supports"
+  },
+  {
+    "id": "giant-grape-sculpture",
+    "title": "Giant Grape Sculpture",
+    "category": "Places",
+    "description": "A giant bunch of grapes stands on a barrel beside a vineyard.",
+    "tags": [
+      "grapes",
+      "sculpture",
+      "barrel",
+      "vineyard",
+      "countryside"
+    ],
+    "preview": "assets/previews/giant-grape-sculpture.png",
+    "pdf": "assets/pdfs/giant-grape-sculpture.pdf",
+    "alt": "Grape-shaped sculpture on a barrel with visitors and hills behind"
+  },
+  {
+    "id": "goats-and-sheep",
+    "title": "Goats and Sheep",
+    "category": "Animals",
+    "description": "Goats and sheep gather together in a farm pen.",
+    "tags": [
+      "goats",
+      "sheep",
+      "farm",
+      "livestock",
+      "animals"
+    ],
+    "preview": "assets/previews/goats-and-sheep.png",
+    "pdf": "assets/pdfs/goats-and-sheep.pdf",
+    "alt": "Horned goats and woolly sheep inside a farm pen"
+  },
+  {
+    "id": "vine-covered-dining-terrace",
+    "title": "Vine-covered Dining Terrace",
+    "category": "Places",
+    "description": "Diners sit beneath a leafy grapevine canopy.",
+    "tags": [
+      "grapevines",
+      "pergola",
+      "dining",
+      "restaurant",
+      "terrace"
+    ],
+    "preview": "assets/previews/vine-covered-dining-terrace.png",
+    "pdf": "assets/pdfs/vine-covered-dining-terrace.pdf",
+    "alt": "People seated at tables beneath a grapevine-covered pergola"
+  },
+  {
     "id": "warrior-on-horseback",
     "title": "Warrior on Horseback",
     "category": "History",
