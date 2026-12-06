@@ -2,6 +2,40 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "football-team-celebration-2",
+    "title": "Football Team Celebration",
+    "category": "Sports",
+    "description": "Young footballers celebrate with their hands raised in front of a goal.",
+    "tags": [
+      "football",
+      "team",
+      "sport",
+      "children",
+      "goal",
+      "celebration"
+    ],
+    "preview": "assets/previews/football-team-celebration-2.png",
+    "pdf": "assets/pdfs/football-team-celebration-2.pdf",
+    "alt": "Outline drawing of children standing and sitting with raised hands in front of a football goal"
+  },
+  {
+    "id": "football-team-portrait",
+    "title": "Football Team Portrait",
+    "category": "Sports",
+    "description": "Young footballers pose together in front of a goal.",
+    "tags": [
+      "football",
+      "team",
+      "sport",
+      "children",
+      "goal",
+      "teamwork"
+    ],
+    "preview": "assets/previews/football-team-portrait.png",
+    "pdf": "assets/pdfs/football-team-portrait.pdf",
+    "alt": "Outline drawing of children standing with linked arms and sitting in front of a football goal"
+  },
+  {
     "id": "pelican-pond",
     "title": "Pelican Pond",
     "category": "Animals",
