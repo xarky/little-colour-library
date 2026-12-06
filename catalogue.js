@@ -2,9 +2,77 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "warrior-on-horseback",
+    "title": "Warrior on Horseback",
+    "category": "History",
+    "description": "An armoured rider and horse stand on a stone pedestal.",
+    "tags": [
+      "warrior",
+      "horse",
+      "statue",
+      "armour",
+      "history",
+      "monument"
+    ],
+    "preview": "assets/previews/warrior-on-horseback.png",
+    "pdf": "assets/pdfs/warrior-on-horseback.pdf",
+    "alt": "Outline drawing of an armoured horseman on a stone pedestal"
+  },
+  {
+    "id": "peaceful-rocky-cove",
+    "title": "Peaceful Rocky Cove",
+    "category": "Nature",
+    "description": "A quiet rocky cove curves around the sea beneath a hillside.",
+    "tags": [
+      "coast",
+      "cove",
+      "sea",
+      "rocks",
+      "hills",
+      "nature"
+    ],
+    "preview": "assets/previews/peaceful-rocky-cove.png",
+    "pdf": "assets/pdfs/peaceful-rocky-cove.pdf",
+    "alt": "Outline drawing of a rocky bay with waves and coastal plants"
+  },
+  {
+    "id": "coastal-quad-bike",
+    "title": "Coastal Quad Bike",
+    "category": "Vehicles",
+    "description": "A rugged quad bike stands beside the sea.",
+    "tags": [
+      "quad bike",
+      "atv",
+      "coast",
+      "sea",
+      "tyres",
+      "adventure"
+    ],
+    "preview": "assets/previews/coastal-quad-bike.png",
+    "pdf": "assets/pdfs/coastal-quad-bike.pdf",
+    "alt": "Outline drawing of a quad bike with flags beside the sea"
+  },
+  {
+    "id": "off-road-adventure",
+    "title": "Off-Road Adventure",
+    "category": "Vehicles",
+    "description": "Two off-road vehicles travel along a hillside track.",
+    "tags": [
+      "off-road",
+      "vehicles",
+      "hills",
+      "track",
+      "four-wheel drive",
+      "adventure"
+    ],
+    "preview": "assets/previews/off-road-adventure.png",
+    "pdf": "assets/pdfs/off-road-adventure.pdf",
+    "alt": "Outline drawing of two off-road vehicles on a bush-lined track"
+  },
+  {
     "id": "football-team-celebration-2",
     "title": "Football Team Celebration",
-    "category": "Sports",
+    "category": "Sport",
     "description": "Young footballers celebrate with their hands raised in front of a goal.",
     "tags": [
       "football",
@@ -21,7 +89,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "football-team-portrait",
     "title": "Football Team Portrait",
-    "category": "Sports",
+    "category": "Sport",
     "description": "Young footballers pose together in front of a goal.",
     "tags": [
       "football",
