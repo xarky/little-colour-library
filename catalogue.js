@@ -2,6 +2,126 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    id: "river-valley-terrace",
+    title: "River Valley Terrace",
+    category: "Nature",
+    description: "A terrace with flowerpots and a lounger overlooks a winding river.",
+    tags: ["terrace", "river", "valley", "flowers", "hills"],
+    preview: "assets/previews/river-valley-terrace.png",
+    pdf: "assets/pdfs/river-valley-terrace.pdf",
+    alt: "Terrace with railings, flowerpots and a lounger above a river valley"
+  },
+  {
+    id: "mountain-minibuses",
+    title: "Mountain Minibuses",
+    category: "Vehicles",
+    description: "Cars and minibuses park beneath rugged mountain peaks.",
+    tags: ["cars", "minibuses", "mountains", "travel", "parking"],
+    preview: "assets/previews/mountain-minibuses.png",
+    pdf: "assets/pdfs/mountain-minibuses.pdf",
+    alt: "Cars and minibuses in front of mountain peaks"
+  },
+  {
+    id: "mountain-cross",
+    title: "Mountain Cross",
+    category: "Nature",
+    description: "A cross stands among rocks above a winding mountain river.",
+    tags: ["cross", "mountains", "rocks", "river", "valley"],
+    preview: "assets/previews/mountain-cross.png",
+    pdf: "assets/pdfs/mountain-cross.pdf",
+    alt: "Cross on rocks overlooking a mountain valley"
+  },
+  {
+    id: "woodland-river-pool",
+    title: "Woodland River Pool",
+    category: "Nature",
+    description: "Visitors sit on rocks beside a peaceful woodland river.",
+    tags: ["river", "woodland", "rocks", "trees", "water"],
+    preview: "assets/previews/woodland-river-pool.png",
+    pdf: "assets/pdfs/woodland-river-pool.pdf",
+    alt: "People sitting on rocks beside a tree-lined river"
+  },
+  {
+    id: "busy-river-swim",
+    title: "Busy River Swim",
+    category: "Nature",
+    description: "Visitors gather around a rocky river swimming spot.",
+    tags: ["swimming", "river", "rocks", "people", "woodland"],
+    preview: "assets/previews/busy-river-swim.png",
+    pdf: "assets/pdfs/busy-river-swim.pdf",
+    alt: "People standing in a river and on a large rock"
+  },
+  {
+    id: "quiet-riverside",
+    title: "Quiet Riverside",
+    category: "Nature",
+    description: "People relax beside a river surrounded by trees and boulders.",
+    tags: ["river", "boulders", "trees", "relaxing", "water"],
+    preview: "assets/previews/quiet-riverside.png",
+    pdf: "assets/pdfs/quiet-riverside.pdf",
+    alt: "Seated visitors beside a river with scattered rocks"
+  },
+  {
+    id: "mountain-country-house",
+    title: "Mountain Country House",
+    category: "Buildings",
+    description: "A country house nestles among trees below the mountains.",
+    tags: ["house", "countryside", "mountains", "trees", "roof"],
+    preview: "assets/previews/mountain-country-house.png",
+    pdf: "assets/pdfs/mountain-country-house.pdf",
+    alt: "House with a tiled roof surrounded by trees and mountains"
+  },
+  {
+    id: "friends-in-the-river",
+    title: "Friends in the River",
+    category: "Nature",
+    description: "Two friends stand on a river rock while other visitors swim nearby.",
+    tags: ["friends", "swimming", "river", "rocks", "trees"],
+    preview: "assets/previews/friends-in-the-river.png",
+    pdf: "assets/pdfs/friends-in-the-river.pdf",
+    alt: "Two friends on a rock with a swimmer in the foreground"
+  },
+  {
+    id: "mountain-cabins",
+    title: "Mountain Cabins",
+    category: "Buildings",
+    description: "Cabins with sloping roofs sit beside a wooded mountain valley.",
+    tags: ["cabins", "mountains", "roofs", "woodland", "holiday"],
+    preview: "assets/previews/mountain-cabins.png",
+    pdf: "assets/pdfs/mountain-cabins.pdf",
+    alt: "Cabins with dormer windows and mountains behind them"
+  },
+  {
+    id: "mountain-holiday-lodge",
+    title: "Mountain Holiday Lodge",
+    category: "Buildings",
+    description: "A lodge with balconies and outdoor stairs sits beneath mountain peaks.",
+    tags: ["lodge", "balconies", "stairs", "mountains", "holiday"],
+    preview: "assets/previews/mountain-holiday-lodge.png",
+    pdf: "assets/pdfs/mountain-holiday-lodge.pdf",
+    alt: "Mountain lodge with balconies, stairs, visitors and parked cars"
+  },
+  {
+    id: "tree-swing-holiday",
+    title: "Tree Swing Holiday",
+    category: "Activities",
+    description: "A smiling visitor sits in a hanging swing beneath a tree.",
+    tags: ["swing", "tree", "holiday", "mountains", "outdoors"],
+    preview: "assets/previews/tree-swing-holiday.png",
+    pdf: "assets/pdfs/tree-swing-holiday.pdf",
+    alt: "Smiling person holding the ropes of a hanging chair"
+  },
+  {
+    id: "mountain-church",
+    title: "Mountain Church",
+    category: "Buildings",
+    description: "A small church with a bell tower stands against the mountains.",
+    tags: ["church", "tower", "cross", "mountains", "architecture"],
+    preview: "assets/previews/mountain-church.png",
+    pdf: "assets/pdfs/mountain-church.pdf",
+    alt: "Church with a cross-topped tower and steep roofs"
+  },
+  {
     "id": "vineyard-landscape",
     "title": "Vineyard Landscape",
     "category": "Nature",
