@@ -2,6 +2,159 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "mountain-river-valley",
+    "title": "Mountain River Valley",
+    "category": "Nature",
+    "description": "A winding river passes through a valley of hills and trees.",
+    "tags": [
+      "river",
+      "valley",
+      "mountains",
+      "trees",
+      "houses",
+      "countryside"
+    ],
+    "preview": "assets/previews/mountain-river-valley.png",
+    "pdf": "assets/pdfs/mountain-river-valley.pdf",
+    "alt": "Outline drawing of a winding river between wooded hills and distant mountains"
+  },
+  {
+    "id": "riverside-town",
+    "title": "Riverside Town",
+    "category": "Places",
+    "description": "A town nestles beside a winding river beneath mountains.",
+    "tags": [
+      "town",
+      "river",
+      "buildings",
+      "mountains",
+      "trees",
+      "streets"
+    ],
+    "preview": "assets/previews/riverside-town.png",
+    "pdf": "assets/pdfs/riverside-town.pdf",
+    "alt": "Outline drawing of buildings and tree-lined streets beside a curving river"
+  },
+  {
+    "id": "mountain-lake-reflections",
+    "title": "Mountain Lake Reflections",
+    "category": "Nature",
+    "description": "Quiet lake water reflects the surrounding hills.",
+    "tags": [
+      "lake",
+      "reflections",
+      "hills",
+      "mountains",
+      "water",
+      "landscape"
+    ],
+    "preview": "assets/previews/mountain-lake-reflections.png",
+    "pdf": "assets/pdfs/mountain-lake-reflections.pdf",
+    "alt": "Outline drawing of hills reflected in a still lake"
+  },
+  {
+    "id": "winding-reservoir",
+    "title": "Winding Reservoir",
+    "category": "Nature",
+    "description": "A broad reservoir curves between rolling hills.",
+    "tags": [
+      "reservoir",
+      "water",
+      "hills",
+      "shoreline",
+      "bushes",
+      "landscape"
+    ],
+    "preview": "assets/previews/winding-reservoir.png",
+    "pdf": "assets/pdfs/winding-reservoir.pdf",
+    "alt": "Outline drawing of a wide reservoir surrounded by hills and bushes"
+  },
+  {
+    "id": "boats-in-the-gorge",
+    "title": "Boats in the Gorge",
+    "category": "Vehicles",
+    "description": "Covered boats wait beside a landing in a mountain gorge.",
+    "tags": [
+      "boats",
+      "gorge",
+      "mountains",
+      "water",
+      "landing",
+      "transport"
+    ],
+    "preview": "assets/previews/boats-in-the-gorge.png",
+    "pdf": "assets/pdfs/boats-in-the-gorge.pdf",
+    "alt": "Outline drawing of three covered boats beside a landing and steep mountains"
+  },
+  {
+    "id": "boat-wake-in-the-gorge",
+    "title": "Boat Wake in the Gorge",
+    "category": "Nature",
+    "description": "A rippling wake stretches across water between steep mountains.",
+    "tags": [
+      "wake",
+      "water",
+      "gorge",
+      "mountains",
+      "ripples",
+      "lake"
+    ],
+    "preview": "assets/previews/boat-wake-in-the-gorge.png",
+    "pdf": "assets/pdfs/boat-wake-in-the-gorge.pdf",
+    "alt": "Outline drawing of a widening wake on water between steep mountains"
+  },
+  {
+    "id": "kayaks-by-the-river",
+    "title": "Kayaks by the River",
+    "category": "Nature",
+    "description": "Visitors stand beside kayaks on a riverbank beneath steep hills.",
+    "tags": [
+      "kayaks",
+      "riverbank",
+      "visitors",
+      "hills",
+      "water",
+      "outdoors"
+    ],
+    "preview": "assets/previews/kayaks-by-the-river.png",
+    "pdf": "assets/pdfs/kayaks-by-the-river.pdf",
+    "alt": "Outline drawing of people and kayaks on a riverbank between steep hills"
+  },
+  {
+    "id": "inside-a-church",
+    "title": "Inside a Church",
+    "category": "Places",
+    "description": "Rows of pews lead towards an altar beneath tall arches.",
+    "tags": [
+      "church",
+      "pews",
+      "altar",
+      "arches",
+      "columns",
+      "ceiling"
+    ],
+    "preview": "assets/previews/inside-a-church.png",
+    "pdf": "assets/pdfs/inside-a-church.pdf",
+    "alt": "Outline drawing of church interior with rows of pews, arches and an altar"
+  },
+  {
+    "id": "busy-cafe-street",
+    "title": "Busy Café Street",
+    "category": "Places",
+    "description": "People stroll past outdoor cafés with tables and awnings.",
+    "tags": [
+      "café",
+      "street",
+      "people",
+      "tables",
+      "awnings",
+      "buildings"
+    ],
+    "preview": "assets/previews/busy-cafe-street.png",
+    "pdf": "assets/pdfs/busy-cafe-street.pdf",
+    "alt": "Outline drawing of people walking and sitting at outdoor cafés beneath awnings"
+  },
+  {
     id: "river-valley-terrace",
     title: "River Valley Terrace",
     category: "Nature",
