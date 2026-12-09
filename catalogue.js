@@ -2,6 +2,176 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "mountain-lake",
+    "title": "Mountain Lake",
+    "category": "Nature",
+    "description": "A peaceful lake reflects mountains and trees beside a small dock.",
+    "tags": [
+      "lake",
+      "mountains",
+      "water",
+      "trees",
+      "dock",
+      "reflection"
+    ],
+    "preview": "assets/previews/mountain-lake.png",
+    "pdf": "assets/pdfs/mountain-lake.pdf",
+    "alt": "Outline drawing: A peaceful lake reflects mountains and trees beside a small dock."
+  },
+  {
+    "id": "woodland-stream",
+    "title": "Woodland Stream",
+    "category": "Nature",
+    "description": "A stream winds past a woodland cabin and leafy trees.",
+    "tags": [
+      "stream",
+      "woodland",
+      "cabin",
+      "trees",
+      "rocks",
+      "river"
+    ],
+    "preview": "assets/previews/woodland-stream.png",
+    "pdf": "assets/pdfs/woodland-stream.pdf",
+    "alt": "Outline drawing: A stream winds past a woodland cabin and leafy trees."
+  },
+  {
+    "id": "market-street",
+    "title": "Market Street",
+    "category": "Places",
+    "description": "Visitors stroll along a cobbled street lined with shops.",
+    "tags": [
+      "market",
+      "street",
+      "shops",
+      "people",
+      "lanterns",
+      "town"
+    ],
+    "preview": "assets/previews/market-street.png",
+    "pdf": "assets/pdfs/market-street.pdf",
+    "alt": "Outline drawing: Visitors stroll along a cobbled street lined with shops."
+  },
+  {
+    "id": "rooftop-view",
+    "title": "Rooftop View",
+    "category": "Places",
+    "description": "A rooftop terrace overlooks a town and distant mountains.",
+    "tags": [
+      "rooftops",
+      "town",
+      "terrace",
+      "mountains",
+      "lantern",
+      "view"
+    ],
+    "preview": "assets/previews/rooftop-view.png",
+    "pdf": "assets/pdfs/rooftop-view.pdf",
+    "alt": "Outline drawing: A rooftop terrace overlooks a town and distant mountains."
+  },
+  {
+    "id": "hillside-village-albania",
+    "title": "Hillside Village",
+    "category": "Places",
+    "description": "Houses nestle among trees on a rolling hillside.",
+    "tags": [
+      "village",
+      "houses",
+      "hills",
+      "trees",
+      "mountains",
+      "landscape"
+    ],
+    "preview": "assets/previews/hillside-village-albania.png",
+    "pdf": "assets/pdfs/hillside-village.pdf",
+    "alt": "Outline drawing: Houses nestle among trees on a rolling hillside."
+  },
+  {
+    "id": "stone-bridge",
+    "title": "Stone Bridge",
+    "category": "Places",
+    "description": "An arched stone bridge crosses a rocky river.",
+    "tags": [
+      "bridge",
+      "stone",
+      "river",
+      "arch",
+      "rocks",
+      "woodland"
+    ],
+    "preview": "assets/previews/stone-bridge.png",
+    "pdf": "assets/pdfs/stone-bridge.pdf",
+    "alt": "Outline drawing: An arched stone bridge crosses a rocky river."
+  },
+  {
+    "id": "riverside-town-albania",
+    "title": "Riverside Town",
+    "category": "Places",
+    "description": "A river curves between hillside houses and an arched bridge.",
+    "tags": [
+      "river",
+      "town",
+      "bridge",
+      "houses",
+      "hills",
+      "water"
+    ],
+    "preview": "assets/previews/riverside-town-albania.png",
+    "pdf": "assets/pdfs/riverside-town-albania.pdf",
+    "alt": "Outline drawing: A river curves between hillside houses and an arched bridge."
+  },
+  {
+    "id": "floating-river-adventurer",
+    "title": "Floating River Adventurer",
+    "category": "Activities",
+    "description": "A smiling adventurer floats in a river wearing a helmet and life jacket.",
+    "tags": [
+      "floating",
+      "river",
+      "helmet",
+      "life jacket",
+      "adventure",
+      "water"
+    ],
+    "preview": "assets/previews/floating-river-adventurer.png",
+    "pdf": "assets/pdfs/floating-river-adventurer.pdf",
+    "alt": "Outline drawing: A smiling adventurer floats in a river wearing a helmet and life jacket."
+  },
+  {
+    "id": "mountain-river-rafting",
+    "title": "Mountain River Rafting",
+    "category": "Activities",
+    "description": "Helmeted rafters paddle through a mountain river.",
+    "tags": [
+      "rafting",
+      "paddles",
+      "river",
+      "mountains",
+      "helmets",
+      "adventure"
+    ],
+    "preview": "assets/previews/mountain-river-rafting.png",
+    "pdf": "assets/pdfs/mountain-river-rafting.pdf",
+    "alt": "Outline drawing: Helmeted rafters paddle through a mountain river."
+  },
+  {
+    "id": "rocky-river-adventure",
+    "title": "Rocky River Adventure",
+    "category": "Activities",
+    "description": "A cheerful hiker stands on river rocks beneath a cliff.",
+    "tags": [
+      "hiker",
+      "river",
+      "rocks",
+      "cliff",
+      "hat",
+      "adventure"
+    ],
+    "preview": "assets/previews/rocky-river-adventure.png",
+    "pdf": "assets/pdfs/rocky-river-adventure.pdf",
+    "alt": "Outline drawing: A cheerful hiker stands on river rocks beneath a cliff."
+  },
+  {
     "id": "mountain-river-valley",
     "title": "Mountain River Valley",
     "category": "Nature",
