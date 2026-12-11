@@ -2,6 +2,89 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "friends-on-the-steps",
+    "title": "Friends on the Steps",
+    "category": "People",
+    "description": "Friends pose together on entrance steps.",
+    "tags": [
+      "friends",
+      "group",
+      "steps",
+      "doors",
+      "plants"
+    ],
+    "preview": "assets/previews/friends-on-the-steps.png",
+    "pdf": "assets/pdfs/friends-on-the-steps.pdf",
+    "alt": "Outline drawing of friends sitting and standing on steps beside railings and plants"
+  },
+  {
+    "id": "grand-drawing-room",
+    "title": "Grand Drawing Room",
+    "category": "Buildings",
+    "description": "An elegant drawing room features a chandelier, sofas and tall arched windows.",
+    "tags": [
+      "drawing room",
+      "chandelier",
+      "sofa",
+      "windows",
+      "furniture",
+      "interior"
+    ],
+    "preview": "assets/previews/grand-drawing-room.png",
+    "pdf": "assets/pdfs/grand-drawing-room.pdf",
+    "alt": "Outline drawing of a symmetrical drawing room with sofas, lamps, curtains and a chandelier"
+  },
+  {
+    "id": "ornate-fireplace",
+    "title": "Ornate Fireplace",
+    "category": "Buildings",
+    "description": "A smiling visitor stands beside a decorated fireplace with flowers and a mantel clock.",
+    "tags": [
+      "fireplace",
+      "clock",
+      "flowers",
+      "visitor",
+      "architecture",
+      "interior"
+    ],
+    "preview": "assets/previews/ornate-fireplace.png",
+    "pdf": "assets/pdfs/ornate-fireplace.pdf",
+    "alt": "Outline drawing of a man with folded arms beside an ornate fireplace topped with flowers and a clock"
+  },
+  {
+    "id": "friends-in-the-grand-hall",
+    "title": "Friends in the Grand Hall",
+    "category": "People",
+    "description": "A group of friends gathers in a spacious hall.",
+    "tags": [
+      "friends",
+      "group",
+      "hall",
+      "stairs",
+      "patterns"
+    ],
+    "preview": "assets/previews/friends-in-the-grand-hall.png",
+    "pdf": "assets/pdfs/friends-in-the-grand-hall.pdf",
+    "alt": "Outline drawing of a group standing in a hall with columns and a patterned floor"
+  },
+  {
+    "id": "mountain-adventure",
+    "title": "Mountain Adventure",
+    "category": "Nature",
+    "description": "Friends gather beneath snowy mountain peaks.",
+    "tags": [
+      "mountains",
+      "friends",
+      "snow",
+      "trees",
+      "banner",
+      "travel"
+    ],
+    "preview": "assets/previews/mountain-adventure.png",
+    "pdf": "assets/pdfs/mountain-adventure.pdf",
+    "alt": "Outline drawing of friends holding a blank banner in a mountain valley"
+  },
+  {
     "id": "rocky-island-kayak",
     "title": "Rocky Island Kayak",
     "category": "Nature",
