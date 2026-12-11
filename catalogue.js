@@ -2,6 +2,102 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "rocky-island-kayak",
+    "title": "Rocky Island Kayak",
+    "category": "Nature",
+    "description": "A lone kayaker paddles near a flat-topped rocky island.",
+    "tags": [
+      "kayak",
+      "island",
+      "sea",
+      "rocks",
+      "paddling"
+    ],
+    "preview": "assets/previews/rocky-island-kayak.png",
+    "pdf": "assets/pdfs/rocky-island-kayak.pdf",
+    "alt": "A kayaker on calm water beside a rocky island"
+  },
+  {
+    "id": "kayaking-together",
+    "title": "Kayaking Together",
+    "category": "Activities",
+    "description": "Kayakers explore the sea near a rocky island.",
+    "tags": [
+      "kayak",
+      "sea",
+      "island",
+      "paddling",
+      "adventure"
+    ],
+    "preview": "assets/previews/kayaking-together.png",
+    "pdf": "assets/pdfs/kayaking-together.pdf",
+    "alt": "A kayak bow in the foreground with other kayakers near an island"
+  },
+  {
+    "id": "classroom-computers",
+    "title": "Classroom Computers",
+    "category": "Activities",
+    "description": "Children attend a classroom lesson with computers and a large screen.",
+    "tags": [
+      "school",
+      "classroom",
+      "computers",
+      "learning",
+      "teachers"
+    ],
+    "preview": "assets/previews/classroom-computers.png",
+    "pdf": "assets/pdfs/classroom-computers.pdf",
+    "alt": "Children seated at tables with adults and a classroom screen"
+  },
+  {
+    "id": "kayak-and-yachts",
+    "title": "Kayak and Yachts",
+    "category": "Vehicles",
+    "description": "A kayak rests on rocks in front of a row of yachts.",
+    "tags": [
+      "kayak",
+      "yachts",
+      "boats",
+      "rocks",
+      "marina"
+    ],
+    "preview": "assets/previews/kayak-and-yachts.png",
+    "pdf": "assets/pdfs/kayak-and-yachts.pdf",
+    "alt": "A kayak on a rocky outcrop with yachts behind it"
+  },
+  {
+    "id": "sea-cave-kayaker",
+    "title": "Sea Cave Kayaker",
+    "category": "Activities",
+    "description": "A kayaker wearing a sun hat explores a sea cave.",
+    "tags": [
+      "kayak",
+      "cave",
+      "sea",
+      "paddle",
+      "hat"
+    ],
+    "preview": "assets/previews/sea-cave-kayaker.png",
+    "pdf": "assets/pdfs/sea-cave-kayaker.pdf",
+    "alt": "A kayaker with a hat and paddle in front of a cave"
+  },
+  {
+    "id": "coastal-cave-adventure",
+    "title": "Coastal Cave Adventure",
+    "category": "Nature",
+    "description": "A small kayak floats beside a cliff with sea caves.",
+    "tags": [
+      "kayak",
+      "cliffs",
+      "caves",
+      "coast",
+      "sea"
+    ],
+    "preview": "assets/previews/coastal-cave-adventure.png",
+    "pdf": "assets/pdfs/coastal-cave-adventure.pdf",
+    "alt": "A kayaker beneath rocky coastal cliffs and cave openings"
+  },
+  {
     "id": "mountain-lake",
     "title": "Mountain Lake",
     "category": "Nature",
