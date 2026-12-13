@@ -2,6 +2,118 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "wagah-ceremonial-guards",
+    "title": "Wagah Ceremonial Guards",
+    "category": "People",
+    "description": "Four ceremonial guards stand beside a visitor.",
+    "tags": [
+      "guards",
+      "uniforms",
+      "ceremony",
+      "wagah",
+      "visitor"
+    ],
+    "preview": "assets/previews/wagah-ceremonial-guards.png",
+    "pdf": "assets/pdfs/wagah-ceremonial-guards.pdf",
+    "alt": "Four guards in plumed hats standing with a visitor"
+  },
+  {
+    "id": "wagah-flag-ceremony",
+    "title": "Wagah Flag Ceremony",
+    "category": "Places",
+    "description": "A tall Indian flag flies above a crowded ceremonial arena.",
+    "tags": [
+      "flag",
+      "india",
+      "wagah",
+      "arena",
+      "ceremony"
+    ],
+    "preview": "assets/previews/wagah-flag-ceremony.png",
+    "pdf": "assets/pdfs/wagah-flag-ceremony.pdf",
+    "alt": "Indian flag above grandstands and a parade road"
+  },
+  {
+    "id": "pakistan-flag-celebration",
+    "title": "Pakistan Flag Celebration",
+    "category": "People",
+    "description": "Three visitors celebrate together with a Pakistani flag.",
+    "tags": [
+      "pakistan",
+      "flag",
+      "visitors",
+      "celebration",
+      "wagah"
+    ],
+    "preview": "assets/previews/pakistan-flag-celebration.png",
+    "pdf": "assets/pdfs/pakistan-flag-celebration.pdf",
+    "alt": "Three people holding a flag and raising their arms"
+  },
+  {
+    "id": "road-to-wagah",
+    "title": "Road to Wagah",
+    "category": "Places",
+    "description": "Visitors walk towards a border gateway beneath a tall flag.",
+    "tags": [
+      "road",
+      "flag",
+      "india",
+      "gateway",
+      "wagah"
+    ],
+    "preview": "assets/previews/road-to-wagah.png",
+    "pdf": "assets/pdfs/road-to-wagah.pdf",
+    "alt": "People walking along a road towards an arched gateway"
+  },
+  {
+    "id": "mughal-garden-gateway",
+    "title": "Mughal Garden Gateway",
+    "category": "Places",
+    "description": "A grand arched gateway stands at the end of a garden path.",
+    "tags": [
+      "mughal",
+      "gateway",
+      "garden",
+      "arches",
+      "trees"
+    ],
+    "preview": "assets/previews/mughal-garden-gateway.png",
+    "pdf": "assets/pdfs/mughal-garden-gateway.pdf",
+    "alt": "Symmetrical gateway with trees and a broad garden path"
+  },
+  {
+    "id": "mughal-tomb-minarets",
+    "title": "Mughal Tomb Minarets",
+    "category": "Places",
+    "description": "Four minarets rise above an arched building and formal gardens.",
+    "tags": [
+      "mughal",
+      "minarets",
+      "tomb",
+      "architecture",
+      "garden"
+    ],
+    "preview": "assets/previews/mughal-tomb-minarets.png",
+    "pdf": "assets/pdfs/mughal-tomb-minarets.pdf",
+    "alt": "Long arched building with four minarets and garden paths"
+  },
+  {
+    "id": "mughal-garden-pool",
+    "title": "Mughal Garden Pool",
+    "category": "Places",
+    "description": "Stone steps lead towards a rectangular pool and distant gateway.",
+    "tags": [
+      "garden",
+      "pool",
+      "steps",
+      "mughal",
+      "gateway"
+    ],
+    "preview": "assets/previews/mughal-garden-pool.png",
+    "pdf": "assets/pdfs/mughal-garden-pool.pdf",
+    "alt": "Steps and a rectangular pool framed by trees and arches"
+  },
+  {
     "id": "friends-on-the-steps",
     "title": "Friends on the Steps",
     "category": "People",
