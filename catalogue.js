@@ -2,6 +2,118 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "shared-meal",
+    "title": "Shared Meal",
+    "category": "People",
+    "description": "A cheerful group gathers around a low dining table.",
+    "tags": [
+      "meal",
+      "people",
+      "table",
+      "cushions",
+      "gathering"
+    ],
+    "preview": "assets/previews/shared-meal.png",
+    "pdf": "assets/pdfs/shared-meal.pdf",
+    "alt": "People seated around a long table"
+  },
+  {
+    "id": "street-food-cook",
+    "title": "Street Food Cook",
+    "category": "Food",
+    "description": "A cook prepares food in a large pan at a street stall.",
+    "tags": [
+      "cook",
+      "food",
+      "market",
+      "pan",
+      "street"
+    ],
+    "preview": "assets/previews/street-food-cook.png",
+    "pdf": "assets/pdfs/street-food-cook.pdf",
+    "alt": "Cook with a large pan and cups"
+  },
+  {
+    "id": "wazir-khan-mosque",
+    "title": "Wazir Khan Mosque",
+    "category": "Landmarks",
+    "description": "Tall minarets frame a mosque courtyard.",
+    "tags": [
+      "mosque",
+      "minarets",
+      "courtyard",
+      "lahore",
+      "pakistan"
+    ],
+    "preview": "assets/previews/wazir-khan-mosque.png",
+    "pdf": "assets/pdfs/wazir-khan-mosque.pdf",
+    "alt": "Mosque with two tall minarets and a courtyard basin"
+  },
+  {
+    "id": "hazuri-bagh-garden",
+    "title": "Hazuri Bagh Garden",
+    "category": "Landmarks",
+    "description": "Trees and neat garden paths surround a historic pavilion.",
+    "tags": [
+      "garden",
+      "pavilion",
+      "trees",
+      "lahore",
+      "pakistan"
+    ],
+    "preview": "assets/previews/hazuri-bagh-garden.png",
+    "pdf": "assets/pdfs/hazuri-bagh-garden.pdf",
+    "alt": "Garden with trees, shrubs and an arched pavilion"
+  },
+  {
+    "id": "lahore-fort-gate",
+    "title": "Lahore Fort Gate",
+    "category": "Landmarks",
+    "description": "Two visitors walk towards a grand fortified gateway.",
+    "tags": [
+      "fort",
+      "gate",
+      "towers",
+      "lahore",
+      "pakistan"
+    ],
+    "preview": "assets/previews/lahore-fort-gate.png",
+    "pdf": "assets/pdfs/lahore-fort-gate.pdf",
+    "alt": "Fort gateway with round towers and two visitors"
+  },
+  {
+    "id": "badshahi-mosque",
+    "title": "Badshahi Mosque",
+    "category": "Landmarks",
+    "description": "Three domes rise above a grand mosque and its courtyard.",
+    "tags": [
+      "mosque",
+      "domes",
+      "minarets",
+      "lahore",
+      "pakistan"
+    ],
+    "preview": "assets/previews/badshahi-mosque.png",
+    "pdf": "assets/pdfs/badshahi-mosque.pdf",
+    "alt": "Mosque façade with three domes and courtyard visitors"
+  },
+  {
+    "id": "mosque-visitor-lahore",
+    "title": "Mosque Visitor",
+    "category": "People",
+    "description": "A smiling visitor poses in front of a grand mosque.",
+    "tags": [
+      "visitor",
+      "mosque",
+      "sunglasses",
+      "lahore",
+      "pakistan"
+    ],
+    "preview": "assets/previews/mosque-visitor-lahore.png",
+    "pdf": "assets/pdfs/mosque-visitor-lahore.pdf",
+    "alt": "Man with folded arms standing before a mosque"
+  },
+  {
     "id": "wagah-ceremonial-guards",
     "title": "Wagah Ceremonial Guards",
     "category": "People",
