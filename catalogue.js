@@ -2,6 +2,108 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "mountain-river-bend",
+    "title": "Mountain River Bend",
+    "category": "Nature",
+    "description": "A winding river flows between steep mountains and rows of trees.",
+    "tags": [
+      "river",
+      "mountains",
+      "valley",
+      "trees",
+      "snow",
+      "clouds"
+    ],
+    "preview": "assets/previews/mountain-river-bend.png",
+    "pdf": "assets/pdfs/mountain-river-bend.pdf",
+    "alt": "Outline drawing of a winding river beneath snowy mountain peaks"
+  },
+  {
+    "id": "waterfall-suspension-bridge",
+    "title": "Waterfall Suspension Bridge",
+    "category": "Nature",
+    "description": "A suspension bridge crosses a rocky river beside a waterfall.",
+    "tags": [
+      "bridge",
+      "waterfall",
+      "river",
+      "rocks",
+      "trees",
+      "mountains"
+    ],
+    "preview": "assets/previews/waterfall-suspension-bridge.png",
+    "pdf": "assets/pdfs/waterfall-suspension-bridge.pdf",
+    "alt": "Outline drawing of a suspension bridge above a waterfall and boulders"
+  },
+  {
+    "id": "mountain-bridge-crossing-bashoo",
+    "title": "Mountain Bridge Crossing",
+    "category": "Nature",
+    "description": "A small vehicle waits beside a bridge spanning a mountain river.",
+    "tags": [
+      "bridge",
+      "river",
+      "vehicle",
+      "trees",
+      "valley",
+      "mountains"
+    ],
+    "preview": "assets/previews/mountain-bridge-crossing-bashoo.png",
+    "pdf": "assets/pdfs/mountain-bridge-crossing-bashoo.pdf",
+    "alt": "Outline drawing of a vehicle beside a suspension bridge framed by trees"
+  },
+  {
+    "id": "wooded-mountain-valley",
+    "title": "Wooded Mountain Valley",
+    "category": "Nature",
+    "description": "A winding river passes through a wooded valley beneath snowy peaks.",
+    "tags": [
+      "mountains",
+      "valley",
+      "river",
+      "forest",
+      "snow",
+      "clouds"
+    ],
+    "preview": "assets/previews/wooded-mountain-valley.png",
+    "pdf": "assets/pdfs/wooded-mountain-valley.pdf",
+    "alt": "Outline drawing of mountain peaks and a river winding through trees"
+  },
+  {
+    "id": "mountain-road-convoy",
+    "title": "Mountain Road Convoy",
+    "category": "Vehicles",
+    "description": "Off-road vehicles travel past a tall tree towards snowy mountains.",
+    "tags": [
+      "vehicles",
+      "road",
+      "mountains",
+      "convoy",
+      "tree",
+      "snow"
+    ],
+    "preview": "assets/previews/mountain-road-convoy.png",
+    "pdf": "assets/pdfs/mountain-road-convoy.pdf",
+    "alt": "Outline drawing of off-road vehicles on a mountain road beside a tall tree"
+  },
+  {
+    "id": "riverside-mountain-drive",
+    "title": "Riverside Mountain Drive",
+    "category": "Vehicles",
+    "description": "Off-road vehicles follow a road towards buildings beside a mountain river.",
+    "tags": [
+      "vehicles",
+      "road",
+      "river",
+      "mountains",
+      "buildings",
+      "clouds"
+    ],
+    "preview": "assets/previews/riverside-mountain-drive.png",
+    "pdf": "assets/pdfs/riverside-mountain-drive.pdf",
+    "alt": "Outline drawing of vehicles approaching riverside buildings beneath mountains"
+  },
+  {
     "id": "mountain-campsite",
     "title": "Mountain Campsite",
     "category": "Nature",
