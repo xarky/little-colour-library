@@ -116,7 +116,7 @@ window.COLOUR_CATALOGUE = [
   {
     "id": "mountain-football",
     "title": "Mountain Football",
-    "category": "Sports",
+    "category": "Sport",
     "description": "Football players enjoy a match surrounded by mountains.",
     "tags": [
       "football",
