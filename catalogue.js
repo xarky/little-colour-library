@@ -2,6 +2,166 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "mountain-campsite",
+    "title": "Mountain Campsite",
+    "category": "Nature",
+    "description": "Tents sit behind a fence beneath snowy mountains.",
+    "tags": [
+      "camping",
+      "tents",
+      "mountains",
+      "trees",
+      "fence"
+    ],
+    "preview": "assets/previews/mountain-campsite.png",
+    "pdf": "assets/pdfs/mountain-campsite.pdf",
+    "alt": "Outline drawing of tents and trees behind a fence with snowy peaks"
+  },
+  {
+    "id": "mountain-meadow",
+    "title": "Mountain Meadow",
+    "category": "Nature",
+    "description": "An open meadow stretches towards buildings and snowy peaks.",
+    "tags": [
+      "meadow",
+      "mountains",
+      "buildings",
+      "trees",
+      "snow"
+    ],
+    "preview": "assets/previews/mountain-meadow.png",
+    "pdf": "assets/pdfs/mountain-meadow.pdf",
+    "alt": "Outline drawing of open meadow with buildings and mountains"
+  },
+  {
+    "id": "mountain-woodland",
+    "title": "Mountain Woodland",
+    "category": "Nature",
+    "description": "Trees and shrubs fill a clearing beneath distant mountains.",
+    "tags": [
+      "woodland",
+      "trees",
+      "shrubs",
+      "mountains",
+      "clearing"
+    ],
+    "preview": "assets/previews/mountain-woodland.png",
+    "pdf": "assets/pdfs/mountain-woodland.pdf",
+    "alt": "Outline drawing of woodland clearing beneath a mountain range"
+  },
+  {
+    "id": "rocky-mountain-river",
+    "title": "Rocky Mountain River",
+    "category": "Nature",
+    "description": "Rounded rocks line a river beneath forested mountains.",
+    "tags": [
+      "river",
+      "rocks",
+      "mountains",
+      "forest",
+      "water"
+    ],
+    "preview": "assets/previews/rocky-mountain-river.png",
+    "pdf": "assets/pdfs/rocky-mountain-river.pdf",
+    "alt": "Outline drawing of rocky river with trees and snowy mountains"
+  },
+  {
+    "id": "mountain-stream-hiker",
+    "title": "Mountain Stream Hiker",
+    "category": "Nature",
+    "description": "A smiling hiker stands on rocks with arms outstretched in a mountain stream.",
+    "tags": [
+      "hiker",
+      "stream",
+      "rocks",
+      "mountains",
+      "walking"
+    ],
+    "preview": "assets/previews/mountain-stream-hiker.png",
+    "pdf": "assets/pdfs/mountain-stream-hiker.pdf",
+    "alt": "Outline drawing of smiling hiker with outstretched arms standing on stream rocks"
+  },
+  {
+    "id": "cliffside-drive",
+    "title": "Cliffside Drive",
+    "category": "Vehicles",
+    "description": "An off-road vehicle travels along a mountain road.",
+    "tags": [
+      "vehicle",
+      "road",
+      "mountains",
+      "cliff",
+      "driving"
+    ],
+    "preview": "assets/previews/cliffside-drive.png",
+    "pdf": "assets/pdfs/cliffside-drive.pdf",
+    "alt": "Outline drawing of off-road vehicle on a cliffside mountain road"
+  },
+  {
+    "id": "winding-mountain-valley-bashoo",
+    "title": "Winding Mountain Valley",
+    "category": "Nature",
+    "description": "A winding route passes between steep mountain slopes.",
+    "tags": [
+      "valley",
+      "mountains",
+      "rocks",
+      "trees",
+      "landscape"
+    ],
+    "preview": "assets/previews/winding-mountain-valley-bashoo.png",
+    "pdf": "assets/pdfs/winding-mountain-valley-bashoo.pdf",
+    "alt": "Outline drawing of winding route through a steep mountain valley"
+  },
+  {
+    "id": "mountain-football",
+    "title": "Mountain Football",
+    "category": "Sports",
+    "description": "Football players enjoy a match surrounded by mountains.",
+    "tags": [
+      "football",
+      "sport",
+      "players",
+      "stadium",
+      "mountains"
+    ],
+    "preview": "assets/previews/mountain-football.png",
+    "pdf": "assets/pdfs/mountain-football.pdf",
+    "alt": "Outline drawing of football players on a pitch with stands and mountains"
+  },
+  {
+    "id": "mountain-convoy",
+    "title": "Mountain Convoy",
+    "category": "Vehicles",
+    "description": "Off-road vehicles follow one another along a mountain track.",
+    "tags": [
+      "vehicles",
+      "convoy",
+      "road",
+      "mountains",
+      "travel"
+    ],
+    "preview": "assets/previews/mountain-convoy.png",
+    "pdf": "assets/pdfs/mountain-convoy.pdf",
+    "alt": "Outline drawing of line of off-road vehicles on a mountain track"
+  },
+  {
+    "id": "meadow-gathering",
+    "title": "Meadow Gathering",
+    "category": "Nature",
+    "description": "Friends gather on chairs in a meadow beneath snowy peaks.",
+    "tags": [
+      "friends",
+      "chairs",
+      "meadow",
+      "mountains",
+      "gathering"
+    ],
+    "preview": "assets/previews/meadow-gathering.png",
+    "pdf": "assets/pdfs/meadow-gathering.pdf",
+    "alt": "Outline drawing of people sitting and standing in a mountain meadow"
+  },
+  {
     "id": "shared-meal",
     "title": "Shared Meal",
     "category": "People",
