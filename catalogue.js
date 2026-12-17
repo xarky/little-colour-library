@@ -2,6 +2,166 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "boat-on-the-lake",
+    "title": "Boat on the Lake",
+    "category": "Nature",
+    "description": "A person sits in a boat on a lake beside tall trees and rocks.",
+    "tags": [
+      "boat",
+      "lake",
+      "trees",
+      "rocks",
+      "water"
+    ],
+    "preview": "assets/previews/boat-on-the-lake.png",
+    "pdf": "assets/pdfs/boat-on-the-lake.pdf",
+    "alt": "Outline drawing: A person sits in a boat on a lake beside tall trees and rocks"
+  },
+  {
+    "id": "dune-drive",
+    "title": "Dune Drive",
+    "category": "Vehicles",
+    "description": "An off-road vehicle travels down a sandy dune with mountains behind it.",
+    "tags": [
+      "vehicle",
+      "dunes",
+      "mountains",
+      "sand",
+      "driving"
+    ],
+    "preview": "assets/previews/dune-drive.png",
+    "pdf": "assets/pdfs/dune-drive.pdf",
+    "alt": "Outline drawing: An off-road vehicle travels down a sandy dune with mountains behind it"
+  },
+  {
+    "id": "lakeside-lunch",
+    "title": "Lakeside Lunch",
+    "category": "People",
+    "description": "Friends share a meal beneath trees beside a lake.",
+    "tags": [
+      "friends",
+      "lunch",
+      "lake",
+      "trees",
+      "chairs"
+    ],
+    "preview": "assets/previews/lakeside-lunch.png",
+    "pdf": "assets/pdfs/lakeside-lunch.pdf",
+    "alt": "Outline drawing: Friends share a meal beneath trees beside a lake"
+  },
+  {
+    "id": "pavilion-gathering",
+    "title": "Pavilion Gathering",
+    "category": "People",
+    "description": "A group of friends sits together in a wooden pavilion.",
+    "tags": [
+      "friends",
+      "pavilion",
+      "benches",
+      "lattice",
+      "gathering"
+    ],
+    "preview": "assets/previews/pavilion-gathering.png",
+    "pdf": "assets/pdfs/pavilion-gathering.pdf",
+    "alt": "Outline drawing: A group of friends sits together in a wooden pavilion"
+  },
+  {
+    "id": "four-friends",
+    "title": "Four Friends",
+    "category": "People",
+    "description": "Four friends sit together on a bench in a wooden pavilion.",
+    "tags": [
+      "friends",
+      "bench",
+      "pavilion",
+      "glasses",
+      "portrait"
+    ],
+    "preview": "assets/previews/four-friends.png",
+    "pdf": "assets/pdfs/four-friends.pdf",
+    "alt": "Outline drawing: Four friends sit together on a bench in a wooden pavilion"
+  },
+  {
+    "id": "friends-in-the-dunes",
+    "title": "Friends in the Dunes",
+    "category": "People",
+    "description": "Friends pose on sand beneath snowy mountain peaks.",
+    "tags": [
+      "friends",
+      "sand",
+      "dunes",
+      "mountains",
+      "snow"
+    ],
+    "preview": "assets/previews/friends-in-the-dunes.png",
+    "pdf": "assets/pdfs/friends-in-the-dunes.pdf",
+    "alt": "Outline drawing: Friends pose on sand beneath snowy mountain peaks"
+  },
+  {
+    "id": "rocky-waterfall",
+    "title": "Rocky Waterfall",
+    "category": "Nature",
+    "description": "A tall waterfall flows between rocks and trees into a stream.",
+    "tags": [
+      "waterfall",
+      "rocks",
+      "stream",
+      "trees",
+      "water"
+    ],
+    "preview": "assets/previews/rocky-waterfall.png",
+    "pdf": "assets/pdfs/rocky-waterfall.pdf",
+    "alt": "Outline drawing: A tall waterfall flows between rocks and trees into a stream"
+  },
+  {
+    "id": "waterfall-visitor",
+    "title": "Waterfall Visitor",
+    "category": "People",
+    "description": "A visitor stands beside a rocky stream and tall waterfall.",
+    "tags": [
+      "visitor",
+      "waterfall",
+      "rocks",
+      "stream",
+      "outdoors"
+    ],
+    "preview": "assets/previews/waterfall-visitor.png",
+    "pdf": "assets/pdfs/waterfall-visitor.pdf",
+    "alt": "Outline drawing: A visitor stands beside a rocky stream and tall waterfall"
+  },
+  {
+    "id": "mountain-palace",
+    "title": "Mountain Palace",
+    "category": "Buildings",
+    "description": "A grand building with a central tower stands before mountains.",
+    "tags": [
+      "palace",
+      "mountains",
+      "tower",
+      "windows",
+      "steps"
+    ],
+    "preview": "assets/previews/mountain-palace.png",
+    "pdf": "assets/pdfs/mountain-palace.pdf",
+    "alt": "Outline drawing: A grand building with a central tower stands before mountains"
+  },
+  {
+    "id": "courtyard-walk",
+    "title": "Courtyard Walk",
+    "category": "Buildings",
+    "description": "Two walkers follow a path towards a building beside a large tree.",
+    "tags": [
+      "courtyard",
+      "tree",
+      "path",
+      "walkers",
+      "building"
+    ],
+    "preview": "assets/previews/courtyard-walk.png",
+    "pdf": "assets/pdfs/courtyard-walk.pdf",
+    "alt": "Outline drawing: Two walkers follow a path towards a building beside a large tree"
+  },
+  {
     "id": "mountain-river-bend",
     "title": "Mountain River Bend",
     "category": "Nature",
