@@ -2,6 +2,125 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "lakeside-boulder",
+    "title": "Lakeside Boulder",
+    "category": "Nature",
+    "description": "A large boulder rises from a lake surrounded by cottages and mountains.",
+    "tags": [
+      "lake",
+      "boulder",
+      "mountains",
+      "cottages",
+      "trees",
+      "water"
+    ],
+    "preview": "assets/previews/lakeside-boulder.png",
+    "pdf": "assets/pdfs/lakeside-boulder.pdf",
+    "alt": "A boulder in a lake with cottages and mountains behind it"
+  },
+  {
+    "id": "boat-by-the-boulder",
+    "title": "Boat by the Boulder",
+    "category": "Vehicles",
+    "description": "A person sits in a boat near a large rock and lakeside cottages.",
+    "tags": [
+      "boat",
+      "rock",
+      "lake",
+      "cottages",
+      "forest",
+      "rowing"
+    ],
+    "preview": "assets/previews/boat-by-the-boulder.png",
+    "pdf": "assets/pdfs/boat-by-the-boulder.pdf",
+    "alt": "A boat with a seated person beside a rock on a lake"
+  },
+  {
+    "id": "lakeside-pavilion",
+    "title": "Lakeside Pavilion",
+    "category": "Nature",
+    "description": "Cottages and a tiered-roof pavilion overlook a lake with rippling reflections.",
+    "tags": [
+      "pavilion",
+      "cottages",
+      "lake",
+      "reflections",
+      "trees",
+      "mountains"
+    ],
+    "preview": "assets/previews/lakeside-pavilion.png",
+    "pdf": "assets/pdfs/lakeside-pavilion.pdf",
+    "alt": "Lakeside buildings and trees reflected in water"
+  },
+  {
+    "id": "mountain-lake-village",
+    "title": "Mountain Lake Village",
+    "category": "Nature",
+    "description": "A village nestles among tall trees beneath mountain peaks.",
+    "tags": [
+      "village",
+      "lake",
+      "mountains",
+      "trees",
+      "houses",
+      "clouds"
+    ],
+    "preview": "assets/previews/mountain-lake-village.png",
+    "pdf": "assets/pdfs/mountain-lake-village.pdf",
+    "alt": "Houses and tall trees overlooking a mountain lake"
+  },
+  {
+    "id": "lake-from-above",
+    "title": "Lake from Above",
+    "category": "Nature",
+    "description": "A winding path and cottages surround a lake seen from above.",
+    "tags": [
+      "lake",
+      "aerial",
+      "cottages",
+      "path",
+      "trees",
+      "landscape"
+    ],
+    "preview": "assets/previews/lake-from-above.png",
+    "pdf": "assets/pdfs/lake-from-above.pdf",
+    "alt": "Overhead view of a lake surrounded by cottages and trees"
+  },
+  {
+    "id": "boat-at-the-shore",
+    "title": "Boat at the Shore",
+    "category": "Vehicles",
+    "description": "A person holds a rope beside a motorboat on a rocky lakeshore.",
+    "tags": [
+      "motorboat",
+      "rope",
+      "shore",
+      "lake",
+      "mountains",
+      "pebbles"
+    ],
+    "preview": "assets/previews/boat-at-the-shore.png",
+    "pdf": "assets/pdfs/boat-at-the-shore.pdf",
+    "alt": "A person holding a boat rope beside a small wheeled trailer"
+  },
+  {
+    "id": "mountain-lake-boat-trip",
+    "title": "Mountain Lake Boat Trip",
+    "category": "Vehicles",
+    "description": "Passengers enjoy a boat trip across a lake beneath mountains.",
+    "tags": [
+      "boat",
+      "passengers",
+      "lake",
+      "mountains",
+      "water",
+      "trees"
+    ],
+    "preview": "assets/previews/mountain-lake-boat-trip.png",
+    "pdf": "assets/pdfs/mountain-lake-boat-trip.pdf",
+    "alt": "A boat carrying passengers across a mountain lake"
+  },
+  {
     "id": "boat-on-the-lake",
     "title": "Boat on the Lake",
     "category": "Nature",
