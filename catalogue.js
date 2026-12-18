@@ -2,6 +2,151 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "mountain-river-valley-passu-cones",
+    "title": "Mountain River Valley",
+    "category": "Nature",
+    "description": "A winding river passes tall trees and terraced stone walls beneath mountain peaks.",
+    "tags": [
+      "river",
+      "trees",
+      "mountains",
+      "valley",
+      "terraces"
+    ],
+    "preview": "assets/previews/mountain-river-valley-passu-cones.png",
+    "pdf": "assets/pdfs/mountain-river-valley.pdf",
+    "alt": "Outline drawing: a winding river passes tall trees and terraced stone walls beneath mountain peaks"
+  },
+  {
+    "id": "riverside-garden",
+    "title": "Riverside Garden",
+    "category": "Nature",
+    "description": "A garden path leads past trees and small buildings beside a mountain river.",
+    "tags": [
+      "garden",
+      "river",
+      "trees",
+      "path",
+      "mountains",
+      "car"
+    ],
+    "preview": "assets/previews/riverside-garden.png",
+    "pdf": "assets/pdfs/riverside-garden.pdf",
+    "alt": "Outline drawing: a garden path leads past trees and small buildings beside a mountain river"
+  },
+  {
+    "id": "mountain-village-school",
+    "title": "Mountain Village",
+    "category": "Nature",
+    "description": "Small village homes sit among fields and trees below a mountain range.",
+    "tags": [
+      "village",
+      "fields",
+      "mountains",
+      "trees",
+      "houses"
+    ],
+    "preview": "assets/previews/mountain-village-school.png",
+    "pdf": "assets/pdfs/mountain-village-school.pdf",
+    "alt": "Outline drawing: small village homes sit among fields and trees below a mountain range"
+  },
+  {
+    "id": "mountain-school-assembly",
+    "title": "Mountain School Assembly",
+    "category": "People",
+    "description": "Children gather outside a school with mountains in the background.",
+    "tags": [
+      "school",
+      "children",
+      "assembly",
+      "chairs",
+      "mountains"
+    ],
+    "preview": "assets/previews/mountain-school-assembly.png",
+    "pdf": "assets/pdfs/mountain-school-assembly.pdf",
+    "alt": "Outline drawing: children gather outside a school with mountains in the background"
+  },
+  {
+    "id": "suspension-bridge-walk",
+    "title": "Suspension Bridge Walk",
+    "category": "Places",
+    "description": "Walkers cross a wooden suspension bridge above a winding river.",
+    "tags": [
+      "bridge",
+      "walkers",
+      "river",
+      "mountains",
+      "wooden"
+    ],
+    "preview": "assets/previews/suspension-bridge-walk.png",
+    "pdf": "assets/pdfs/suspension-bridge-walk.pdf",
+    "alt": "Outline drawing: walkers cross a wooden suspension bridge above a winding river"
+  },
+  {
+    "id": "bridge-across-the-valley",
+    "title": "Bridge Across the Valley",
+    "category": "Places",
+    "description": "A distant footbridge stretches across a river below rugged mountain peaks.",
+    "tags": [
+      "bridge",
+      "river",
+      "valley",
+      "mountains",
+      "walkers"
+    ],
+    "preview": "assets/previews/bridge-across-the-valley.png",
+    "pdf": "assets/pdfs/bridge-across-the-valley.pdf",
+    "alt": "Outline drawing: a distant footbridge stretches across a river below rugged mountain peaks"
+  },
+  {
+    "id": "smiling-bridge-explorer",
+    "title": "Smiling Bridge Explorer",
+    "category": "People",
+    "description": "A smiling explorer holds a bridge cable with mountains behind him.",
+    "tags": [
+      "explorer",
+      "bridge",
+      "sunglasses",
+      "river",
+      "mountains"
+    ],
+    "preview": "assets/previews/smiling-bridge-explorer.png",
+    "pdf": "assets/pdfs/smiling-bridge-explorer.pdf",
+    "alt": "Outline drawing: a smiling explorer holds a bridge cable with mountains behind him"
+  },
+  {
+    "id": "boats-by-the-lake",
+    "title": "Boats by the Lake",
+    "category": "Vehicles",
+    "description": "Several boats rest beside a lake surrounded by mountains.",
+    "tags": [
+      "boats",
+      "lake",
+      "shore",
+      "water",
+      "mountains"
+    ],
+    "preview": "assets/previews/boats-by-the-lake.png",
+    "pdf": "assets/pdfs/boats-by-the-lake.pdf",
+    "alt": "Outline drawing: several boats rest beside a lake surrounded by mountains"
+  },
+  {
+    "id": "village-walking-group",
+    "title": "Village Walking Group",
+    "category": "People",
+    "description": "A group of walkers passes stone walls and village buildings.",
+    "tags": [
+      "walkers",
+      "village",
+      "stone",
+      "trees",
+      "houses"
+    ],
+    "preview": "assets/previews/village-walking-group.png",
+    "pdf": "assets/pdfs/village-walking-group.pdf",
+    "alt": "Outline drawing: a group of walkers passes stone walls and village buildings"
+  },
+  {
     "id": "mountain-stone-hut",
     "title": "Mountain Stone Hut",
     "category": "Nature",
