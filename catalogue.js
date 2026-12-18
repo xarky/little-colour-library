@@ -2,6 +2,182 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "mountain-stone-hut",
+    "title": "Mountain Stone Hut",
+    "category": "Nature",
+    "description": "A stone hut sits beneath towering mountain peaks.",
+    "tags": [
+      "hut",
+      "mountains",
+      "forest",
+      "valley",
+      "rocks"
+    ],
+    "preview": "assets/previews/mountain-stone-hut.png",
+    "pdf": "assets/pdfs/mountain-stone-hut.pdf",
+    "alt": "Outline drawing of a stone hut beside a mountain valley"
+  },
+  {
+    "id": "mountain-lake-naltar-valley",
+    "title": "Mountain Lake",
+    "category": "Nature",
+    "description": "A peaceful lake lies among mountains and trees.",
+    "tags": [
+      "lake",
+      "mountains",
+      "trees",
+      "rocks",
+      "water"
+    ],
+    "preview": "assets/previews/mountain-lake-naltar-valley.png",
+    "pdf": "assets/pdfs/mountain-lake-naltar-valley.pdf",
+    "alt": "Outline drawing of a lake surrounded by mountains and trees"
+  },
+  {
+    "id": "hiker-with-hat",
+    "title": "Hiker with a Hat",
+    "category": "People",
+    "description": "A hiker holds a hat while standing on a rock beside a lake.",
+    "tags": [
+      "hiker",
+      "hat",
+      "backpack",
+      "lake",
+      "mountains"
+    ],
+    "preview": "assets/previews/hiker-with-hat.png",
+    "pdf": "assets/pdfs/hiker-with-hat.pdf",
+    "alt": "Outline drawing of a hiker holding a hat on a rock"
+  },
+  {
+    "id": "lakeside-explorers",
+    "title": "Lakeside Explorers",
+    "category": "People",
+    "description": "Visitors enjoy a mountain lake from its rocky shore.",
+    "tags": [
+      "visitors",
+      "lake",
+      "mountains",
+      "rocks",
+      "trees"
+    ],
+    "preview": "assets/previews/lakeside-explorers.png",
+    "pdf": "assets/pdfs/lakeside-explorers.pdf",
+    "alt": "Outline drawing of visitors standing and sitting beside a mountain lake"
+  },
+  {
+    "id": "mountain-convoy-naltar-valley",
+    "title": "Mountain Convoy",
+    "category": "Vehicles",
+    "description": "A convoy of off-road vehicles stops beneath mountain peaks.",
+    "tags": [
+      "vehicles",
+      "convoy",
+      "mountains",
+      "forest",
+      "travel"
+    ],
+    "preview": "assets/previews/mountain-convoy-naltar-valley.png",
+    "pdf": "assets/pdfs/mountain-convoy-naltar-valley.pdf",
+    "alt": "Outline drawing of a line of off-road vehicles and visitors"
+  },
+  {
+    "id": "off-road-travellers",
+    "title": "Off-road Travellers",
+    "category": "Vehicles",
+    "description": "Travellers gather beside off-road vehicles in a mountain valley.",
+    "tags": [
+      "vehicles",
+      "travellers",
+      "valley",
+      "mountains",
+      "forest"
+    ],
+    "preview": "assets/previews/off-road-travellers.png",
+    "pdf": "assets/pdfs/off-road-travellers.pdf",
+    "alt": "Outline drawing of travellers beside off-road vehicles"
+  },
+  {
+    "id": "forest-track-drive",
+    "title": "Forest Track Drive",
+    "category": "Vehicles",
+    "description": "An off-road vehicle follows a track towards a mountain forest.",
+    "tags": [
+      "vehicle",
+      "track",
+      "forest",
+      "mountains",
+      "travel"
+    ],
+    "preview": "assets/previews/forest-track-drive.png",
+    "pdf": "assets/pdfs/forest-track-drive.pdf",
+    "alt": "Outline drawing of a vehicle on a track towards pine trees"
+  },
+  {
+    "id": "stone-wall-road",
+    "title": "Stone Wall Road",
+    "category": "Vehicles",
+    "description": "An off-road vehicle travels along a stone-lined mountain road.",
+    "tags": [
+      "vehicle",
+      "road",
+      "stones",
+      "mountains",
+      "valley"
+    ],
+    "preview": "assets/previews/stone-wall-road.png",
+    "pdf": "assets/pdfs/stone-wall-road.pdf",
+    "alt": "Outline drawing of a vehicle on a road beside a stone wall"
+  },
+  {
+    "id": "mountain-road-view",
+    "title": "Mountain Road View",
+    "category": "Vehicles",
+    "description": "A view from a vehicle shows a winding road between stone walls.",
+    "tags": [
+      "vehicle",
+      "road",
+      "mirror",
+      "stones",
+      "mountains"
+    ],
+    "preview": "assets/previews/mountain-road-view.png",
+    "pdf": "assets/pdfs/mountain-road-view.pdf",
+    "alt": "Outline drawing of a vehicle mirror and a road leading towards mountains"
+  },
+  {
+    "id": "tree-framed-drive",
+    "title": "Tree-framed Drive",
+    "category": "Vehicles",
+    "description": "A vehicle follows a mountain road beneath overhanging branches.",
+    "tags": [
+      "vehicle",
+      "tree",
+      "road",
+      "mountains",
+      "stones"
+    ],
+    "preview": "assets/previews/tree-framed-drive.png",
+    "pdf": "assets/pdfs/tree-framed-drive.pdf",
+    "alt": "Outline drawing of a vehicle on a stone-lined road beneath a tree"
+  },
+  {
+    "id": "happy-mountain-hiker",
+    "title": "Happy Mountain Hiker",
+    "category": "People",
+    "description": "A smiling hiker stretches out his arms beside a mountain lake.",
+    "tags": [
+      "hiker",
+      "lake",
+      "mountains",
+      "rocks",
+      "smile"
+    ],
+    "preview": "assets/previews/happy-mountain-hiker.png",
+    "pdf": "assets/pdfs/happy-mountain-hiker.pdf",
+    "alt": "Outline drawing of a smiling hiker with outstretched arms on a rock"
+  },
+  {
     "id": "lakeside-boulder",
     "title": "Lakeside Boulder",
     "category": "Nature",
