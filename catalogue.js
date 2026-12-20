@@ -2,6 +2,122 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "mountain-adventure-group",
+    "title": "Mountain Adventure Group",
+    "category": "People",
+    "description": "A cheerful group of travellers poses together in front of snow-capped mountains.",
+    "tags": [
+      "mountains",
+      "adventure",
+      "travellers",
+      "friends",
+      "group",
+      "outdoors",
+      "pakistan",
+      "snow"
+    ],
+    "preview": "assets/previews/mountain-adventure-group.png",
+    "pdf": "assets/pdfs/mountain-adventure-group.pdf",
+    "alt": "Outline drawing of a group of smiling travellers in outdoor clothing posing in front of snowy mountains"
+  },
+  {
+    "id": "mountain-lake-marina",
+    "title": "Mountain Lake Marina",
+    "category": "Vehicles",
+    "description": "Boats rest beside wooden jetties on a mountain lake.",
+    "tags": [
+      "boats",
+      "marina",
+      "lake",
+      "mountains",
+      "jetties"
+    ],
+    "preview": "assets/previews/mountain-lake-marina.png",
+    "pdf": "assets/pdfs/mountain-lake-marina.pdf",
+    "alt": "Outline drawing of boats and wooden jetties beneath steep mountains"
+  },
+  {
+    "id": "mountain-lake-boat-ride",
+    "title": "Mountain Lake Boat Ride",
+    "category": "Vehicles",
+    "description": "Passengers in life jackets travel across a mountain lake.",
+    "tags": [
+      "boat",
+      "lake",
+      "mountains",
+      "passengers",
+      "life jackets"
+    ],
+    "preview": "assets/previews/mountain-lake-boat-ride.png",
+    "pdf": "assets/pdfs/mountain-lake-boat-ride.pdf",
+    "alt": "Outline drawing of striped passenger boat with a driver and passengers beneath mountains"
+  },
+  {
+    "id": "snowy-mountain-lake",
+    "title": "Snowy Mountain Lake",
+    "category": "Nature",
+    "description": "A peaceful lake lies between cliffs and snowy peaks.",
+    "tags": [
+      "lake",
+      "mountains",
+      "snow",
+      "cliffs",
+      "water"
+    ],
+    "preview": "assets/previews/snowy-mountain-lake.png",
+    "pdf": "assets/pdfs/snowy-mountain-lake.pdf",
+    "alt": "Outline drawing of rippling lake between cliffs and distant snowy peaks"
+  },
+  {
+    "id": "friends-on-a-boat",
+    "title": "Friends on a Boat",
+    "category": "People",
+    "description": "Two smiling friends pose together on a boat.",
+    "tags": [
+      "friends",
+      "boat",
+      "lake",
+      "mountains",
+      "life jackets"
+    ],
+    "preview": "assets/previews/friends-on-a-boat.png",
+    "pdf": "assets/pdfs/friends-on-a-boat.pdf",
+    "alt": "Outline drawing of two smiling men in outdoor clothing on a boat deck"
+  },
+  {
+    "id": "traditional-pakistani-boats",
+    "title": "Traditional Pakistani Boats",
+    "category": "Vehicles",
+    "description": "Traditional boats with crescent-and-star flags float beside a mountain village.",
+    "tags": [
+      "boats",
+      "pakistan",
+      "flags",
+      "village",
+      "lake",
+      "mountains"
+    ],
+    "preview": "assets/previews/traditional-pakistani-boats.png",
+    "pdf": "assets/pdfs/traditional-pakistani-boats.pdf",
+    "alt": "Outline drawing of three striped boats with flags beside hillside buildings"
+  },
+  {
+    "id": "schoolchildren-in-a-mountain-village",
+    "title": "Schoolchildren in a Mountain Village",
+    "category": "People",
+    "description": "Schoolchildren with backpacks gather beside a bus in a mountain village.",
+    "tags": [
+      "schoolchildren",
+      "backpacks",
+      "bus",
+      "village",
+      "mountains"
+    ],
+    "preview": "assets/previews/schoolchildren-in-a-mountain-village.png",
+    "pdf": "assets/pdfs/schoolchildren-in-a-mountain-village.pdf",
+    "alt": "Outline drawing of children with backpacks beside a bus and village wall"
+  },
+  {
     "id": "mountain-river-valley-passu-cones",
     "title": "Mountain River Valley",
     "category": "Nature",
