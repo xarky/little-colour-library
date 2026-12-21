@@ -2,6 +2,118 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "mountain-blossom-garden",
+    "title": "Mountain Blossom Garden",
+    "category": "Nature",
+    "description": "Flowering trees stand in a garden beneath snowy mountains.",
+    "tags": [
+      "blossom",
+      "trees",
+      "garden",
+      "mountains",
+      "spring"
+    ],
+    "preview": "assets/previews/mountain-blossom-garden.png",
+    "pdf": "assets/pdfs/mountain-blossom-garden.pdf",
+    "alt": "Flowering trees in a terraced garden with mountains and clouds"
+  },
+  {
+    "id": "winding-canyon-river-pakistan",
+    "title": "Winding Canyon River",
+    "category": "Nature",
+    "description": "A river winds between steep cliffs beneath snowy peaks.",
+    "tags": [
+      "river",
+      "canyon",
+      "cliffs",
+      "mountains",
+      "valley"
+    ],
+    "preview": "assets/previews/winding-canyon-river-pakistan.png",
+    "pdf": "assets/pdfs/winding-canyon-river-pakistan.pdf",
+    "alt": "A winding river between cliffs and distant mountains"
+  },
+  {
+    "id": "poplar-river-valley",
+    "title": "Poplar River Valley",
+    "category": "Nature",
+    "description": "A tall poplar overlooks a river flowing through a rocky valley.",
+    "tags": [
+      "poplar",
+      "river",
+      "valley",
+      "cliffs",
+      "mountains"
+    ],
+    "preview": "assets/previews/poplar-river-valley.png",
+    "pdf": "assets/pdfs/poplar-river-valley.pdf",
+    "alt": "Tall poplar beside a winding river and mountain cliffs"
+  },
+  {
+    "id": "river-through-the-mountains",
+    "title": "River Through the Mountains",
+    "category": "Nature",
+    "description": "A river curves through a steep valley beside a wooded hillside.",
+    "tags": [
+      "river",
+      "woodland",
+      "hillside",
+      "valley",
+      "mountains"
+    ],
+    "preview": "assets/previews/river-through-the-mountains.png",
+    "pdf": "assets/pdfs/river-through-the-mountains.pdf",
+    "alt": "Winding river with trees on one bank and mountains behind"
+  },
+  {
+    "id": "snowy-mountain-village",
+    "title": "Snowy Mountain Village",
+    "category": "Nature",
+    "description": "Village houses and tall poplars sit below a snowy mountain.",
+    "tags": [
+      "village",
+      "houses",
+      "poplars",
+      "snow",
+      "mountains"
+    ],
+    "preview": "assets/previews/snowy-mountain-village.png",
+    "pdf": "assets/pdfs/snowy-mountain-village.pdf",
+    "alt": "Village houses with a curved roof, tall trees and snowy peaks"
+  },
+  {
+    "id": "mountain-flag-pavilion",
+    "title": "Mountain Flag Pavilion",
+    "category": "Nature",
+    "description": "A pavilion sits on a rocky hill beneath fluttering flags.",
+    "tags": [
+      "pavilion",
+      "flags",
+      "pakistan",
+      "rocks",
+      "mountains"
+    ],
+    "preview": "assets/previews/mountain-flag-pavilion.png",
+    "pdf": "assets/pdfs/mountain-flag-pavilion.pdf",
+    "alt": "Pavilion on a rocky hill with flags including a crescent and star"
+  },
+  {
+    "id": "spring-orchard-path",
+    "title": "Spring Orchard Path",
+    "category": "Nature",
+    "description": "A winding path passes flowering orchard trees beneath mountains.",
+    "tags": [
+      "orchard",
+      "blossom",
+      "path",
+      "spring",
+      "mountains"
+    ],
+    "preview": "assets/previews/spring-orchard-path.png",
+    "pdf": "assets/pdfs/spring-orchard-path.pdf",
+    "alt": "Flowering orchard trees beside a path with mountains behind"
+  },
+  {
     "id": "mountain-adventure-group",
     "title": "Mountain Adventure Group",
     "category": "People",
