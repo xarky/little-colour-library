@@ -2,6 +2,76 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    id: "mountain-market-street",
+    title: "Mountain Market Street",
+    category: "Places",
+    description: "A winding street passes shops and tall trees beneath snowy mountains.",
+    tags: ["market", "street", "mountains", "shops", "trees", "motorcycle"],
+    preview: "assets/previews/mountain-market-street.png",
+    pdf: "assets/pdfs/mountain-market-street.pdf",
+    alt: "Outline drawing: A winding street passes shops and tall trees beneath snowy mountains"
+  },
+  {
+    id: "mountain-cafe",
+    title: "Mountain Café",
+    category: "Food",
+    description: "A cup and slice of cake sit beside a mountain view.",
+    tags: ["cake", "cup", "cafe", "mountains", "plate", "fork"],
+    preview: "assets/previews/mountain-cafe.png",
+    pdf: "assets/pdfs/mountain-cafe.pdf",
+    alt: "Outline drawing: A cup and slice of cake sit beside a mountain view"
+  },
+  {
+    id: "sharing-a-meal",
+    title: "Sharing a Meal",
+    category: "People",
+    description: "Three smiling diners enjoy a meal together.",
+    tags: ["meal", "diners", "food", "plates", "friends", "curtains"],
+    preview: "assets/previews/sharing-a-meal.png",
+    pdf: "assets/pdfs/sharing-a-meal.pdf",
+    alt: "Outline drawing: Three smiling diners enjoy a meal together"
+  },
+  {
+    id: "mountain-food-stall",
+    title: "Mountain Food Stall",
+    category: "Places",
+    description: "A market vendor offers food to customers beside trays and jars.",
+    tags: ["market", "vendor", "customers", "food", "jars", "mountains"],
+    preview: "assets/previews/mountain-food-stall.png",
+    pdf: "assets/pdfs/mountain-food-stall.pdf",
+    alt: "Outline drawing: A market vendor offers food to customers beside trays and jars"
+  },
+  {
+    id: "snowy-mountain-valley",
+    title: "Snowy Mountain Valley",
+    category: "Nature",
+    description: "A winding river runs through a valley beneath snowy peaks.",
+    tags: ["mountains", "valley", "river", "trees", "snow", "landscape"],
+    preview: "assets/previews/snowy-mountain-valley.png",
+    pdf: "assets/pdfs/snowy-mountain-valley.pdf",
+    alt: "Outline drawing: A winding river runs through a valley beneath snowy peaks"
+  },
+  {
+    id: "folk-dancing",
+    title: "Folk Dancing",
+    category: "People",
+    description: "A group dances together beneath chandeliers.",
+    tags: ["dance", "dancers", "music", "celebration", "chandeliers", "people"],
+    preview: "assets/previews/folk-dancing.png",
+    pdf: "assets/pdfs/folk-dancing.pdf",
+    alt: "Outline drawing: A group dances together beneath chandeliers"
+  },
+  {
+    id: "traditional-musicians",
+    title: "Traditional Musicians",
+    category: "Culture",
+    description: "Seated musicians play wind instruments and a large drum.",
+    tags: ["music", "musicians", "drum", "instruments", "wind", "performance"],
+    preview: "assets/previews/traditional-musicians.png",
+    pdf: "assets/pdfs/traditional-musicians.pdf",
+    alt: "Outline drawing: Seated musicians play wind instruments and a large drum"
+  },
+  {
     "id": "mountain-blossom-garden",
     "title": "Mountain Blossom Garden",
     "category": "Nature",
