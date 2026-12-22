@@ -2,6 +2,166 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "traditional-market-shop",
+    "title": "Traditional Market Shop",
+    "category": "Places",
+    "description": "A shopkeeper sits outside a rustic shop with hanging lights.",
+    "tags": [
+      "shop",
+      "market",
+      "shopkeeper",
+      "chair",
+      "lights"
+    ],
+    "preview": "assets/previews/traditional-market-shop.png",
+    "pdf": "assets/pdfs/traditional-market-shop.pdf",
+    "alt": "A seated shopkeeper beside a table and chair outside a shop"
+  },
+  {
+    "id": "mountain-adventure-jump",
+    "title": "Mountain Adventure Jump",
+    "category": "People",
+    "description": "An adventurer leaps into the air in front of mountain peaks.",
+    "tags": [
+      "jumping",
+      "adventure",
+      "mountains",
+      "hiking",
+      "rocks"
+    ],
+    "preview": "assets/previews/mountain-adventure-jump.png",
+    "pdf": "assets/pdfs/mountain-adventure-jump.pdf",
+    "alt": "A person jumping with raised arm above rocky ground"
+  },
+  {
+    "id": "mountain-garden-cafe",
+    "title": "Mountain Garden Café",
+    "category": "Places",
+    "description": "An outdoor café nestles among trees and mountains.",
+    "tags": [
+      "café",
+      "garden",
+      "trees",
+      "mountains",
+      "chairs"
+    ],
+    "preview": "assets/previews/mountain-garden-cafe.png",
+    "pdf": "assets/pdfs/mountain-garden-cafe.pdf",
+    "alt": "Outdoor tables and chairs beneath trees and a canopy"
+  },
+  {
+    "id": "mountain-village-jeep",
+    "title": "Mountain Village Jeep",
+    "category": "Vehicles",
+    "description": "A jeep stands in a village square surrounded by mountains.",
+    "tags": [
+      "jeep",
+      "cars",
+      "village",
+      "mountains",
+      "travel"
+    ],
+    "preview": "assets/previews/mountain-village-jeep.png",
+    "pdf": "assets/pdfs/mountain-village-jeep.pdf",
+    "alt": "A jeep beside seated people and parked cars"
+  },
+  {
+    "id": "village-stone-lane",
+    "title": "Village Stone Lane",
+    "category": "Places",
+    "description": "Visitors walk along a stone lane between village buildings.",
+    "tags": [
+      "village",
+      "lane",
+      "walking",
+      "stones",
+      "buildings"
+    ],
+    "preview": "assets/previews/village-stone-lane.png",
+    "pdf": "assets/pdfs/village-stone-lane.pdf",
+    "alt": "An adult and child walking along a stone lane"
+  },
+  {
+    "id": "traditional-craft-market",
+    "title": "Traditional Craft Market",
+    "category": "Places",
+    "description": "Shoppers browse patterned rugs and bags at a craft stall.",
+    "tags": [
+      "crafts",
+      "market",
+      "rugs",
+      "bags",
+      "shopping"
+    ],
+    "preview": "assets/previews/traditional-craft-market.png",
+    "pdf": "assets/pdfs/traditional-craft-market.pdf",
+    "alt": "Shoppers facing a stall displaying patterned rugs and bags"
+  },
+  {
+    "id": "mountain-viewpoint-pakistan",
+    "title": "Mountain Viewpoint",
+    "category": "People",
+    "description": "A traveller rests on a stone wall overlooking mountains.",
+    "tags": [
+      "traveller",
+      "viewpoint",
+      "mountains",
+      "wall",
+      "bench"
+    ],
+    "preview": "assets/previews/mountain-viewpoint-pakistan.png",
+    "pdf": "assets/pdfs/mountain-viewpoint-pakistan.pdf",
+    "alt": "A traveller sitting on a stone wall beside a bench"
+  },
+  {
+    "id": "friends-in-the-mountains",
+    "title": "Friends in the Mountains",
+    "category": "People",
+    "description": "Three friends pose together, with one showing his long moustache.",
+    "tags": [
+      "friends",
+      "moustache",
+      "hats",
+      "mountains",
+      "portrait"
+    ],
+    "preview": "assets/previews/friends-in-the-mountains.png",
+    "pdf": "assets/pdfs/friends-in-the-mountains.pdf",
+    "alt": "Three men posing as the central man holds his long moustache"
+  },
+  {
+    "id": "snowy-mountain-valley-pakistan",
+    "title": "Snowy Mountain Valley",
+    "category": "Nature",
+    "description": "A winding river passes through a valley beneath mountain peaks.",
+    "tags": [
+      "river",
+      "valley",
+      "mountains",
+      "trees",
+      "village"
+    ],
+    "preview": "assets/previews/snowy-mountain-valley-pakistan.png",
+    "pdf": "assets/pdfs/snowy-mountain-valley-pakistan.pdf",
+    "alt": "Mountain peaks above a winding river and village"
+  },
+  {
+    "id": "historic-mountain-cannon",
+    "title": "Historic Mountain Cannon",
+    "category": "History",
+    "description": "An old cannon stands on display against a mountain backdrop.",
+    "tags": [
+      "cannon",
+      "history",
+      "heritage",
+      "mountains",
+      "wheels"
+    ],
+    "preview": "assets/previews/historic-mountain-cannon.png",
+    "pdf": "assets/pdfs/historic-mountain-cannon.pdf",
+    "alt": "A historic cannon with two large spoked wheels beside a stone building"
+  },
+  {
     id: "mountain-market-street",
     title: "Mountain Market Street",
     category: "Places",
