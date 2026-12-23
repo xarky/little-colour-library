@@ -2,6 +2,159 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "mountain-airport",
+    "title": "Mountain Airport",
+    "category": "Vehicles",
+    "description": "A passenger plane waits beside boarding stairs beneath mountain peaks.",
+    "tags": [
+      "plane",
+      "airport",
+      "stairs",
+      "mountains",
+      "travel",
+      "worker"
+    ],
+    "preview": "assets/previews/mountain-airport.png",
+    "pdf": "assets/pdfs/mountain-airport.pdf",
+    "alt": "Outline drawing of a passenger plane, boarding stairs, a worker and mountains"
+  },
+  {
+    "id": "mountain-elder",
+    "title": "Mountain Elder",
+    "category": "People",
+    "description": "A seated older man holds a walking stick beside a tree in the mountains.",
+    "tags": [
+      "man",
+      "walking stick",
+      "tree",
+      "mountains",
+      "hat",
+      "portrait"
+    ],
+    "preview": "assets/previews/mountain-elder.png",
+    "pdf": "assets/pdfs/mountain-elder.pdf",
+    "alt": "Outline drawing of a bearded man with a walking stick beside a tree"
+  },
+  {
+    "id": "tea-tray",
+    "title": "Tea Tray",
+    "category": "Food",
+    "description": "Cups of tea sit on a tray with saucers and a lidded pot.",
+    "tags": [
+      "tea",
+      "cups",
+      "saucers",
+      "tray",
+      "spoons",
+      "pot"
+    ],
+    "preview": "assets/previews/tea-tray.png",
+    "pdf": "assets/pdfs/tea-tray.pdf",
+    "alt": "Outline drawing of cups, stacked saucers, a lidded pot and spoons on a tray"
+  },
+  {
+    "id": "pouring-tea",
+    "title": "Pouring Tea",
+    "category": "People",
+    "description": "A man pours tea from a flask into cups on a tray.",
+    "tags": [
+      "tea",
+      "flask",
+      "cups",
+      "man",
+      "serving",
+      "hospitality"
+    ],
+    "preview": "assets/previews/pouring-tea.png",
+    "pdf": "assets/pdfs/pouring-tea.pdf",
+    "alt": "Outline drawing of a man pouring tea from a decorated flask"
+  },
+  {
+    "id": "making-flatbread",
+    "title": "Making Flatbread",
+    "category": "Food",
+    "description": "A seated baker shapes dough beside flatbreads and a round oven.",
+    "tags": [
+      "bread",
+      "baker",
+      "dough",
+      "oven",
+      "cooking",
+      "flatbread"
+    ],
+    "preview": "assets/previews/making-flatbread.png",
+    "pdf": "assets/pdfs/making-flatbread.pdf",
+    "alt": "Outline drawing of a seated baker shaping dough beside a round oven"
+  },
+  {
+    "id": "friends-with-a-goat",
+    "title": "Friends with a Goat",
+    "category": "Animals",
+    "description": "A group of friends sits on steps with a shaggy goat.",
+    "tags": [
+      "goat",
+      "friends",
+      "people",
+      "steps",
+      "animal",
+      "group"
+    ],
+    "preview": "assets/previews/friends-with-a-goat.png",
+    "pdf": "assets/pdfs/friends-with-a-goat.pdf",
+    "alt": "Outline drawing of a group of people seated on steps with a goat"
+  },
+  {
+    "id": "decorated-mountain-lorry",
+    "title": "Decorated Mountain Lorry",
+    "category": "Vehicles",
+    "description": "A decorated lorry travels along a winding mountain road.",
+    "tags": [
+      "lorry",
+      "truck",
+      "road",
+      "mountains",
+      "transport",
+      "decoration"
+    ],
+    "preview": "assets/previews/decorated-mountain-lorry.png",
+    "pdf": "assets/pdfs/decorated-mountain-lorry.pdf",
+    "alt": "Outline drawing of a decorated lorry on a winding mountain road"
+  },
+  {
+    "id": "mountain-hotel",
+    "title": "Mountain Hotel",
+    "category": "Buildings",
+    "description": "A hotel with many windows stands beneath mountain peaks.",
+    "tags": [
+      "hotel",
+      "building",
+      "windows",
+      "mountains",
+      "travel",
+      "vehicles"
+    ],
+    "preview": "assets/previews/mountain-hotel.png",
+    "pdf": "assets/pdfs/mountain-hotel.pdf",
+    "alt": "Outline drawing of a multi-storey hotel with vehicles and mountains"
+  },
+  {
+    "id": "gilgit-valley-view",
+    "title": "Gilgit Valley View",
+    "category": "Nature",
+    "description": "A garden terrace overlooks a town and distant mountains.",
+    "tags": [
+      "valley",
+      "mountains",
+      "garden",
+      "terrace",
+      "town",
+      "landscape"
+    ],
+    "preview": "assets/previews/gilgit-valley-view.png",
+    "pdf": "assets/pdfs/gilgit-valley-view.pdf",
+    "alt": "Outline drawing of a garden terrace with tables overlooking a mountain valley"
+  },
+  {
     "id": "traditional-market-shop",
     "title": "Traditional Market Shop",
     "category": "Places",
