@@ -2,6 +2,182 @@
 // Use relative paths so GitHub Pages also works under a repository subpath.
 window.COLOUR_CATALOGUE = [
   {
+    "id": "mountain-garden-walkway",
+    "title": "Mountain Garden Walkway",
+    "category": "Nature",
+    "description": "A walkway lined with potted plants leads towards mountains.",
+    "tags": [
+      "garden",
+      "walkway",
+      "mountains",
+      "plants",
+      "trees"
+    ],
+    "preview": "assets/previews/mountain-garden-walkway.png",
+    "pdf": "assets/pdfs/mountain-garden-walkway.pdf",
+    "alt": "Outline drawing: a walkway lined with potted plants leads towards mountains"
+  },
+  {
+    "id": "decorated-pakistani-bus",
+    "title": "Decorated Pakistani Bus",
+    "category": "Vehicles",
+    "description": "A decorated bus stands beside trees.",
+    "tags": [
+      "bus",
+      "pakistan",
+      "transport",
+      "wheels",
+      "patterns"
+    ],
+    "preview": "assets/previews/decorated-pakistani-bus.png",
+    "pdf": "assets/pdfs/decorated-pakistani-bus.pdf",
+    "alt": "Outline drawing: a decorated bus stands beside trees"
+  },
+  {
+    "id": "faisal-mosque",
+    "title": "Faisal Mosque",
+    "category": "Landmarks",
+    "description": "Four tall minarets surround a mosque with an angular roof.",
+    "tags": [
+      "mosque",
+      "pakistan",
+      "islamabad",
+      "minarets",
+      "architecture"
+    ],
+    "preview": "assets/previews/faisal-mosque.png",
+    "pdf": "assets/pdfs/faisal-mosque.pdf",
+    "alt": "Outline drawing: four tall minarets surround a mosque with an angular roof"
+  },
+  {
+    "id": "tree-lined-park-walk",
+    "title": "Tree-Lined Park Walk",
+    "category": "Nature",
+    "description": "A paved path stretches between trees and lamp posts.",
+    "tags": [
+      "park",
+      "trees",
+      "path",
+      "lamps",
+      "garden"
+    ],
+    "preview": "assets/previews/tree-lined-park-walk.png",
+    "pdf": "assets/pdfs/tree-lined-park-walk.pdf",
+    "alt": "Outline drawing: a paved path stretches between trees and lamp posts"
+  },
+  {
+    "id": "traditional-musician",
+    "title": "Traditional Musician",
+    "category": "People",
+    "description": "A seated musician plays a stringed instrument on a bench.",
+    "tags": [
+      "music",
+      "musician",
+      "instrument",
+      "bench",
+      "strings"
+    ],
+    "preview": "assets/previews/traditional-musician.png",
+    "pdf": "assets/pdfs/traditional-musician.pdf",
+    "alt": "Outline drawing: a seated musician plays a stringed instrument on a bench"
+  },
+  {
+    "id": "flamingo-in-a-pond",
+    "title": "Flamingo in a Pond",
+    "category": "Animals",
+    "description": "A flamingo stands on one leg in rippling water.",
+    "tags": [
+      "flamingo",
+      "bird",
+      "pond",
+      "water",
+      "wildlife"
+    ],
+    "preview": "assets/previews/flamingo-in-a-pond.png",
+    "pdf": "assets/pdfs/flamingo-in-a-pond.pdf",
+    "alt": "Outline drawing: a flamingo stands on one leg in rippling water"
+  },
+  {
+    "id": "peacock-display",
+    "title": "Peacock Display",
+    "category": "Animals",
+    "description": "A peacock spreads its patterned feathers beside another bird.",
+    "tags": [
+      "peacock",
+      "peafowl",
+      "birds",
+      "feathers",
+      "wildlife"
+    ],
+    "preview": "assets/previews/peacock-display.png",
+    "pdf": "assets/pdfs/peacock-display.pdf",
+    "alt": "Outline drawing: a peacock spreads its patterned feathers beside another bird"
+  },
+  {
+    "id": "man-with-a-parrot",
+    "title": "Man with a Parrot",
+    "category": "People",
+    "description": "A smiling visitor holds a parrot on his arm.",
+    "tags": [
+      "parrot",
+      "bird",
+      "visitor",
+      "backpack",
+      "wildlife"
+    ],
+    "preview": "assets/previews/man-with-a-parrot.png",
+    "pdf": "assets/pdfs/man-with-a-parrot.pdf",
+    "alt": "Outline drawing: a smiling visitor holds a parrot on his arm"
+  },
+  {
+    "id": "pakistan-monument",
+    "title": "Pakistan Monument",
+    "category": "Landmarks",
+    "description": "Visitors stand beneath the curved petals of the Pakistan Monument.",
+    "tags": [
+      "pakistan",
+      "monument",
+      "islamabad",
+      "architecture",
+      "petals"
+    ],
+    "preview": "assets/previews/pakistan-monument.png",
+    "pdf": "assets/pdfs/pakistan-monument.pdf",
+    "alt": "Outline drawing: visitors stand beneath the curved petals of the Pakistan Monument"
+  },
+  {
+    "id": "inside-faisal-mosque",
+    "title": "Inside Faisal Mosque",
+    "category": "Landmarks",
+    "description": "A large chandelier hangs above visitors in a mosque prayer hall.",
+    "tags": [
+      "mosque",
+      "chandelier",
+      "carpet",
+      "architecture",
+      "prayer"
+    ],
+    "preview": "assets/previews/inside-faisal-mosque.png",
+    "pdf": "assets/pdfs/inside-faisal-mosque.pdf",
+    "alt": "Outline drawing: a large chandelier hangs above visitors in a mosque prayer hall"
+  },
+  {
+    "id": "three-friends-at-the-mosque",
+    "title": "Three Friends at the Mosque",
+    "category": "People",
+    "description": "Three friends stand barefoot on a patterned carpet.",
+    "tags": [
+      "friends",
+      "people",
+      "mosque",
+      "carpet",
+      "visit"
+    ],
+    "preview": "assets/previews/three-friends-at-the-mosque.png",
+    "pdf": "assets/pdfs/three-friends-at-the-mosque.pdf",
+    "alt": "Outline drawing: three friends stand barefoot on a patterned carpet"
+  },
+  {
     "id": "mountain-airport",
     "title": "Mountain Airport",
     "category": "Vehicles",
