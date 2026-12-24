@@ -50,7 +50,7 @@ window.COLOUR_CATALOGUE = [
     "alt": "Outline drawing: four tall minarets surround a mosque with an angular roof"
   },
   {
-    "id": "tree-lined-park-walk",
+    "id": "tree-lined-park-walk-pakistan",
     "title": "Tree-Lined Park Walk",
     "category": "Nature",
     "description": "A paved path stretches between trees and lamp posts.",
@@ -61,7 +61,7 @@ window.COLOUR_CATALOGUE = [
       "lamps",
       "garden"
     ],
-    "preview": "assets/previews/tree-lined-park-walk.png",
+    "preview": "assets/previews/tree-lined-park-walk-pakistan.png",
     "pdf": "assets/pdfs/tree-lined-park-walk.pdf",
     "alt": "Outline drawing: a paved path stretches between trees and lamp posts"
   },
